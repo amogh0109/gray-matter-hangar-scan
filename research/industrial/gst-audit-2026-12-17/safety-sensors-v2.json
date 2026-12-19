@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-17",
+  "scenario": "GST and Safety offer, proposed configuration only",
+  "effective_for_archived_data": false,
+  "hardware_validated": false,
+  "offer": {
+    "dealer_sku": "A-000000-07969",
+    "variant": "404396-2075",
+    "model": "Robotnik RB-KAIROS Safety, standard 100 kg Mecanum",
+    "datasheet_url": "https://static.generation-robots.com/media/robotnik-datasheet-rb-kairos-en.pdf#page=2",
+    "quote_url": "https://www.generationrobots.com/en/404396-rb-kairos-indoor-autonomous-mobile-robot-2075.html#/527-version-safety",
+    "price_usd": 52816.25,
+    "sku_confirmed_for_installed_sensors": false
+  },
+  "sensor_total": 20,
+  "sensors": [
+    {
+      "model": "Leica ScanStation P40",
+      "qty": 16,
+      "article": "827494",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "mode": "0.8mm-120m-normal",
+      "profile_path": "research/industrial/p40-used.json",
+      "mount_override": {
+        "tripod": "Leica GST120-9 667301",
+        "star": "GST4 332200",
+        "tribrach": "GDF323 777970"
+      },
+      "datasheet_url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2",
+      "grid_url": "https://www.ecomexico.net/media/files/20190105_129353d13683947.pdf#page=52",
+      "trace": "hardware-evidence.json#/p40"
+    },
+    {
+      "model": "RealSense D435f",
+      "qty": 1,
+      "article": "82635D435FDK",
+      "assembly": "M52867-100",
+      "role": "settled stereo depth",
+      "resolution": [
+        1280,
+        720
+      ],
+      "fov_deg": [
+        87,
+        58
+      ],
+      "range_gate_m": [
+        0.3,
+        3.0
+      ],
+      "baseline_m": 0.05,
+      "nominal_origin_m_floor": [
+        0.3685,
+        0.02,
+        0.37762
+      ],
+      "optical_origin_calibrated": false,
+      "nir_filter": "CLAREX NIR-75N",
+      "filter_m": 0.0005,
+      "depth_origin_behind_glass_m": 0.0047,
+      "datasheet_url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf#page=69",
+      "filter_drawing": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf#page=140",
+      "noise_limits": {
+        "max_depth_m": 2,
+        "roi_fraction": 0.8,
+        "autoexposure": true,
+        "laser_mW": 150,
+        "target": "textureless white",
+        "absolute_accuracy_fraction": 0.02,
+        "max_spatial_rms_fraction": 0.02,
+        "max_temporal_noise_fraction": 0.01,
+        "min_fill_fraction": 0.99
+      },
+      "installed_response": null,
+      "trace": "hardware-evidence.json#/next_procurement_only"
+    },
+    {
+      "model": "SICK S300 Expert Medium Range S30B-2011GB",
+      "qty": 2,
+      "article": "1050193",
+      "role": "navigation reference",
+      "confirmed_in_bundle": false,
+      "fov_deg": 270,
+      "pitch_deg": 0.5,
+      "directions": 541,
+      "navigation_deg": 240,
+      "range_gate_m": [
+        0.05,
+        8
+      ],
+      "datasheet_url": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf#page=2",
+      "noise_url": "https://www.sick.com/media/docs/3/13/613/operating_instructions_s300_safety_laser_scanner_en_im0017613.pdf#page=126",
+      "noise_limits": {
+        "systematic_typical_abs_m": 0.02,
+        "inclusive_abs_m_at_1_to_5_sigma": [
+          0.028,
+          0.036,
+          0.044,
+          0.052,
+          0.06
+        ],
+        "inferred_increment_m": 0.008
+      },
+      "trace": "hardware-evidence.json#/mobile_sensors/1"
+    },
+    {
+      "model": "VectorNav VN-100 Rugged reference",
+      "qty": 1,
+      "role": "mounted geometry only",
+      "confirmed_in_bundle": false,
+      "measurements_enabled": false,
+      "datasheet_url": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2",
+      "trace": "hardware-evidence.json#/mobile_sensors/2"
+    }
+  ],
+  "derived_controls": {
+    "source": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_simulation/8273bc97470c6c4ec532b4223f0af0e0ab18e644/robotnik_gazebo_ignition/config/profile/rbkairos/rbkairos_ros2_control.yaml",
+    "verified_hardware_limits": false,
+    "use_as": "controller envelope comparison only",
+    "limits": "hardware-evidence.json#/controller"
+  },
+  "approval_blockers": [
+    "Current 58 Ah platform exact acceleration, braking, encoder and charging profile",
+    "Delivery-specific mobile sensor revisions, harness and calibration",
+    "P40 export grid phase and finite spot, reflectance and concurrent operation",
+    "Battery discharge curves and actual charge cycles",
+    "Control and data transfer validation, project safety and complete installed price"
+  ]
+}

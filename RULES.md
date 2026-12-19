@@ -1,0 +1,23 @@
+# Hangar Scan Challenge
+
+Supplied by Amogh on 2026-12-17. See [CHALLENGE.md](CHALLENGE.md) for the FAQ and deliverables. The separate [project requirements](AGENTS.md) specify industrial components and a library simulator.
+
+## Seventeen rules for all submissions
+
+1. **Real hardware only.** Each robot, platform and sensor must be a commercially available product. Examples are FANUC, ABB or Yaskawa arms, commercial drones, quadrupeds and humanoids, and off-the-shelf depth cameras, lidars or structured-light scanners.
+2. **Real specifications in simulation.** Model each sensor with the actual field of view, range, resolution and noise of the product. Do not use an ideal version. Give each robot and drone its actual reach, payload, joint limits, speeds and accelerations. Submit a sensor configuration file that gives these values for each sensor, with a link to the datasheet of the product.
+3. **Real batteries.** Model the actual battery life and the actual charge time of each robot, drone and sensor that uses a battery.
+4. **A maximum of 20 perception sensors.** The full system can use a maximum of 20 perception sensors, fixed and mobile together. One commercial product counts as one sensor, also when the product contains more than one camera.
+5. **Any combination of platforms.** You can use drones, humanoids, quadrupeds, rovers, arms on rails, gantries and fixed external scanners. You can use one type or a combination of types.
+6. **Any simulator.** You can use MuJoCo, Isaac Sim, Gazebo or a different simulator. The simulator must operate behind your shareable link. Your GitHub repository must also run the full simulation locally.
+7. **No STL shortcuts.** At test time, your system can read only the hangar STL. Do not read the vertices or faces of the object STL to make, triangulate or seed the point cloud. Each point must come from a simulated sensor measurement. **If you break this rule, you are disqualified immediately.**
+8. **No ground-truth positions.** Do not use the positions of robots or sensors that the simulator knows. Your system must estimate each position with realistic sensors, for example with SLAM, fiducials or odometry with noise. Stitch the scans with these estimated positions.
+9. **You stitch the point cloud.** You must register the individual scans and merge them into one point cloud. This step is part of the work.
+10. **Fully autonomous runs.** Each run must operate without human input, from the STL upload to the point cloud output. Do not control a robot manually and do not adjust settings for each object.
+11. **Do not touch the object.** Your system must not move or flip the object. Use manipulation only to move sensors. A collision with the object causes a penalty.
+12. **Code review.** Submit your full codebase. The judges review the code. If the code shows that STL geometry replaced the search, you are disqualified immediately. Do not share code with other participants. The organizers compare all submissions for duplicate code.
+13. **Prices for all hardware.** Submit a hardware bill of materials (BOM) with price estimates. Include each robot, platform and sensor, and each structure that you add, for example gantries, rails, pillars and mounts. For a structure, a tentative estimate is sufficient. For each premium sensor or platform, write a justification that compares its cost with its benefit.
+14. **AI tools are permitted.** You can use any LLMs, code assistants or other AI tools, paid or free, alone or together. The organizers do not supply AI subscriptions or credits, and do not pay for them.
+15. **Open services are permitted.** You can use open-source libraries, public APIs and online services. These include web hosts, serverless and edge platforms, cloud GPU and compute services, managed databases and object storage.
+16. **Show the real system in the simulation.** Show each robot, drone, platform and sensor with a model of the real product, from a URDF file or an equivalent model file. Do not use spheres, boxes or other simple shapes in their place. Show the joint movement of each robot, the flight of each drone and the path of each mobile robot. Show the field of view of each sensor and the position of each fiducial. The [FAQ](https://gmr-hack-26.vercel.app/ask-questions#faq) gives more detail, and a low frame rate is acceptable.
+17. **Collision detection.** Your simulation must detect each collision between your system and the object, the hangar or a different robot. Show each collision in the simulation and record it in the run log. A robot that moves through the object or a wall with no result is not acceptable. A collision with the object causes a penalty (Rule 11).

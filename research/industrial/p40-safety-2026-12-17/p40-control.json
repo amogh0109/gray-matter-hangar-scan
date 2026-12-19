@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-17",
+  "status": "Supplement to run-specific receipts. Values tagged derived or assumptions are not vendor data. No hardware control code.",
+  "receipt_id": "92aec56cda84e4d6a1c0fa33",
+  "receipt_links": {
+    "source_config": "research/industrial/p40-used.json",
+    "safety_offer": "research/industrial/gst-audit-2026-12-17/safety-sensors-v2.json",
+    "platform_reference": "rebuild/mobile_config.json",
+    "profile_selector": "rebuild/mobile_profiles.py",
+    "sensor_override": "rebuild/mobile_scan_sensor.py",
+    "fixed_mode_adapter": "rebuild/p40_trial.py",
+    "native_optics": "rebuild/native_sensor.py",
+    "energy": "p40-energy.json"
+  },
+  "products": [
+    {
+      "name": "Leica ScanStation P40",
+      "qty": 16,
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2"
+    },
+    {
+      "name": "RealSense D435f",
+      "qty": 1,
+      "url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf#page=69"
+    },
+    {
+      "name": "SICK S300 Expert Medium Range S30B-2011GB",
+      "qty": 2,
+      "url": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf#page=2"
+    },
+    {
+      "name": "VectorNav VN-100 Rugged reference",
+      "qty": 1,
+      "url": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2"
+    }
+  ],
+  "count": {
+    "conservative": 20,
+    "integrated_if_robot_is_one_product": 17,
+    "new_products_allocated": 0,
+    "imu_active": false,
+    "camera": "D435f",
+    "safety_lidar_and_imu_skus_confirmed": false
+  },
+  "geometry": {
+    "model": "Leica ScanStation P40",
+    "order": "827494",
+    "mount_as_run": {
+      "tripod": "Leica GST120-9 667301",
+      "tribrach": "GDF323 777970",
+      "star": "GST4 332200"
+    },
+    "body_depth_width_height_m": [
+      0.238,
+      0.358,
+      0.395
+    ],
+    "body_mass_kg": 12.25,
+    "with_two_packs_kg": 13.05,
+    "tilt_axis_over_reference_m": 0.25,
+    "installed_reference_above_deck_assumed_m": 1.4,
+    "model_optical_height_above_deck_m": 1.65,
+    "orientation": "upright",
+    "sources": [
+      "p40sheet p2",
+      "p40manual pp31-32 and 57-60",
+      "instrument.json mount"
+    ]
+  },
+  "acquisition": {
+    "mode": "0.8mm-120m-normal",
+    "pitch_mm_at_10m": 0.8,
+    "max_range_m_at_8pct": 120,
+    "min_range_m": 0.4,
+    "fov_deg": [
+      360,
+      290
+    ],
+    "points_per_turn": 80555,
+    "published_project_MB_approx": 18700,
+    "scan_rate_max_sps": 1000000,
+    "battery_mirror_hz_max": 50,
+    "full_dome_estimate_s": 3246,
+    "source": "p40manual pp49-53 and p40sheet p2",
+    "derived": {
+      "rows": 32446,
+      "columns": 80555,
+      "rays_per_head": 2613687530,
+      "raster_phase": "azimuth=k*2pi/80555. elevation=-55deg+(j+0.5)*2pi/80555. No duplicate seam.",
+      "pitch_deg": 0.004468996337905778,
+      "elevation_deg": [
+        -55,
+        90
+      ]
+    },
+    "vendor_export_rows": null,
+    "vendor_seam": null
+  },
+  "uncertainty": {
+    "source": "p40sheet p2, p40manual pp49-50",
+    "rated_target_albedo_pct": 78,
+    "range_accuracy_m": 0.0012,
+    "range_accuracy_ppm": 10,
+    "angular_arcsec_each_axis": 8,
+    "range_noise_rms_mm_10m_50m": [
+      0.4,
+      0.5
+    ],
+    "point_accuracy_mm_50m_100m": [
+      3,
+      6
+    ],
+    "FWHM_upper_diameter_window_mm": 3.5,
+    "FWHM_upper_divergence_full_mrad": 0.23,
+    "dual_axis_compensator_accuracy_arcsec": 1.5,
+    "run_model_assumptions": [
+      "10 percent nominal reflectance",
+      "one central ray",
+      "assumed 2 percent loss",
+      "correlated per-head scale and offset",
+      "interpolated scatter and extrapolation"
+    ],
+    "mixed_returns_validated": false,
+    "site_calibrated": false
+  },
+  "control": {
+    "simulation_human_input_required_after_upload": false,
+    "real_hardware_executed": false,
+    "operator_wifi": {
+      "manual": "field pp36-38,42,113,304-305",
+      "remote_display_supported": true,
+      "concurrent_sessions_proven": false
+    },
+    "licensed_ethernet": {
+      "manufacturer": "Hexagon",
+      "software": "SpatialAnalyzer",
+      "documented_min_version": "2016.09.01",
+      "manual": "pxx pp1-7",
+      "per_instrument_firmware_option": "807280 API Data Access",
+      "option_source": "p40kit pp9,13",
+      "license_in_offered_kit_confirmed": false,
+      "ethernet_cable": "GEV228 766567",
+      "included_each": 1,
+      "length_m": 2.5,
+      "connection": "8-pin Lemo to Ethernet, DHCP, select serial and initialize project",
+      "gui_start_stop_pause_resume": true,
+      "gui_project_transfer": true,
+      "lowest_resolution_is_default": true,
+      "default_overload_rejection": true,
+      "default_mixed_pixel_rejection": true,
+      "disable_area_smoothing": "Set Area Filter to minimum in export settings",
+      "unattended_trigger_interface": null,
+      "multi_scanner_scheduling_proven": false,
+      "rotation_cable_clearance_verified": false,
+      "deployment_cost_usd": null,
+      "historical_2018_option_unit_usd": 5600
+    },
+    "sync": {
+      "accessory": "GEV281 812212",
+      "scope": "Time alignment and nadir event only documented. No scan-start function evidenced. Excluded.",
+      "source": "p40manual p54 and p40kit p6"
+    },
+    "open_requirements_for_physical_use": [
+      "Firmware entitlement and current SA version",
+      "Independent power and interference validation",
+      "Tether and routing proof or documented wireless trigger alternative",
+      "Supervisory control acknowledgements and native export metadata"
+    ]
+  },
+  "sources": {
+    "p40manual": {
+      "url": "https://www.ecomexico.net/media/files/20190105_129353d13683947.pdf",
+      "get": 200,
+      "sha256": "c27ac19f160eaba984c2d1571e7aded9430b011e5616c7a3ae18e01ec2e9f2de"
+    },
+    "p40kit": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/equipment-lists/leica-scanstation-p50-p40-p30-equipment-list-v3-1-0.ashx?hash=868B85A47F9E71FEB5F9FB398E1F966D&sc_lang=en",
+      "get": 200,
+      "sha256": "e609e5f5ef23f8246b43043cb4bdeaac4e3da61e317fda705206d90b97893e61"
+    },
+    "p40sheet": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en",
+      "get": 200,
+      "sha256": "b8cae4e75a6cc7bd910f5aed3e08f05e1114743e31b0d498a0e84ae19fd967cf"
+    },
+    "used": {
+      "url": "https://www.hersch.shop/p/leica-scanstation-p40-gebraucht-wie-neu-ex-demo-1-jahr-leica-garantie",
+      "get": 200
+    },
+    "charger": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/manuals%20quickguides/accessories/manuals/06-leica_gkl341_um_multilingual.pdf?hash=0F2287D55692BCE4D1492DC20232650D&rev=f1b373b37a334872b2ecf83bbef3417a",
+      "get": 200,
+      "sha256": "1462f126cd015af430ebec5b55032e5bfc71e9b8eaab848a3b9d83a436cffcd6"
+    },
+    "api": {
+      "url": "https://leica-geosystems.com/en/about-us/compliance-standards/open-source-data",
+      "get": 200
+    },
+    "safety_sheet": {
+      "url": "https://static.generation-robots.com/media/robotnik-datasheet-rb-kairos-en.pdf",
+      "get": 200,
+      "sha256": "26997fc03556eef450662e4d2a7c3f413baef1fc293737430e3d1aabdee5d87f"
+    },
+    "d435_spec": {
+      "url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+      "get": 200,
+      "sha256": "96cb5706bd879479bab36648bd3ec67f6338b4616d696dda55007f898182454f"
+    },
+    "s300_current": {
+      "url": "https://www.sick.com/media/docs/3/13/613/operating_instructions_s300_safety_laser_scanner_en_im0017613.pdf",
+      "get": 200,
+      "sha256": "7d0cc711e0d6fc77b853e62f72df674cfa2d80522ec2c1b6f3829df8cdde433b"
+    },
+    "vn": {
+      "url": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf",
+      "get": 200,
+      "sha256": "759aaa7f0da6e275bd1d4a053309be43e28742d597a4f12261c940ddb526a0b8"
+    },
+    "pxx": {
+      "url": "https://documentation-be.hexagon.com/bundle/PXXScanner/raw/resource/enus/PXXScanner.pdf",
+      "pages": "1-7",
+      "role": "Remote commercial P40 interface with license and Ethernet. No documented unattended orchestration."
+    },
+    "field": {
+      "url": "https://www.sunbeltsales.co.uk/legacy/survey/media/vortex_resources/assets/field-manual-leica-scanstation-p30-p40.pdf",
+      "sha256": "217fcf14dec12d474d65b85e3400da58e50d121e087609da2e62f065025a20f6",
+      "pages": "36-38,42,113,257,295,304-305,321"
+    },
+    "api_archive": {
+      "url": "https://hexagon.blob.core.windows.net/geosystems/Leica%20ScanStation%20Pxx/Software%20API/2.10.zip",
+      "sha256": "3fd7dec812da9c4825096061d6e9cf7dea801da9df46ccadf8761d75d5290706",
+      "scope": "Outer directory lists Eigen license and sources only."
+    },
+    "historical_license": {
+      "url": "https://apps.des.wa.gov/contracting/KRhighdefscan.pdf#page=13",
+      "date": "2018-10-10",
+      "role": "Historical US list comparison only"
+    },
+    "sa_product": {
+      "url": "https://hexagon.com/products/spatialanalyzer"
+    },
+    "rental": {
+      "url": "https://www.noartechnologies.com/rentals"
+    },
+    "p40_product": {
+      "url": "https://leica-geosystems.com/products/laser-scanners/scanners/leica-scanstation-p40--p30"
+    }
+  }
+}

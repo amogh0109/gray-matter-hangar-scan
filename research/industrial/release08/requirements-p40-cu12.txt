@@ -1,0 +1,14 @@
+# Isolated Windows x64 Python 3.11 environment for strict static capture only.
+# Do not install over the running desktop or shared rebuild environment.
+absl-py==2.5.1
+etils==1.15.0
+fsspec==2026.9.0
+libigl==2.6.3
+mujoco-core==4.2.0
+mujoco-warp==4.2.0
+numpy==2.4.6
+scipy==1.17.1
+trimesh==5.2.5
+typing_extensions==4.16.0
+warp-lang @ https://github.com/NVIDIA/warp/releases/download/v1.20.1/warp_lang-1.20.1%2Bcu12-py3-none-win_amd64.whl#sha256=4a4a3fd19ccc7e90022fa680f7d4dc1b6cc10fa1af7f8c8c4046e52078841057
+zipp==4.1.2

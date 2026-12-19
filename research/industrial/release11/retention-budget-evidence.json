@@ -1,0 +1,21 @@
+{
+  "scope": "Read-only size accounting of prior 369-window and eight-view native archives; engineering capacity reference only",
+  "base_rows": 1296486195,
+  "base_raw_native_bytes": 10371889560,
+  "adaptive_windows": 369,
+  "adaptive_rows": 364238906,
+  "adaptive_raw_native_bytes": 2913911248,
+  "adaptive_distinct_coarse_archives": 15,
+  "adaptive_coarse_archive_bytes": 536676629,
+  "adaptive_json_metadata_bytes": 23498769,
+  "wrist_views": 8,
+  "wrist_archive_bytes": 53760812,
+  "wrist_largest_archive_bytes": 9133088,
+  "motion_json_bytes": 2116324,
+  "navigation_npz_bytes": 293876,
+  "short_fixed_mission_npz_bytes": 26008973,
+  "short_fixed_reference_npy_bytes": 143392976,
+  "reference_369_manifest_sha256": "d4a7e65330e1db54c45b4ce88928b9ad9ebe5355851228fe20d64909973aa884",
+  "wrist_receipt_sha256": "388ce0e4fdcdf05f7a7d2c6cd49973466d6ad69954acd373b92e4f8291d6aa14",
+  "limitations": "Prior coarse archives were reused across campaigns; fresh R11 logically reacquires coarse data per participating head per logical stage. No assumption of equivalent powered-scene coverage or retention."
+}

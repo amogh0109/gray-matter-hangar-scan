@@ -1,0 +1,61 @@
+{
+  "schema": "gray-matter.rover-power-evidence.v1",
+  "as_of": "2026-12-18",
+  "scope": "inactive supplemental evidence for future engineering profile; no historical input mutation or physical dispatch",
+  "model": "Robotnik RB-KAIROS+ UR12e AF:12.26",
+  "manufacturer": {
+    "catalogue_url": "https://drive.google.com/file/d/1lHFHk1OoQJGcwZ2O_ZWO1GloQJnmRG2G/view",
+    "catalogue_sha256": "1D4778E1E0D55935C70E4D955EAF09D69B19DAEFFD63780171DE77E5578C0727",
+    "dock_url": "https://drive.google.com/file/d/12DL1HKmjo93Kxh8UMrMdPVqOdKA9DVV-/view",
+    "dock_sha256": "DD95AF2A820B53EF5BD9A3D8F13DBD69955FE1D42530B24918EF6662DD25EB4F",
+    "order": "https://www.roscomponents.com/product/rb-kairos-plus/"
+  },
+  "battery": {
+    "nominal_voltage_v": 48,
+    "nominal_capacity_ah": 58,
+    "nominal_capacity_wh": 2784,
+    "catalogue_up_to_runtime_s": 39600,
+    "loaded_runtime_s": null,
+    "usable_wh": null
+  },
+  "charger": {
+    "included": true,
+    "catalogue_charging_power_w": 1200,
+    "actual_full_charge_s": null,
+    "ideal_nominal_empty_to_full_floor_s": 8352,
+    "credit_unverified_recharge": false
+  },
+  "base_outputs": {
+    "factory_published_outputs": ["12 V", "24 V", "VBATT"],
+    "nominal_selected_v": 24,
+    "published_continuous_a": null,
+    "published_peak_a": null,
+    "connector": null,
+    "factory_harness": null,
+    "source_capacity_verified": false
+  },
+  "camera": {
+    "model": "Zivid 2+ MR130",
+    "nominal_v": 24,
+    "idle_w": 15,
+    "tdp_w": 45,
+    "required_source_a": 5,
+    "required_source_rating_w": 120,
+    "actual_peak_w": null,
+    "source_url": "https://support.zivid.com/en/latest/camera/reference-articles/approved-power-supply-and-power-cables.html",
+    "datasheet_url": "https://www.zivid.com/hubfs/User%20guides%20and%20datasheets/Zivid%202%2B%20MR130%20Datasheet.pdf#page=14"
+  },
+  "arm": {
+    "model": "Universal Robots UR12e",
+    "moderate_program_w": 350,
+    "max_average_w": 615,
+    "dual_tool_nominal_max_w": 48,
+    "dual_tool_eligible_for_mr130": false,
+    "datasheet_url": "https://www.universal-robots.com/manuals/EN/TechSheets/UR12e_techsheet_pdf_online/UR12e_techsheet_en.pdf"
+  },
+  "perception_count": {"fixed_p40": 15, "reference_safety_lidar": 2, "reference_base_rgbd": 1, "reference_imu": 1, "mr130": 1, "total": 20},
+  "physical_ready": false,
+  "physical_dispatch_authorized": false,
+  "engineering_voltage_assumption": "factory-listed nominal 24 V, adequate current and regulation conditional and unverified",
+  "qualification_notes": "rover-power.md"
+}

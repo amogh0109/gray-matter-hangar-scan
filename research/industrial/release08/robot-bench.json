@@ -1,0 +1,4964 @@
+{
+  "source": {
+    "fusion.json": "161cc1c6a677b8163ba1095ce9a31c6c2208b23abe8862f2b0fbf9ccf01fec85",
+    "proposal.json": "149637de7d0a7866fcfdb915af52ab9270e08159b3dcbf512b5baa107384fb1f",
+    "display.bin": "42b17cf810550fed20a5da920a6d6b392714e92d67db4a3d895798f5034072f7"
+  },
+  "scope": "independent parked component bench only",
+  "cases": 52,
+  "ik": 43,
+  "planned": 41,
+  "settled": 41,
+  "returned": 41,
+  "seconds": 39.96321769998758,
+  "rows": [
+    {
+      "row": 639688789,
+      "estimated_frame": 0,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.14922967920645355,
+        -1.7501465709694406,
+        2.0065278569476477,
+        -2.7420912438733196,
+        -1.5459290995830264,
+        0.020844430181903233
+      ],
+      "estimated_aim_in_optical_m": [
+        -5.594088217236726e-07,
+        -4.412280419807679e-06,
+        1.3086992500773131
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1380,
+        "peak_speed_m_s": 8.283450074526989e-19,
+        "peak_accel_m_s2": 7.479011925289382e-17,
+        "peak_yaw_rad_s": 3.9655399948629347e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.5770543921581023,
+        "peak_joint_rad_s2": 1.0436269071798843,
+        "peak_wheel_rad_s2": 5.1080676471024795e-14,
+        "peak_torque_Nm": [
+          1.2213687251254375,
+          33.89348118766309,
+          49.78834056244579,
+          6.475829096053706,
+          0.06954234091262404,
+          0.04828854443381139
+        ],
+        "settled": 2,
+        "seed": 127,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1380,
+        "near_intervals": 0,
+        "internal_queries": 10901,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 593548152,
+      "estimated_frame": 0,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 594536844,
+      "estimated_frame": 19,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.8421345977340567,
+        -0.4007094423754899,
+        0.7844357988947231,
+        -3.1111319012971976,
+        -1.5350310037425166,
+        0.061319834848319654
+      ],
+      "estimated_aim_in_optical_m": [
+        -3.813300020139021e-06,
+        -1.6209467142092038e-05,
+        1.3783302621473534
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2364,
+        "peak_speed_m_s": 2.5444729554365883e-18,
+        "peak_accel_m_s2": 2.2931302206334594e-16,
+        "peak_yaw_rad_s": 9.494612612828109e-19,
+        "peak_yaw_accel_rad_s2": 8.295634228273027e-17,
+        "peak_joint_rad_s": 0.7867935454677131,
+        "peak_joint_rad_s2": 0.582161836186279,
+        "peak_wheel_rad_s2": 9.209749630193721e-14,
+        "peak_torque_Nm": [
+          3.661334583918994,
+          130.8212129163163,
+          47.59686787744908,
+          6.077834640780866,
+          0.10002706838733624,
+          0.1048461498106816
+        ],
+        "settled": 2,
+        "seed": 129,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2364,
+        "near_intervals": 0,
+        "internal_queries": 25380,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 526392955,
+      "estimated_frame": 19,
+      "solutions": 5,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.21298530035299493,
+        -1.5147904731372304,
+        1.8106503668706437,
+        -2.8641973781192105,
+        -1.5383035504709344,
+        0.02717609259971155
+      ],
+      "estimated_aim_in_optical_m": [
+        -8.730893439300169e-07,
+        -5.9332092171571205e-06,
+        1.3141932256814424
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1500,
+        "peak_speed_m_s": 1.3056284687818488e-18,
+        "peak_accel_m_s2": 9.697567606577495e-17,
+        "peak_yaw_rad_s": 4.666294253403575e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.6740833172405536,
+        "peak_joint_rad_s2": 1.0365511733020027,
+        "peak_wheel_rad_s2": 7.925548498112795e-14,
+        "peak_torque_Nm": [
+          1.7956719852545489,
+          54.22162015933963,
+          49.01737851088413,
+          6.388041865825251,
+          0.08443382911879846,
+          0.061467122081305656
+        ],
+        "settled": 2,
+        "seed": 130,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1500,
+        "near_intervals": 0,
+        "internal_queries": 13348,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 598327991,
+      "estimated_frame": 22,
+      "solutions": 1,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.627491173555617,
+        -3.3017366342517054,
+        1.6377732480070557,
+        -1.6820970923556775,
+        -1.5083680493056413,
+        -0.041289751499300496
+      ],
+      "estimated_aim_in_optical_m": [
+        3.1774017256007425e-07,
+        7.149311301357653e-06,
+        1.2764853025831917
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2084,
+        "peak_speed_m_s": 8.07279975459616e-19,
+        "peak_accel_m_s2": 5.214821552135607e-17,
+        "peak_yaw_rad_s": 8.409114393154106e-19,
+        "peak_yaw_accel_rad_s2": 6.221725671204768e-17,
+        "peak_joint_rad_s": 0.7862572225827635,
+        "peak_joint_rad_s2": 0.6993641679545526,
+        "peak_wheel_rad_s2": 7.11147996424634e-14,
+        "peak_torque_Nm": [
+          2.231208948703684,
+          95.27738133846849,
+          52.31685741284938,
+          6.392708784259131,
+          0.08275432862106921,
+          0.06627267463073551
+        ],
+        "settled": 2,
+        "seed": 131,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2084,
+        "near_intervals": 0,
+        "internal_queries": 21420,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 562108759,
+      "estimated_frame": 23,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.4727294626996593,
+        -3.2676705969846087,
+        1.666272275200738,
+        -1.7274133673304175,
+        -1.5740876678783662,
+        -0.034158347841241124
+      ],
+      "estimated_aim_in_optical_m": [
+        7.471414291953388e-07,
+        6.731494744643962e-06,
+        1.277326472835789
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2052,
+        "peak_speed_m_s": 6.626628896150871e-19,
+        "peak_accel_m_s2": 5.2908387930532697e-17,
+        "peak_yaw_rad_s": 5.184771392664982e-19,
+        "peak_yaw_accel_rad_s2": 5.1847713926706414e-17,
+        "peak_joint_rad_s": 0.785960149675319,
+        "peak_joint_rad_s2": 0.7156347209001934,
+        "peak_wheel_rad_s2": 8.297546177486936e-14,
+        "peak_torque_Nm": [
+          1.9027480187035095,
+          92.69719834004354,
+          52.290007162327974,
+          6.401293169041019,
+          0.09164762401616133,
+          0.06235990684194578
+        ],
+        "settled": 2,
+        "seed": 132,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2052,
+        "near_intervals": 0,
+        "internal_queries": 20576,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 598341631,
+      "estimated_frame": 22,
+      "solutions": 3,
+      "go": false,
+      "returned": false,
+      "planning_rejections": [
+        "measured clearance: r08_mr130",
+        "measured clearance: r08_mr130",
+        "measured clearance: r08_col_wrist2"
+      ]
+    },
+    {
+      "row": 599070155,
+      "estimated_frame": 22,
+      "solutions": 3,
+      "go": false,
+      "returned": false,
+      "planning_rejections": [
+        "measured clearance: r08_mr130",
+        "measured clearance: r08_col_wrist2",
+        "measured clearance: r08_col_upperarm"
+      ]
+    },
+    {
+      "row": 564400400,
+      "estimated_frame": 9,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.6277543396143762,
+        -1.5268421385329047,
+        1.38392255806738,
+        -3.0370223306527775,
+        -1.6586101718612514,
+        0.04370159030373008
+      ],
+      "estimated_aim_in_optical_m": [
+        -5.794961493695364e-07,
+        -8.09004145247566e-06,
+        1.321892277007093
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1796,
+        "peak_speed_m_s": 1.024247050123415e-18,
+        "peak_accel_m_s2": 9.948956720032245e-17,
+        "peak_yaw_rad_s": 5.055152107853874e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.7841110884487738,
+        "peak_joint_rad_s2": 0.8805214362949676,
+        "peak_wheel_rad_s2": 7.588177887904253e-14,
+        "peak_torque_Nm": [
+          2.0076326449252275,
+          51.52234249090795,
+          49.482714031342184,
+          6.48301882330116,
+          0.17377536510604208,
+          0.07599586801760402
+        ],
+        "settled": 2,
+        "seed": 135,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1796,
+        "near_intervals": 0,
+        "internal_queries": 16874,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 565360127,
+      "estimated_frame": 18,
+      "solutions": 1,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.12879042668824078,
+        -0.1850199093076601,
+        1.8571240420005324,
+        -3.4295663882062515,
+        1.4789754994542545,
+        -0.7460899748072409
+      ],
+      "estimated_aim_in_optical_m": [
+        -0.0006823235186859539,
+        0.00021366858060836713,
+        1.2612686332658185
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 3612,
+        "peak_speed_m_s": 1.4197388580233616e-18,
+        "peak_accel_m_s2": 9.053919611057539e-17,
+        "peak_yaw_rad_s": 6.058182589189848e-20,
+        "peak_yaw_accel_rad_s2": 5.1847713926706424e-18,
+        "peak_joint_rad_s": 0.7853850018897515,
+        "peak_joint_rad_s2": 0.3321467411794954,
+        "peak_wheel_rad_s2": 8.382428337325539e-14,
+        "peak_torque_Nm": [
+          0.2252279275360528,
+          89.36416057483731,
+          41.356001304415805,
+          5.717626203006063,
+          2.4536095253207684,
+          0.9048475435053255
+        ],
+        "settled": 2,
+        "seed": 136,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 3612,
+        "near_intervals": 0,
+        "internal_queries": 64067,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 676709178,
+      "estimated_frame": 17,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.04246650317192792,
+        -2.808755703315398,
+        1.9020825923413218,
+        -1.8918679294846261,
+        -1.812728329802502,
+        -0.008513880170655297
+      ],
+      "estimated_aim_in_optical_m": [
+        2.19855146506992e-06,
+        5.01314985734691e-06,
+        1.2823389026224603
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1620,
+        "peak_speed_m_s": 8.003470307107832e-19,
+        "peak_accel_m_s2": 6.649311761794986e-17,
+        "peak_yaw_rad_s": 4.02076110130953e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.7806574245673132,
+        "peak_joint_rad_s2": 1.0440937367773073,
+        "peak_wheel_rad_s2": 7.790527572023673e-14,
+        "peak_torque_Nm": [
+          1.4853273232199138,
+          57.23384517579099,
+          51.90634442981175,
+          6.485159604143634,
+          0.2613642639875185,
+          0.11423360118645064
+        ],
+        "settled": 2,
+        "seed": 137,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1620,
+        "near_intervals": 0,
+        "internal_queries": 14910,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 600522349,
+      "estimated_frame": 18,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [
+        "measured clearance: r08_mr130",
+        "measured clearance: r08_mr130"
+      ],
+      "nominal_q": [
+        -0.8551069842810678,
+        -1.0416712272034379,
+        1.8994051127424219,
+        -1.789063255381318,
+        0.0755519099079617,
+        -0.05487081572805457
+      ],
+      "estimated_aim_in_optical_m": [
+        -0.0001824209403008814,
+        0.0006210689421718568,
+        1.339339769074773
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2268,
+        "peak_speed_m_s": 1.6098360873617687e-18,
+        "peak_accel_m_s2": 1.286454174325112e-16,
+        "peak_yaw_rad_s": 5.654704590797831e-19,
+        "peak_yaw_accel_rad_s2": 4.1478171141365133e-17,
+        "peak_joint_rad_s": 0.7871418770561707,
+        "peak_joint_rad_s2": 0.6180520999068295,
+        "peak_wheel_rad_s2": 7.706905258286778e-14,
+        "peak_torque_Nm": [
+          1.9500061727031857,
+          80.37993000023383,
+          41.729154484255,
+          5.69218840355088,
+          2.0493682930419146,
+          0.8699289272137145
+        ],
+        "settled": 2,
+        "seed": 138,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2268,
+        "near_intervals": 0,
+        "internal_queries": 30612,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 599778543,
+      "estimated_frame": 22,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 599082122,
+      "estimated_frame": 22,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [
+        "measured clearance: r08_mr130",
+        "measured clearance: r08_mr130"
+      ],
+      "nominal_q": [
+        0.7090080935228299,
+        -0.7265963550728818,
+        1.8468166011946767,
+        1.4829236255541676,
+        -1.2052243809883467,
+        -0.16232879418267868
+      ],
+      "estimated_aim_in_optical_m": [
+        -7.819774052231221e-06,
+        1.286639227238151e-05,
+        1.373929537401089
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 4260,
+        "peak_speed_m_s": 1.204871038898678e-18,
+        "peak_accel_m_s2": 8.659043883268876e-17,
+        "peak_yaw_rad_s": 8.506265566100232e-20,
+        "peak_yaw_accel_rad_s2": 7.77715708900596e-18,
+        "peak_joint_rad_s": 0.7866747896351061,
+        "peak_joint_rad_s2": 0.2721464313740096,
+        "peak_wheel_rad_s2": 4.924058031188777e-14,
+        "peak_torque_Nm": [
+          0.16652207244370348,
+          85.620564841442,
+          41.315664572517925,
+          6.117307836593444,
+          0.812209462892973,
+          0.35068948767856134
+        ],
+        "settled": 2,
+        "seed": 140,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 4260,
+        "near_intervals": 0,
+        "internal_queries": 85487,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 524251871,
+      "estimated_frame": 14,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 679057219,
+      "estimated_frame": 14,
+      "solutions": 1,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.07229873794567604,
+        -3.2011742064201467,
+        1.7329896865759902,
+        -1.8361204053509814,
+        -1.8497186810429185,
+        -0.01056160092374157
+      ],
+      "estimated_aim_in_optical_m": [
+        2.5509564785062416e-06,
+        5.961115300406883e-06,
+        1.278954114648577
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1988,
+        "peak_speed_m_s": 7.964531777210516e-19,
+        "peak_accel_m_s2": 5.981750517573717e-17,
+        "peak_yaw_rad_s": 2.187325431283631e-19,
+        "peak_yaw_accel_rad_s2": 2.073908557068256e-17,
+        "peak_joint_rad_s": 0.786272425086849,
+        "peak_joint_rad_s2": 0.7514581125771969,
+        "peak_wheel_rad_s2": 7.98083156462134e-14,
+        "peak_torque_Nm": [
+          0.9479570354844375,
+          86.92485928512235,
+          52.206343021285676,
+          6.419911323932483,
+          0.21230066380890272,
+          0.09388103146323899
+        ],
+        "settled": 2,
+        "seed": 142,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1988,
+        "near_intervals": 0,
+        "internal_queries": 19619,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 521809785,
+      "estimated_frame": 14,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [
+        "measured clearance: r08_mr130"
+      ],
+      "nominal_q": [
+        -1.563048269361179,
+        -0.8435662199627229,
+        1.8282809476354491,
+        -1.5981879359235314,
+        0.2961386121905,
+        -0.0007483680061221485
+      ],
+      "estimated_aim_in_optical_m": [
+        -2.888067091098845e-05,
+        2.3368039104937344e-05,
+        1.3298942771070306
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2484,
+        "peak_speed_m_s": 1.4690865654169092e-18,
+        "peak_accel_m_s2": 1.0959510007968148e-16,
+        "peak_yaw_rad_s": 1.1831747051514005e-18,
+        "peak_yaw_accel_rad_s2": 1.2443451342409541e-16,
+        "peak_joint_rad_s": 0.7846074245916211,
+        "peak_joint_rad_s2": 0.5415151704791787,
+        "peak_wheel_rad_s2": 8.03358921772727e-14,
+        "peak_torque_Nm": [
+          2.878703766789741,
+          89.19328154499804,
+          41.642800478412546,
+          5.68511374745851,
+          1.7901141488307513,
+          0.7425603838567609
+        ],
+        "settled": 2,
+        "seed": 143,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2484,
+        "near_intervals": 0,
+        "internal_queries": 36023,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 523187754,
+      "estimated_frame": 14,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 681641278,
+      "estimated_frame": 14,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.23266348434193684,
+        -1.3638379155943579,
+        1.2416768152083855,
+        -3.074784410742181,
+        -1.505863390949446,
+        0.03873981604255313
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.793119217793123e-06,
+        -9.296217586218791e-06,
+        1.3289952248593224
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1932,
+        "peak_speed_m_s": 2.0045114339115504e-18,
+        "peak_accel_m_s2": 1.5671785372834883e-16,
+        "peak_yaw_rad_s": 2.543778464529036e-19,
+        "peak_yaw_accel_rad_s2": 2.3331471267017864e-17,
+        "peak_joint_rad_s": 0.7842040684932922,
+        "peak_joint_rad_s2": 0.7835127833113242,
+        "peak_wheel_rad_s2": 7.73587416898553e-14,
+        "peak_torque_Nm": [
+          0.9364598617003936,
+          65.94251606871241,
+          49.314534515310164,
+          6.4101529870419816,
+          0.046451487285173454,
+          0.052066951048141984
+        ],
+        "settled": 2,
+        "seed": 145,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1932,
+        "near_intervals": 0,
+        "internal_queries": 17600,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 685333670,
+      "estimated_frame": 23,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 686813046,
+      "estimated_frame": 23,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [
+        "measured clearance: r08_mr130",
+        "measured clearance: r08_mr130"
+      ],
+      "nominal_q": [
+        -1.0338486316816833,
+        -1.138404587417914,
+        1.498424379963853,
+        -1.288238216422861,
+        0.6242985488418139,
+        -0.03430928516091999
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.4300292460134312e-05,
+        -1.859366634554549e-05,
+        1.3432611590535033
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2796,
+        "peak_speed_m_s": 1.8242089766794857e-18,
+        "peak_accel_m_s2": 1.523710894156449e-16,
+        "peak_yaw_rad_s": 5.444009962306053e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.7852696057652432,
+        "peak_joint_rad_s2": 0.46133500972054264,
+        "peak_wheel_rad_s2": 8.649730440640348e-14,
+        "peak_torque_Nm": [
+          1.6027040887261366,
+          85.92648716528241,
+          48.33908214626663,
+          5.703228388333317,
+          2.189291979173091,
+          0.9145482080497891
+        ],
+        "settled": 2,
+        "seed": 147,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2796,
+        "near_intervals": 0,
+        "internal_queries": 34411,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 688303716,
+      "estimated_frame": 4,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.13556385828490758,
+        -1.0117486779719087,
+        1.4097703594257398,
+        -3.023614691135786,
+        -1.4796301937789127,
+        0.035478759373396465
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.9109973802694524e-06,
+        -8.962106058940655e-06,
+        1.3288026494072094
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1772,
+        "peak_speed_m_s": 2.3999187080828392e-18,
+        "peak_accel_m_s2": 1.5779066105472256e-16,
+        "peak_yaw_rad_s": 6.286661894945982e-19,
+        "peak_yaw_accel_rad_s2": 5.1847713926706395e-17,
+        "peak_joint_rad_s": 0.7835697661697177,
+        "peak_joint_rad_s2": 0.899581267289995,
+        "peak_wheel_rad_s2": 8.979763146264419e-14,
+        "peak_torque_Nm": [
+          1.5234103486298716,
+          95.95880849802566,
+          47.20352663557891,
+          6.196824538005346,
+          0.12505335344395924,
+          0.08716521526548902
+        ],
+        "settled": 2,
+        "seed": 148,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1772,
+        "near_intervals": 0,
+        "internal_queries": 17174,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 689236578,
+      "estimated_frame": 4,
+      "solutions": 5,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.22136807622639235,
+        -2.3049492413216255,
+        2.171286525487314,
+        -2.344964046213478,
+        -1.4134463477799206,
+        -0.009807917458229313
+      ],
+      "estimated_aim_in_optical_m": [
+        -7.821129261037507e-07,
+        2.404074357365005e-07,
+        1.2939894986863236
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1340,
+        "peak_speed_m_s": 7.655228746697474e-19,
+        "peak_accel_m_s2": 6.488547051134093e-17,
+        "peak_yaw_rad_s": 7.282983565642038e-19,
+        "peak_yaw_accel_rad_s2": 5.1847713926706395e-17,
+        "peak_joint_rad_s": 0.5319646576908398,
+        "peak_joint_rad_s2": 1.0220729787892846,
+        "peak_wheel_rad_s2": 4.842650323124628e-14,
+        "peak_torque_Nm": [
+          2.176820948904203,
+          21.01353257316226,
+          50.894456878960604,
+          6.536645980798772,
+          0.24392958299521889,
+          0.08993711197702385
+        ],
+        "settled": 2,
+        "seed": 149,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1340,
+        "near_intervals": 0,
+        "internal_queries": 10559,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 561011322,
+      "estimated_frame": 4,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 524696483,
+      "estimated_frame": 59,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.2574397616425386,
+        -1.6508901258114268,
+        1.9468169086254565,
+        -2.777865001097125,
+        -1.2625601287770831,
+        0.006734724184214823
+      ],
+      "estimated_aim_in_optical_m": [
+        -2.4330959574048183e-06,
+        -5.177197162975489e-06,
+        1.3119147339240436
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1420,
+        "peak_speed_m_s": 1.1226916455912391e-18,
+        "peak_accel_m_s2": 7.923588240450173e-17,
+        "peak_yaw_rad_s": 2.592385696337209e-19,
+        "peak_yaw_accel_rad_s2": 3.110862835602384e-17,
+        "peak_joint_rad_s": 0.6071777206728421,
+        "peak_joint_rad_s2": 1.0372113709197994,
+        "peak_wheel_rad_s2": 4.819536977367761e-14,
+        "peak_torque_Nm": [
+          0.966923922547623,
+          42.07269002211884,
+          49.20888114411787,
+          6.404152551850187,
+          0.4534508149077403,
+          0.193875563648421
+        ],
+        "settled": 2,
+        "seed": 151,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1420,
+        "near_intervals": 0,
+        "internal_queries": 12532,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 477038248,
+      "estimated_frame": 59,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 523931474,
+      "estimated_frame": 59,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.1270164601749383,
+        -1.0926134522419562,
+        1.521957348565323,
+        -2.9886589444605125,
+        -1.4795983326262567,
+        0.0326407702645236
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.727495509327992e-06,
+        -8.205172108755043e-06,
+        1.3248966992218296
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1668,
+        "peak_speed_m_s": 2.087092116753156e-18,
+        "peak_accel_m_s2": 1.412669785369528e-16,
+        "peak_yaw_rad_s": 4.601484610995194e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.780769633236075,
+        "peak_joint_rad_s2": 0.9925335765521459,
+        "peak_wheel_rad_s2": 7.608873387659458e-14,
+        "peak_torque_Nm": [
+          1.6625052545925036,
+          89.48282671952445,
+          46.86327976162448,
+          6.214222524892263,
+          0.1380718624106479,
+          0.08925999044035006
+        ],
+        "settled": 2,
+        "seed": 153,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1668,
+        "near_intervals": 0,
+        "internal_queries": 15948,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 591785625,
+      "estimated_frame": 27,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.1506178822824439,
+        -1.9654173387034695,
+        2.1028799555041253,
+        -2.632156655051621,
+        -1.3299823080671964,
+        0.0014596046956940074
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.710534927895635e-06,
+        -3.1431937933534826e-06,
+        1.304328541739744
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1316,
+        "peak_speed_m_s": 6.919491578813987e-19,
+        "peak_accel_m_s2": 4.917344256762865e-17,
+        "peak_yaw_rad_s": 3.6617447960792986e-19,
+        "peak_yaw_accel_rad_s2": 2.0739085570682564e-17,
+        "peak_joint_rad_s": 0.5197574153492714,
+        "peak_joint_rad_s2": 1.037431053422666,
+        "peak_wheel_rad_s2": 4.8575266560218395e-14,
+        "peak_torque_Nm": [
+          1.151291308044852,
+          21.052713650444705,
+          50.7859999500594,
+          6.577377213291848,
+          0.3532229483889333,
+          0.14700625805694462
+        ],
+        "settled": 2,
+        "seed": 154,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1316,
+        "near_intervals": 0,
+        "internal_queries": 10372,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 591086449,
+      "estimated_frame": 27,
+      "solutions": 1,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.3504249944611894,
+        -0.26458650627624636,
+        0.7766541961674157,
+        -0.6243065660073422,
+        1.1181884890798075,
+        -0.019921450470305555
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.9610585115728205e-05,
+        -2.977995633551833e-05,
+        1.433749306929763
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 3268,
+        "peak_speed_m_s": 2.4414113752946365e-18,
+        "peak_accel_m_s2": 1.6770379350136354e-16,
+        "peak_yaw_rad_s": 2.414159179711429e-19,
+        "peak_yaw_accel_rad_s2": 2.59238569633532e-17,
+        "peak_joint_rad_s": 0.7852076753314893,
+        "peak_joint_rad_s2": 0.3765411594984669,
+        "peak_wheel_rad_s2": 7.302174651866324e-14,
+        "peak_torque_Nm": [
+          0.8067902662863933,
+          129.59709260293826,
+          43.178303366239106,
+          5.68938292271127,
+          1.7913645506073421,
+          0.7445519324200666
+        ],
+        "settled": 2,
+        "seed": 155,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 3268,
+        "near_intervals": 0,
+        "internal_queries": 40590,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 519163916,
+      "estimated_frame": 43,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.24985123717401667,
+        -2.467413749510835,
+        1.9265201715255797,
+        -2.6537509722375767,
+        -1.8709586544993813,
+        0.0334085943895689
+      ],
+      "estimated_aim_in_optical_m": [
+        1.9110717599823447e-06,
+        -2.3490105276885442e-06,
+        1.2978070925133762
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1444,
+        "peak_speed_m_s": 7.819873220838196e-19,
+        "peak_accel_m_s2": 7.137080686039575e-17,
+        "peak_yaw_rad_s": 2.851624265968853e-19,
+        "peak_yaw_accel_rad_s2": 2.0739085570682567e-17,
+        "peak_joint_rad_s": 0.6213134997280182,
+        "peak_joint_rad_s2": 1.0271872223543976,
+        "peak_wheel_rad_s2": 4.869488295528906e-14,
+        "peak_torque_Nm": [
+          1.1144526649726838,
+          34.76471087805648,
+          51.68615738452981,
+          6.867015494558205,
+          0.2728370799896089,
+          0.1068510865926448
+        ],
+        "settled": 2,
+        "seed": 156,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1444,
+        "near_intervals": 0,
+        "internal_queries": 12929,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 517900095,
+      "estimated_frame": 31,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.8810155037199253,
+        -1.9015424388687148,
+        1.6358669926200087,
+        -2.8944841246205018,
+        -0.9764267268682204,
+        -0.0019049048197013149
+      ],
+      "estimated_aim_in_optical_m": [
+        -4.309809931517662e-06,
+        -6.898511542272057e-06,
+        1.3155641741575994
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1588,
+        "peak_speed_m_s": 5.841309259766859e-19,
+        "peak_accel_m_s2": 5.547561026324774e-17,
+        "peak_yaw_rad_s": 8.328039049477218e-19,
+        "peak_yaw_accel_rad_s2": 8.295634228273023e-17,
+        "peak_joint_rad_s": 0.7548706593839227,
+        "peak_joint_rad_s2": 1.0459405553175372,
+        "peak_wheel_rad_s2": 5.1003015851483515e-14,
+        "peak_torque_Nm": [
+          2.8883840264233354,
+          27.000239977811308,
+          50.28587702885506,
+          6.647933446331058,
+          0.5742149772050543,
+          0.24060219871520327
+        ],
+        "settled": 2,
+        "seed": 157,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1588,
+        "near_intervals": 0,
+        "internal_queries": 14917,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 516434044,
+      "estimated_frame": 37,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.5079291383402824,
+        -2.795299818978349,
+        1.3071416341803743,
+        -1.635064009162914,
+        -2.104828006121362,
+        0.01134409734788647
+      ],
+      "estimated_aim_in_optical_m": [
+        8.997688232539402e-06,
+        -1.4276324738264623e-05,
+        1.2847021071469125
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1868,
+        "peak_speed_m_s": 6.475813184689524e-19,
+        "peak_accel_m_s2": 5.631881896279228e-17,
+        "peak_yaw_rad_s": 3.6293399748703864e-19,
+        "peak_yaw_accel_rad_s2": 4.1478171141365115e-17,
+        "peak_joint_rad_s": 0.7851103605155846,
+        "peak_joint_rad_s2": 0.8273460085269968,
+        "peak_wheel_rad_s2": 7.877365641980411e-14,
+        "peak_torque_Nm": [
+          1.3167861185183949,
+          83.48695675410109,
+          53.449714158719324,
+          6.55842079496029,
+          0.4074054518623625,
+          0.16714121486361627
+        ],
+        "settled": 2,
+        "seed": 158,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1868,
+        "near_intervals": 0,
+        "internal_queries": 18299,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 597726116,
+      "estimated_frame": 35,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.3466245981137407,
+        -2.710720578453233,
+        1.9966246622447983,
+        -2.1721212239509122,
+        -1.5042500361252664,
+        -0.014635506503572067
+      ],
+      "estimated_aim_in_optical_m": [
+        6.565683790171663e-08,
+        2.4376792480684806e-06,
+        1.28684014634488
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1572,
+        "peak_speed_m_s": 7.027565081257104e-19,
+        "peak_accel_m_s2": 5.846590959801357e-17,
+        "peak_yaw_rad_s": 7.793359499608052e-19,
+        "peak_yaw_accel_rad_s2": 5.1847713926706395e-17,
+        "peak_joint_rad_s": 0.7393224511464392,
+        "peak_joint_rad_s2": 1.0431563770040397,
+        "peak_wheel_rad_s2": 6.476137868734006e-14,
+        "peak_torque_Nm": [
+          2.2956672408325316,
+          48.012101735171065,
+          51.45537819934969,
+          6.5257211508891215,
+          0.073581756430999,
+          0.032141631423127204
+        ],
+        "settled": 2,
+        "seed": 159,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1572,
+        "near_intervals": 0,
+        "internal_queries": 13592,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 597234500,
+      "estimated_frame": 33,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.11960350475041928,
+        -2.3466098654202425,
+        2.0644817794109915,
+        -2.528991431555386,
+        -1.75108419619445,
+        0.020480618167567997
+      ],
+      "estimated_aim_in_optical_m": [
+        1.2463644722751632e-06,
+        -1.3725629340877177e-06,
+        1.2968111943561627
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1364,
+        "peak_speed_m_s": 7.405035038823411e-19,
+        "peak_accel_m_s2": 5.982193888533653e-17,
+        "peak_yaw_rad_s": 1.8632772192447838e-19,
+        "peak_yaw_accel_rad_s2": 2.592385696335319e-17,
+        "peak_joint_rad_s": 0.5597597334730227,
+        "peak_joint_rad_s2": 1.036672458896759,
+        "peak_wheel_rad_s2": 4.651822964011468e-14,
+        "peak_torque_Nm": [
+          0.847671820676489,
+          20.924463380540335,
+          50.64728137751862,
+          6.762467664712175,
+          0.18883764973446587,
+          0.07260538619525449
+        ],
+        "settled": 2,
+        "seed": 160,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1364,
+        "near_intervals": 0,
+        "internal_queries": 11216,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 595741609,
+      "estimated_frame": 31,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 517203631,
+      "estimated_frame": 31,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.4722983657811391,
+        -1.4807874906246772,
+        1.6865695174305213,
+        -2.9097205019026844,
+        -1.230827685595537,
+        0.012791566015972906
+      ],
+      "estimated_aim_in_optical_m": [
+        -2.894966294339496e-06,
+        -6.9152462235932965e-06,
+        1.3180201834853447
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1564,
+        "peak_speed_m_s": 1.1778429985097464e-18,
+        "peak_accel_m_s2": 9.298894496341135e-17,
+        "peak_yaw_rad_s": 5.557426836518838e-19,
+        "peak_yaw_accel_rad_s2": 4.1478171141365146e-17,
+        "peak_joint_rad_s": 0.7318362732233864,
+        "peak_joint_rad_s2": 1.0421282015879219,
+        "peak_wheel_rad_s2": 5.2891221383489536e-14,
+        "peak_torque_Nm": [
+          1.8158415825864733,
+          57.39828710295883,
+          49.40555634693004,
+          6.39789849493046,
+          0.40692473537963036,
+          0.173859122564843
+        ],
+        "settled": 2,
+        "seed": 162,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1564,
+        "near_intervals": 0,
+        "internal_queries": 14682,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 517983287,
+      "estimated_frame": 31,
+      "solutions": 1,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.9435765798370513,
+        -0.30306721238463835,
+        0.5855140036719509,
+        -0.5048716328079876,
+        1.1508088084106465,
+        0.0018298619002209292
+      ],
+      "estimated_aim_in_optical_m": [
+        -2.153565610662697e-05,
+        -3.640203642557571e-05,
+        1.4898624888703718
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 3300,
+        "peak_speed_m_s": 2.5171709232221625e-18,
+        "peak_accel_m_s2": 1.7208501852570294e-16,
+        "peak_yaw_rad_s": 5.460212372907683e-19,
+        "peak_yaw_accel_rad_s2": 6.221725671204764e-17,
+        "peak_joint_rad_s": 0.7849548298472763,
+        "peak_joint_rad_s2": 0.3717888697711169,
+        "peak_wheel_rad_s2": 7.885947204254206e-14,
+        "peak_torque_Nm": [
+          1.405818811770476,
+          133.14267080301084,
+          47.82332533733152,
+          5.691367767380167,
+          1.872504577815598,
+          0.7727136736691328
+        ],
+        "settled": 2,
+        "seed": 163,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 3300,
+        "near_intervals": 0,
+        "internal_queries": 39740,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 518692192,
+      "estimated_frame": 44,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [
+        "measured clearance: r08_mr130",
+        "measured clearance: r08_mr130"
+      ],
+      "nominal_q": [
+        -1.3926074844482201,
+        -0.8477214868970836,
+        1.7696267296622818,
+        -1.4528075034326167,
+        0.45061289163594376,
+        -0.021420199076803124
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.3148200230683749e-05,
+        -1.8728509968479745e-05,
+        1.3330900887040475
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2628,
+        "peak_speed_m_s": 1.6463746040691945e-18,
+        "peak_accel_m_s2": 1.1363609819148712e-16,
+        "peak_yaw_rad_s": 8.036395658645136e-19,
+        "peak_yaw_accel_rad_s2": 8.295634228273025e-17,
+        "peak_joint_rad_s": 0.7861137830246385,
+        "peak_joint_rad_s2": 0.5020548879171582,
+        "peak_wheel_rad_s2": 8.406541320874546e-14,
+        "peak_torque_Nm": [
+          2.3430197895876814,
+          91.07537822772247,
+          41.60547466012633,
+          5.6837125866521605,
+          1.8051811220610052,
+          0.7541979288992673
+        ],
+        "settled": 2,
+        "seed": 164,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2628,
+        "near_intervals": 0,
+        "internal_queries": 37689,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 519420668,
+      "estimated_frame": 44,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.01833962939326168,
+        -2.8841693907384593,
+        1.7896941659971872,
+        -1.662473897209236,
+        -1.8512545820035253,
+        -0.018252694758151843
+      ],
+      "estimated_aim_in_optical_m": [
+        2.5226970778308155e-06,
+        7.136928938888953e-06,
+        1.27868075540988
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1692,
+        "peak_speed_m_s": 5.907901360590776e-19,
+        "peak_accel_m_s2": 5.3702731190535595e-17,
+        "peak_yaw_rad_s": 4.609838978961898e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.7810615567014397,
+        "peak_joint_rad_s2": 0.9689273300626744,
+        "peak_wheel_rad_s2": 8.665063455967711e-14,
+        "peak_torque_Nm": [
+          1.321464359340344,
+          66.20802114380085,
+          52.242893992851386,
+          6.4404168921982015,
+          0.28676438203686944,
+          0.12961055120084952
+        ],
+        "settled": 2,
+        "seed": 165,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1692,
+        "near_intervals": 0,
+        "internal_queries": 16458,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 476269302,
+      "estimated_frame": 44,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.5623760536844168,
+        -3.091529804219342,
+        1.8144815396850955,
+        -1.9924720220745447,
+        -1.459164920358857,
+        -0.028248434767517035
+      ],
+      "estimated_aim_in_optical_m": [
+        -6.043932816116732e-08,
+        4.421444586039103e-06,
+        1.2814702509420315
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1884,
+        "peak_speed_m_s": 6.635129441651704e-19,
+        "peak_accel_m_s2": 5.515706451962237e-17,
+        "peak_yaw_rad_s": 8.392848691891251e-19,
+        "peak_yaw_accel_rad_s2": 6.221725671204768e-17,
+        "peak_joint_rad_s": 0.785842544292395,
+        "peak_joint_rad_s2": 0.8169473692761664,
+        "peak_wheel_rad_s2": 8.73510070070042e-14,
+        "peak_torque_Nm": [
+          2.2727921451010817,
+          78.52986493885601,
+          52.0396676613299,
+          6.447586386192209,
+          0.079343720391291,
+          0.0497581953269857
+        ],
+        "settled": 2,
+        "seed": 166,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1884,
+        "near_intervals": 0,
+        "internal_queries": 18416,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 590976842,
+      "estimated_frame": 48,
+      "solutions": 1,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.45200078289370604,
+        -3.2023064574280813,
+        1.7026371115030048,
+        -1.7158286014538657,
+        -2.030632668491993,
+        -0.006660780290436172
+      ],
+      "estimated_aim_in_optical_m": [
+        3.7847700259168934e-06,
+        7.409509252293001e-06,
+        1.2769933160502
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1988,
+        "peak_speed_m_s": 5.956803836163816e-19,
+        "peak_accel_m_s2": 5.278518926126728e-17,
+        "peak_yaw_rad_s": 2.740295983745858e-19,
+        "peak_yaw_accel_rad_s2": 2.0739085570682564e-17,
+        "peak_joint_rad_s": 0.7869313260874131,
+        "peak_joint_rad_s2": 0.7520878389686514,
+        "peak_wheel_rad_s2": 8.362470042416502e-14,
+        "peak_torque_Nm": [
+          0.8922114945208379,
+          87.99656659782713,
+          52.269404215253665,
+          6.403555594958741,
+          0.3193574295310032,
+          0.13638002401447524
+        ],
+        "settled": 2,
+        "seed": 167,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1988,
+        "near_intervals": 0,
+        "internal_queries": 21104,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 591997276,
+      "estimated_frame": 50,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.7449774516073495,
+        -2.0441920918370253,
+        1.7120635144304344,
+        -2.7277634974562566,
+        -2.052770895550921,
+        0.05804746094076655
+      ],
+      "estimated_aim_in_optical_m": [
+        -5.7634766887029124e-05,
+        -3.824747486390334e-05,
+        1.3080094735783292
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1556,
+        "peak_speed_m_s": 7.156719580228321e-19,
+        "peak_accel_m_s2": 5.163122442044765e-17,
+        "peak_yaw_rad_s": 7.46931128756614e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.7163523854320942,
+        "peak_joint_rad_s2": 1.0295977308801163,
+        "peak_wheel_rad_s2": 5.1108836813108386e-14,
+        "peak_torque_Nm": [
+          2.225579222160338,
+          22.46522556242577,
+          50.958761959951694,
+          6.68393077037512,
+          0.5177647248246482,
+          0.2005924234128511
+        ],
+        "settled": 2,
+        "seed": 168,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1556,
+        "near_intervals": 0,
+        "internal_queries": 14642,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 653867758,
+      "estimated_frame": 52,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.2548116073032682,
+        -1.7159745564608404,
+        1.5295407816106863,
+        -2.983912480287978,
+        -1.5617016579314797,
+        0.033325328890898016
+      ],
+      "estimated_aim_in_optical_m": [
+        -8.469538441667219e-07,
+        -6.8709943399983264e-06,
+        1.315638859526669
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1660,
+        "peak_speed_m_s": 1.084062702068698e-18,
+        "peak_accel_m_s2": 7.79832483293756e-17,
+        "peak_yaw_rad_s": 2.798966431512038e-19,
+        "peak_yaw_accel_rad_s2": 2.59238569633532e-17,
+        "peak_joint_rad_s": 0.7813453474746207,
+        "peak_joint_rad_s2": 1.0015279429749557,
+        "peak_wheel_rad_s2": 4.743358860572483e-14,
+        "peak_torque_Nm": [
+          1.0545326997473576,
+          34.48499517559794,
+          50.06074301864895,
+          6.593772104118647,
+          0.05038330469894339,
+          0.047532402387658074
+        ],
+        "settled": 2,
+        "seed": 169,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1660,
+        "near_intervals": 0,
+        "internal_queries": 14189,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 655688758,
+      "estimated_frame": 33,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.9552395816094683,
+        -0.7664595666203355,
+        0.9057863963515413,
+        -0.7507305614543165,
+        1.0624461802224068,
+        -0.03378149816470757
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.8272021519216697e-05,
+        -2.5464291882992818e-05,
+        1.4001110316870284
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 3212,
+        "peak_speed_m_s": 2.890106203805494e-18,
+        "peak_accel_m_s2": 1.762837123440142e-16,
+        "peak_yaw_rad_s": 5.7052738332629665e-19,
+        "peak_yaw_accel_rad_s2": 4.1478171141365146e-17,
+        "peak_joint_rad_s": 0.7860665416508122,
+        "peak_joint_rad_s2": 0.3853533709184953,
+        "peak_wheel_rad_s2": 8.162040703589569e-14,
+        "peak_torque_Nm": [
+          1.612647799283637,
+          114.88721759074619,
+          50.46844491133174,
+          5.701270166788302,
+          2.083371082445607,
+          0.8692582475384465
+        ],
+        "settled": 2,
+        "seed": 170,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 3212,
+        "near_intervals": 0,
+        "internal_queries": 37767,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 654791853,
+      "estimated_frame": 52,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.0876352193865951,
+        -0.8741874436385104,
+        1.0829395750518744,
+        -0.9046137004828348,
+        0.8763694512231779,
+        -0.030526085896725782
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.6763480786718965e-05,
+        -2.336980083950113e-05,
+        1.3798404928494485
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 3036,
+        "peak_speed_m_s": 2.261985771546609e-18,
+        "peak_accel_m_s2": 1.5208870929433933e-16,
+        "peak_yaw_rad_s": 1.4379639409359991e-19,
+        "peak_yaw_accel_rad_s2": 1.0369542785341279e-17,
+        "peak_joint_rad_s": 0.7855383205516149,
+        "peak_joint_rad_s2": 0.4140988954465685,
+        "peak_wheel_rad_s2": 7.909947915426435e-14,
+        "peak_torque_Nm": [
+          0.4030374788748207,
+          107.3502698403731,
+          49.966095907860314,
+          5.698929171171253,
+          2.105879734138425,
+          0.8776924435282301
+        ],
+        "settled": 2,
+        "seed": 171,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 3036,
+        "near_intervals": 0,
+        "internal_queries": 34804,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 594380825,
+      "estimated_frame": 52,
+      "solutions": 0,
+      "go": false,
+      "returned": false,
+      "planning_rejections": []
+    },
+    {
+      "row": 593141435,
+      "estimated_frame": 50,
+      "solutions": 1,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -1.0862713107243924,
+        -0.42482296560880894,
+        0.8403055481289782,
+        -0.6745091317616483,
+        1.1202884034279594,
+        -0.02826993716557674
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.9081607607357443e-05,
+        -2.7524324942740375e-05,
+        1.416709847632086
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 3268,
+        "peak_speed_m_s": 1.807877616298151e-18,
+        "peak_accel_m_s2": 1.4314385273182442e-16,
+        "peak_yaw_rad_s": 5.184771392671324e-19,
+        "peak_yaw_accel_rad_s2": 6.221725671204766e-17,
+        "peak_joint_rad_s": 0.7858208691487099,
+        "peak_joint_rad_s2": 0.37683521255077457,
+        "peak_wheel_rad_s2": 9.599443702934466e-14,
+        "peak_torque_Nm": [
+          1.9747319295597465,
+          127.2824747020141,
+          45.738270134511,
+          5.693036215768632,
+          1.8675086231500162,
+          0.7785861688788509
+        ],
+        "settled": 2,
+        "seed": 173,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 3268,
+        "near_intervals": 0,
+        "internal_queries": 40726,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 643887592,
+      "estimated_frame": 54,
+      "solutions": 2,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.16283891545897178,
+        -0.6186801385765375,
+        0.950427297292825,
+        -3.1054712014906074,
+        -1.4766603759565178,
+        0.04957039644684116
+      ],
+      "estimated_aim_in_optical_m": [
+        -3.22259799324931e-06,
+        -1.3422784790717568e-05,
+        1.3576533279166014
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 2212,
+        "peak_speed_m_s": 2.034291866563756e-18,
+        "peak_accel_m_s2": 1.4960402045927477e-16,
+        "peak_yaw_rad_s": 3.7144342758636534e-19,
+        "peak_yaw_accel_rad_s2": 2.5923856963353188e-17,
+        "peak_joint_rad_s": 0.7835230941488406,
+        "peak_joint_rad_s2": 0.6379799432029487,
+        "peak_wheel_rad_s2": 7.969890147526037e-14,
+        "peak_torque_Nm": [
+          1.1226578721158684,
+          121.64540109964018,
+          48.02605604229454,
+          6.130770637583872,
+          0.0960265618557863,
+          0.08954034235462437
+        ],
+        "settled": 2,
+        "seed": 174,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 2212,
+        "near_intervals": 0,
+        "internal_queries": 22177,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 642857158,
+      "estimated_frame": 55,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        0.3163505327163645,
+        -1.415636960984169,
+        1.7450217578501768,
+        -2.8905003020997433,
+        -1.2903408476857932,
+        0.015175076334583917
+      ],
+      "estimated_aim_in_optical_m": [
+        -2.5165188527742632e-06,
+        -6.677953772293854e-06,
+        1.3176167241284915
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1532,
+        "peak_speed_m_s": 1.304919700033138e-18,
+        "peak_accel_m_s2": 9.342666462643921e-17,
+        "peak_yaw_rad_s": 4.723002690510912e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136513e-17,
+        "peak_joint_rad_s": 0.7072984404426446,
+        "peak_joint_rad_s2": 1.0458775401663067,
+        "peak_wheel_rad_s2": 4.886625081654357e-14,
+        "peak_torque_Nm": [
+          1.09080224971733,
+          62.40157999676719,
+          48.490318190212086,
+          6.330255165882994,
+          0.36504271870017985,
+          0.1664791123821095
+        ],
+        "settled": 2,
+        "seed": 175,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1532,
+        "near_intervals": 0,
+        "internal_queries": 14382,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 657869445,
+      "estimated_frame": 62,
+      "solutions": 6,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.16961279052782105,
+        -1.571788458808098,
+        1.920939902832297,
+        -2.807223239190527,
+        -1.5289156689928194,
+        0.02376461649749151
+      ],
+      "estimated_aim_in_optical_m": [
+        -8.314311340101854e-07,
+        -5.31987087859509e-06,
+        1.3123047499710736
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1436,
+        "peak_speed_m_s": 1.3444058944995274e-18,
+        "peak_accel_m_s2": 9.508727985655097e-17,
+        "peak_yaw_rad_s": 4.966038849542345e-19,
+        "peak_yaw_accel_rad_s2": 4.147817114136512e-17,
+        "peak_joint_rad_s": 0.6203397864230497,
+        "peak_joint_rad_s2": 1.0367101180674632,
+        "peak_wheel_rad_s2": 7.475544568248893e-14,
+        "peak_torque_Nm": [
+          1.6441998607114308,
+          48.68477245653315,
+          48.592354543537,
+          6.375228472200147,
+          0.09791144062204334,
+          0.06309057167745535
+        ],
+        "settled": 2,
+        "seed": 176,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1436,
+        "near_intervals": 0,
+        "internal_queries": 12410,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 660356721,
+      "estimated_frame": 65,
+      "solutions": 3,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.15226885490639264,
+        -1.3633814428271296,
+        1.2397622961817847,
+        -3.0746774122581035,
+        -1.4848130053386124,
+        0.037605286286409224
+      ],
+      "estimated_aim_in_optical_m": [
+        -1.921635936966929e-06,
+        -9.323970253785618e-06,
+        1.3291495014099364
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1932,
+        "peak_speed_m_s": 1.709492196135853e-18,
+        "peak_accel_m_s2": 1.4020194840440594e-16,
+        "peak_yaw_rad_s": 2.7625110076573265e-19,
+        "peak_yaw_accel_rad_s2": 2.59238569633532e-17,
+        "peak_joint_rad_s": 0.7853687811971225,
+        "peak_joint_rad_s2": 0.7846764693010488,
+        "peak_wheel_rad_s2": 7.920846554299711e-14,
+        "peak_torque_Nm": [
+          0.7698388709469816,
+          65.96804912990349,
+          49.32700798429269,
+          6.410501834734744,
+          0.05825967857933622,
+          0.052456729470564074
+        ],
+        "settled": 2,
+        "seed": 177,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1932,
+        "near_intervals": 0,
+        "internal_queries": 17442,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    },
+    {
+      "row": 660960804,
+      "estimated_frame": 61,
+      "solutions": 4,
+      "go": true,
+      "returned": true,
+      "planning_rejections": [],
+      "nominal_q": [
+        -0.5615417507520131,
+        -1.7145189151474503,
+        1.8444056721175266,
+        -2.8324030489334806,
+        -1.7766964489291706,
+        0.039680745211428815
+      ],
+      "estimated_aim_in_optical_m": [
+        7.019793140418396e-07,
+        -5.368756815504749e-06,
+        1.3111550351611376
+      ],
+      "hold": "",
+      "stats": {
+        "steps": 1484,
+        "peak_speed_m_s": 1.1054551753458916e-18,
+        "peak_accel_m_s2": 8.611713582245226e-17,
+        "peak_yaw_rad_s": 1.176295009712717e-18,
+        "peak_yaw_accel_rad_s2": 1.0369542785341273e-16,
+        "peak_joint_rad_s": 0.6555624046833793,
+        "peak_joint_rad_s2": 1.0286193736821159,
+        "peak_wheel_rad_s2": 4.8585218931396504e-14,
+        "peak_torque_Nm": [
+          2.7999856921725104,
+          37.30344668935195,
+          50.06928929144193,
+          6.508318849225688,
+          0.3166944733343003,
+          0.12331450043919372
+        ],
+        "settled": 2,
+        "seed": 178,
+        "encoder_stress_rad": 3.846153846153846e-05,
+        "note": "Nominal URDF controller, joint sensitivity from repeatability, no unit calibration",
+        "wrist": {
+          "fitted": true,
+          "min_clearance_m": 0.001376433191739437,
+          "bounds_m": {
+            "mr130/r08_col_wrist2": 0.01054574512447904,
+            "oa111/r08_col_wrist2": 0.001376433191739437,
+            "mr130/r08_vis_wrist2_vis0": 0.021445618372431287,
+            "oa111/r08_vis_wrist2_vis0": 0.0034900950843953127,
+            "mr130/r08_vis_wrist2_vis1": 0.08835226516973785,
+            "oa111/r08_vis_wrist2_vis1": 0.050409543835560025,
+            "mr130/r08_vis_wrist2_vis2": 0.010545747598943493,
+            "oa111/r08_vis_wrist2_vis2": 0.0036014812485623262
+          },
+          "verified_roll_deg": [
+            -90.0,
+            90.0
+          ],
+          "operating_roll_deg": [
+            -89.0,
+            89.0
+          ],
+          "fixed_mesh_contacts": [
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_mr130"
+              ],
+              "tool_xyz": [
+                -0.027232933255018903,
+                -0.06907557919122174,
+                0.04951218742604233
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_col_wrist3"
+              ],
+              "tool_xyz": [
+                -0.03690927240606333,
+                -0.0008549468027001686,
+                -0.003894324364135544
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            },
+            {
+              "parts": [
+                "r08_oa111",
+                "r08_vis_wrist3_vis0"
+              ],
+              "tool_xyz": [
+                -0.03135988224127702,
+                -0.0038624211394425634,
+                -0.0033121009987138773
+              ],
+              "kind": "triangle intersection",
+              "fixed": true,
+              "physical_fit_verified": false
+            }
+          ]
+        },
+        "ipc_queries": 0,
+        "intervals": 1484,
+        "near_intervals": 0,
+        "internal_queries": 13631,
+        "static_meshes": 0,
+        "moving_meshes": 21,
+        "method": "MuJoCo FK, convex separation and libigl AABB + IPC AdditiveCCD"
+      },
+      "events": []
+    }
+  ]
+}

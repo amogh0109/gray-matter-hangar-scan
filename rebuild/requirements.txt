@@ -1,0 +1,15 @@
+glfw==2.11.1
+libigl==2.6.3
+mujoco==4.2.0
+mujoco-core==4.2.0
+mujoco-studio==4.2.0
+mujoco-studio-wasm==4.2.0
+numpy==2.4.6
+plyfile==1.1.5
+pygame-ce==2.5.8
+PyOpenGL==4.0.0
+scipy==1.17.1
+trimesh==5.2.5
+websockets==17.4
+warp-lang==1.6.2
+ipctk==1.6.2

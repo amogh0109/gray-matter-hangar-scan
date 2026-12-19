@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "model": "FARO Focus Premium 200",
+  "us_package": "LS9-PU",
+  "package_reference_url": "https://www.lancaster.ne.gov/DocumentCenter/View/31425/C-26-0149-PDF#page=3",
+  "datasheet_alt_url": "https://media.faro.com/-/media/Project/FARO/FARO/FARO/Resources/1_BROCHURE/2024/FARO-Focus/AECO/CMO9773_Brochure_FocusPremiumMax_AECO_ENG_LT_Web.pdf?rev=079bc14b6d5a4d2883beb6bb0ec7e939#page=6",
+  "station_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "datasheet_url": "https://media.faro.com/-/media/Project/FARO/FARO/FARO/Resources/1_BROCHURE/2024/FARO-Focus/PSA/CMO11775_Brochure_FocusPremiumMax_PSA_ENG_LT_Web.pdf?rev=e7b59e77667e4d7daa040fb77767cb3a#page=6",
+  "manufacturer_url": "https://www.faro.com/en/Products/Hardware/Focus-Laser-Scanners",
+  "manual_url": "https://tpi.com.ro/wp-content/uploads/2024/11/Faro-Focus-Premium-Manual-EN.pdf#page=75",
+  "profiles_url": "https://knowledge.faro.com/Hardware/Focus/Focus/Laser_Scanner_Best_Practices",
+  "accessed": "2026-12-17",
+  "dimensions_m": [
+    0.23,
+    0.183,
+    0.103
+  ],
+  "mass_with_battery_kg": 4.4,
+  "range_m": [
+    0.5,
+    150.0
+  ],
+  "reflectance_assumed": 0.1,
+  "range_max_m_by_reflectance_pct": {
+    "2": 50,
+    "10": 150,
+    "90": 200
+  },
+  "fov_deg": {
+    "horizontal": 360,
+    "vertical": 300,
+    "elevation": [
+      -60,
+      90
+    ]
+  },
+  "geometry": "Two 150-degree sweeps. Full azimuth, local +Z up. Rotate local frame 180 degrees about X when inverted.",
+  "columns_per_turn": 40960,
+  "max_vertical_hz": 97,
+  "max_points_s": 2000000,
+  "profiles": {
+    "1/32": [
+      1280,
+      533
+    ],
+    "1/20": [
+      2048,
+      853
+    ],
+    "1/16": [
+      2560,
+      1067
+    ],
+    "1/10": [
+      4096,
+      1707
+    ],
+    "1/8": [
+      5120,
+      2133
+    ],
+    "1/5": [
+      8192,
+      3413
+    ],
+    "1/4": [
+      10240,
+      4267
+    ],
+    "1/2": [
+      20480,
+      8533
+    ],
+    "1/1": [
+      40960,
+      17067
+    ]
+  },
+  "profile_semantics": "Columns and rows rounded from angular pitch, full dome. 1/8 at 3x example in the 2022 manual shows under 181 s, not a timing calibration. No tile rescan assumed.",
+  "noise": {
+    "angular_sigma_arcsec": 19,
+    "range_sigma_m_10m": 0.0003,
+    "range_sigma_m_25m": 0.0004,
+    "noise_reference_points_s": 122000,
+    "range_error_m": 0.001,
+    "point_accuracy_m_10m": 0.002,
+    "point_accuracy_m_25m": 0.0035,
+    "extra_point_error_m_per_m_beyond_25": 0.0001,
+    "interpretation": "Dark grey range scatter. The complete 3D accuracy includes other errors. Do not add it again as independent radial noise. Validate fast-setting scatter and correlated bias separately.",
+    "assumed_dropout_fraction": 0.02
+  },
+  "power": {
+    "battery": "ACCS-PWR-0014",
+    "charger": "ACCS-PWR-0013",
+    "capacity_wh": 97.9,
+    "nominal_v": 14.4,
+    "external_v": 19,
+    "idle_w": 19,
+    "scan_w": 32,
+    "charge_w": 72,
+    "typical_runtime_s": 14400,
+    "typical_charge_s": 14400,
+    "charge_source": "https://www.scribd.com/document/1101005973/SCENE-2022-Training-Manual-EN-Jun22-pdf",
+    "policy": "Start with one full battery per head. Stop at the earlier of the Wh limit and typical operation time. No unsupervised recharge or swapping during a run.",
+    "charge_basis": "2022 training manual Lesson 1.13, approx 4 h in scanner. Current 200 variant not confirmed.",
+    "dock_charge_s": null
+  },
+  "restrictions": [
+    "Lab placement only. Installation not verified.",
+    "Automation option and LS Web API rights unconfirmed.",
+    "S09 requires a qualified inverted plate and locking fasteners. No compliant roof support selected."
+  ],
+  "manual_2024_url": "https://www.sepltd.com/wp-content/uploads/2024/10/FARO_Focus_User-Manual_EN_2024-10.pdf#page=52",
+  "timing": {
+    "clock": "full mirror turns at up to 97 Hz, two azimuth columns per turn",
+    "mode": "bounds only. No certified drive timing for selected resolution and quality. No extrapolation from cropped or strided runtime."
+  }
+}

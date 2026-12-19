@@ -1,0 +1,28 @@
+{
+  "source": "https://raw.githubusercontent.com/UniversalRobots/Universal_Robots_ROS2_Description/d2d53bb3dd80ff343852c01464474fd2aee18453/",
+  "sha256": {
+    "urdf/ur.urdf.xacro": "f5a9d09b8962401fd57f11eccdd18311b7b4da761ba5cbe576791f7ba9c1ea3e",
+    "urdf/ur_macro.xacro": "5e496360ce0f5c7e7302a49e93f65ae9f52a4a433689d2c08298ff0e9d1648bc",
+    "urdf/inc/ur_common.xacro": "70edfb657368ba53d3ab9717054cb1cbecba061229d2ffaa179ed0c43205f0f2",
+    "config/ur12e/default_kinematics.yaml": "4bf9a0dfdeb73d7a8b43171fd8a2cedffa9eaf6e342857df44229380e4ad2e49",
+    "config/ur12e/joint_limits.yaml": "de6b27680ef8ca8930d1902fc6869f49b9295dabbb40048eaa538f9d4796bc4b",
+    "config/ur12e/physical_parameters.yaml": "677931caf9cbaec19eedf7671b8070f345ca409de9ab4a99a4c11b75f918655a",
+    "config/ur12e/visual_parameters.yaml": "0e58b93fdce20ef92bf7321d6eb5eaf17aacdf8c146a7b0bf96deb37e0f68cdc",
+    "meshes/ur10e/collision/base.stl": "8a214f3f650e703fa081bd4bd8b1caeb0667598bec22d8b0e572efb97d06e957",
+    "meshes/ur10e/collision/shoulder.stl": "3f7c5f7ee742cf2d57130829be9f20b25625b3513d676ac5e20ca46ae84fd528",
+    "meshes/ur10e/collision/upperarm.stl": "663a935951c802b1c16ad7478e7ce754b2d48efb828bbe5d3915fb6bb51cd7db",
+    "meshes/ur10e/collision/forearm.stl": "7005ed835336ec03ce6a299a356c774bfe2ba989051e37b2a66406173dcb3c96",
+    "meshes/ur10e/collision/wrist1.stl": "1408c3a0a29385fefe30ed44fceca56d2254f51ea93c75c404976816992324cc",
+    "meshes/ur10e/collision/wrist2.stl": "4b9e74eab991af3dc9d38c3dfaad2c5bc69591fadc855f7966627ba4d0956579",
+    "meshes/ur10e/collision/wrist3.stl": "7038904dd03dfea56212191ac61d26746b379dbddfd517b905e13c01e1c12e6a",
+    "meshes/ur10e/visual/base.dae": "28226d95af8c1579a49fe69b62a00d9133a2a05258dad550bb9b583c80dc938f",
+    "meshes/ur10e/visual/shoulder.dae": "1c38a6afedfb8f064117da87b60c2dcb9ccd107f957e4c5e0a198f4c2bb63d36",
+    "meshes/ur10e/visual/upperarm.dae": "f9d2380d14127440f4a50ed79ab4e7562f86289cd6131016c3d49a3e7483e6ed",
+    "meshes/ur10e/visual/forearm.dae": "24d909834c380cceb0490181dae40bcdfcfa4a7fb0c6807d6e58794cdfadcf6e",
+    "meshes/ur10e/visual/wrist1.dae": "643717d042920313dd9daa81511bd9afa66a877625967e6dd8d359ec851b4237",
+    "meshes/ur10e/visual/wrist2.dae": "b820e8c8a4488563c7a21fe73bf2fa4038ec9f882dcf9db12e2d1df928253793",
+    "meshes/ur10e/visual/wrist3.dae": "52ace7588f131dc43b49ba88d1c83c1f871e6d00659ea84b1f437e2a7f1ab7fe",
+    "LICENSE": "143077f9f6a8de5a99f78c2c2472801fb53cf240277ef661642f079b9acdfff8",
+    "README.md": "e6024bda974c08b6746098c452dbe88fe029790b393081d40a8e8b6366a90960"
+  }
+}

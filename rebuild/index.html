@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hangar · Scan lab</title>
+<link rel="stylesheet" href="/style.css">
+<script type="importmap">{"imports":{"three":"/three.module.js"}}</script>
+</head>
+<body>
+<header><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 24V10L16 3l13 7v14M9 27V14l7-4 7 4v13M16 17v12"/></svg><strong>Hangar</strong><span>Scan lab</span><small>MuJoCo &nbsp; / &nbsp; Local development</small></header>
+<main>
+<aside>
+  <div class="eyebrow">Acquisition</div>
+  <h1>Scan an object</h1>
+  <p>Upload one world-frame STL in metres. Fixed scanners survey the scene before the rover explores.</p>
+  <label id="drop"><input id="file" type="file" accept=".stl"><b id="filename">Choose an STL</b><span>or drop here · up to 32 MiB</span></label>
+  <select id="profile" aria-label="New scan profile">
+    <option value="1/1">1/1 · Full native grid</option>
+  </select>
+  <select id="mobileProfile" aria-label="Rover for next scan" hidden>
+    <option value="rbkairos-safety-d435f">RB-KAIROS Safety · D435f</option>
+    <option value="rbkairos-reference-d435">Reference rig · D435</option>
+  </select>
+  <select id="depthNoise" aria-label="Depth noise for the next scan" hidden>
+    <option value="legacy">Depth · Original model</option>
+    <option value="d435f-envelope-v1">Depth · D435f envelope v1</option>
+  </select>
+  <p id="depthNote" hidden></p>
+  <button id="start" disabled>Start scan <span>↗</span></button>
+  <button id="sample">Run supplied 787</button>
+  <section aria-live="polite"><div id="state">Awaiting object</div><progress hidden></progress><p id="message">No measurements yet.</p></section>
+  <div id="report" hidden>
+    <div class="stats"><div>Points<strong id="count"></strong></div><div>Fixed scan<strong id="duration"></strong></div></div>
+    <a id="ply" download="scan.ply">Download stitched PLY ↓</a>
+    <div id="fusion" hidden><p id="totals"></p><nav><a id="fixedPly" download="scan.ply">Fixed PLY</a><a id="mobilePly" download="mobile.ply">Mobile PLY</a><a id="fusionLog" download="fusion.json">Fusion</a></nav></div>
+    <nav><a id="log" download="run.json">Scan log</a><a id="plan" download="mobile.json">Mobile log</a><a id="summary" download="summary.json">Report</a></nav>
+    <nav><a id="proposal" hidden download="proposal.json">First plan</a><a id="archive" hidden download="index.json">Camera index</a></nav>
+    <details><summary>Run details</summary><div id="details"></div></details>
+  </div>
+  <footer><b>Development rig</b><br>Installation, safety and hardware fidelity remain under review. <a id="config" href="/sensors.json" target="_blank">Fixed config ↗</a> · <a id="mobileConfig" href="/mobile_config.json" target="_blank">Rover config ↗</a></footer>
+</aside>
+<article>
+<div id="scene"></div>
+<div id="toolbar">
+<select aria-label="View" id="view"><option value="home">Hangar</option><option value="top">Top view</option><option value="cloud">Point cloud</option><option value="rover">Rover</option></select>
+<button id="walls" aria-pressed="true">Structure</button>
+<button id="fov" aria-pressed="true">FOV</button>
+<button id="path" aria-pressed="true">Paths</button>
+<button id="returns" aria-pressed="true" hidden>Mobile points</button>
+<button id="cameraToggle" aria-pressed="true" hidden>Camera</button>
+</div>
+<div id="sensorKey" hidden>S300 · 270° acquisition including violet edges · 240° blue navigation<br><span id="cameraName">D435</span> · 87° × 58° depth</div>
+<div id="notes">Loading geometry…</div>
+<div id="monitor" hidden>
+  <div class="feedBar"><b id="feedMode"></b><span id="stamp"></span><button id="expand">Expand</button></div>
+  <img id="lens" alt="Simulated onboard view from the rover optical frame" hidden>
+  <div id="waiting">Onboard view starts when the rover moves.</div>
+  <div id="telemetry"></div>
+</div>
+<div id="key"><span>● Returns</span><span>┄ Proposal</span><span>━ Executed</span><span>× Contact</span></div>
+<div id="playback" hidden><button id="play">Play</button><input aria-label="Execution timeline" type="range" id="time" min="0" value="0"><output></output><select id="speed" aria-label="Playback speed"><option>1×</option><option>4×</option><option>16×</option></select></div>
+</article>
+</main>
+<script type="module" src="/viewer.js"></script>
+</body></html>

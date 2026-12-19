@@ -1,0 +1,21 @@
+{
+  "receipt": "92aec56cda84e4d6a1c0fa33",
+  "metadata_hashes_verified": [
+    "instrument",
+    "safety",
+    "run",
+    "fusion",
+    "motion"
+  ],
+  "profile": "rbkairos-safety-d435f",
+  "total_inventory": 20,
+  "nominal_pack_count": 32,
+  "parallel_precharge_allowance_s": 14400,
+  "concurrent_sweep_estimate_s": 3246,
+  "reported_rover_s": 1523.7,
+  "combined_s_excluding_overheads": 4769.7,
+  "physical_elapsed_s": null,
+  "physical_control_verified": false,
+  "remaining_wh": null,
+  "new_coverage_evaluation": false
+}

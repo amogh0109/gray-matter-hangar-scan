@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-17",
+  "canonical_json_sha256": {
+    "trial-p40-gst": "a33e79733c7ee86981b4ca4c8ff57d7604deda5e4e451f91de3c13249c3426c9",
+    "trial-p40-gst-multi": "30192b132314ed95b6e5974c701a124002c55be1064c6188041e31464d918b36",
+    "p40-used": "bd1fbd64873b54e2de45f81d4532ca3885d2a9572457ab931379e0c7bf545bca"
+  },
+  "profile": "1/1",
+  "required": {
+    "all": [
+      "rebuild/__init__.py",
+      "rebuild/app.py",
+      "rebuild/runner.py",
+      "rebuild/engine.py",
+      "rebuild/engine_contacts.py",
+      "rebuild/engine_registration.py",
+      "rebuild/engine_scene.py",
+      "rebuild/fixed_mesh.py",
+      "rebuild/hardware.py",
+      "rebuild/mobile.py",
+      "rebuild/mobile_clearance.py",
+      "rebuild/mobile_explore.py",
+      "rebuild/mobile_gaps.py",
+      "rebuild/mobile_physics.py",
+      "rebuild/mobile_rig.py",
+      "rebuild/mobile_scan.py",
+      "rebuild/mobile_scan_refine.py",
+      "rebuild/mobile_scan_registration.py",
+      "rebuild/mobile_scan_sensor.py",
+      "rebuild/mobile_scan_warp.py",
+      "rebuild/mobile_scan_windows.py",
+      "rebuild/native.py",
+      "rebuild/native_buffers.py",
+      "rebuild/native_sensor.py",
+      "rebuild/native_stream.py",
+      "rebuild/p40_trial.py",
+      "rebuild/robot_camera.py",
+      "rebuild/scene_layout.py",
+      "rebuild/requirements.txt",
+      "rebuild/sensors.json",
+      "rebuild/mobile_config.json",
+      "rebuild/mobile_assets/.gitattributes",
+      "rebuild/mobile_assets/sources.json",
+      "research/industrial/p40_mesh.py",
+      "research/industrial/p40_gst.py",
+      "research/industrial/p40_gst_checks.py",
+      "research/industrial/p40-used.json"
+    ],
+    "interactive": [
+      "rebuild/display.py"
+    ],
+    "desktop": [
+      "rebuild/desktop.py"
+    ],
+    "web": [
+      "rebuild/web.py",
+      "rebuild/export_run.py",
+      "rebuild/index.html",
+      "rebuild/style.css",
+      "rebuild/viewer.js",
+      "rebuild/onboard.js",
+      "package.json",
+      "package-lock.json",
+      "node_modules/three/package.json",
+      "node_modules/three/LICENSE",
+      "node_modules/three/build/three.core.js",
+      "node_modules/three/build/three.module.js",
+      "node_modules/three/examples/jsm/controls/OrbitControls.js",
+      "node_modules/three/examples/jsm/loaders/STLLoader.js"
+    ]
+  },
+  "hangar": {
+    "public/models/Hangar_model.stl": {
+      "bytes": 1707884,
+      "sha256": "cb89b50e0e96f290c0e971c1e5ae00c18b4b4fd3ed5c4d58014fffac062ab006"
+    }
+  },
+  "optional_faro": {
+    "public/fixed/faro.glb": {
+      "bytes": 10559660,
+      "sha256": "ee419bf2ddacb142c660102778eccb2b57cd9c14f9c192e0840336df1b1b6f43"
+    }
+  },
+  "optional_sample_presence_only": "public/models/b787_10.stl",
+  "robot_meshes": {
+    "rbkairos_chassis0.stl": {
+      "bytes": 5210434,
+      "sha256": "e98b4dc6937612a54c90a270ad09ba4fe31f8a2a3174f2b5248b4ef7f0693223"
+    },
+    "rbkairos_chassis1.stl": {
+      "bytes": 5210434,
+      "sha256": "da11700000d07bdb2d25645e36cc48de7f183fd7de887dfa4b8eff3f53e8d05b"
+    },
+    "rbkairos_top_cover.stl": {
+      "bytes": 221784,
+      "sha256": "106684b35e7fc529214e014ec4a13cc969c6bcd38abf46d321107762b1fec4bd"
+    },
+    "intel_d4350.stl": {
+      "bytes": 5779734,
+      "sha256": "c8ed97fc8196f61e7d907a9380f5bab4a4829623d85804412dbd8d1ab8973859"
+    },
+    "intel_d4351.stl": {
+      "bytes": 5779734,
+      "sha256": "e2638bc380c685be86dbadee1a54c4b1e06e99370c19ab11a71e635a1e79c168"
+    },
+    "s300.stl": {
+      "bytes": 79984,
+      "sha256": "6156fe56359237ebe739278dc982a3b233af4c2f69cbb3375208f354c58be20f"
+    },
+    "vectornav_vn100.stl": {
+      "bytes": 504984,
+      "sha256": "48a5ed50cec0620330b68a139b7fe11a090516b30bc1f8babab4e1596da60502"
+    },
+    "kairos_mecanum_wheel_1.stl": {
+      "bytes": 663684,
+      "sha256": "4b2947455606038ee8dcb5ef3e61ed1b39d9bef8d1c265396489998f7d6668f3"
+    },
+    "kairos_mecanum_wheel_2.stl": {
+      "bytes": 624484,
+      "sha256": "cc35e026642cfb1b4a9daccd0175c2019e115ff4064fd2573104f8efe70b171f"
+    }
+  },
+  "robot_provenance": {
+    "bytes": 4968,
+    "sha256": "5f04bf8bc7034d0694e6eb8adabbed0e2134f428319776beae481321bed185ab"
+  },
+  "source_notices": [
+    "robotnik_description-LICENSE.txt",
+    "robotnik_sensors-LICENSE.txt"
+  ],
+  "three_version": "0.187.0"
+}

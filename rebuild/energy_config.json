@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "accessed": "2026-12-17",
+  "scope": "One RB-KAIROS Safety 404396-2075 with 16 P40s, commercial references. No validated electrical integration.",
+  "mobile_profile": "rbkairos-safety-d435f",
+  "reviewed_bundle": null,
+  "p40": "research/industrial/p40-safety-2026-12-17/p40-energy.json",
+  "rover": {
+    "name": "Robotnik RB-KAIROS Safety 404396-2075",
+    "pack": "UN38.3, nominal 48 V, 58 Ah, part and revision unconfirmed",
+    "nominal_v": 48,
+    "nominal_ah": 58,
+    "runtime_upper_s": 43200,
+    "runtime_scope": "Up to 12 h, no confirmed duty, usable energy, reserve, health or starting SOC.",
+    "motor_ratings_w": [500,500,500,500],
+    "moving_input_w": null,
+    "stationary_input_w": null,
+    "on_during_fixed_sweep": null,
+    "dock": "Included Robotnik charging station, 1200 W catalog reference. Actual delivered configuration unconfirmed.",
+    "charge_schedule_s": null,
+    "source": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+    "sheet": "https://static.generation-robots.com/media/robotnik-datasheet-rb-kairos-en.pdf#page=2",
+    "order": "https://www.generationrobots.com/en/404396-rb-kairos-indoor-autonomous-mobile-robot-2075.html#/527-version-safety",
+    "dock_reference": "https://drive.google.com/file/d/12DL1HKmjo93Kxh8UMrMdPVqOdKA9DVV-/view"
+  },
+  "rail_devices": [
+    {
+      "ids": ["front_s300", "rear_s300"],
+      "model": "SICK S300 S30B-2011GB 1050193 reference",
+      "rail": "24 V DC",
+      "reference_loads_w": {"without_output_load": 7.92, "maximum_output_load": 40.8},
+      "basis": "0.33 or 1.7 A at 24 V per scanner, output loading unknown. Exact installed variant unverified.",
+      "source": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf#page=4"
+    },
+    {
+      "ids": ["depth"],
+      "model": "RealSense D435f 82635D435FDK",
+      "rail": "USB",
+      "reference_loads_w": {"max_mode_d435x": 3.40297},
+      "basis": "Table 7-8, D435x all components with depth and RGB at 30 fps. Reference only. Settled exposure energy unknown.",
+      "source": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf#page=104"
+    },
+    {
+      "ids": ["imu"],
+      "model": "VectorNav VN-100 Rugged reference",
+      "rail": "4.5 to 5.5 V DC",
+      "reference_loads_w": {"rugged": 0.22},
+      "basis": "Manufacturer power column for Rugged. Physical fit, revision and energized state unverified. No IMU data used.",
+      "source": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2"
+    }
+  ],
+  "telemetry_convention": "https://raw.githubusercontent.com/ros2/common_interfaces/rolling/sensor_msgs/msg/BatteryState.msg"
+}

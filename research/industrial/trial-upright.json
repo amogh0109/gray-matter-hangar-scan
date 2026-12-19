@@ -1,0 +1,43 @@
+{
+  "review_date":"2026-12-17",
+  "scope":"Alternative pre-installed physics layout only. Requires integration and installation review. Not a measured run. Never use as a registration prior or route input.",
+  "base_sensor_contract":"full-native.json",
+  "override":{"fixed.inverted_station_ids":[]},
+  "stations":[
+    {"id":1,"xyz":[39.2,0,1.178],"inverted":false},
+    {"id":2,"xyz":[0,-35.2,1.178],"inverted":false},
+    {"id":3,"xyz":[-39.2,0,1.178],"inverted":false},
+    {"id":4,"xyz":[0,35.2,1.178],"inverted":false},
+    {"id":5,"xyz":[39.2,-22,14.178],"inverted":false},
+    {"id":6,"xyz":[-39.2,-22,14.178],"inverted":false},
+    {"id":7,"xyz":[-39.2,22,14.178],"inverted":false},
+    {"id":8,"xyz":[39.2,22,14.178],"inverted":false},
+    {"id":9,"xyz":[0,-35.25,13.66],"inverted":false}
+  ],
+  "s09_support":{
+    "remove":"Historical roof assembly",
+    "part":"FARO Gitzo ACCSS8032",
+    "quantity":1,
+    "unit_usd_list_estimate":1505,
+    "unit_usd_discount_example":1295,
+    "price":"https://www.lancaster.ne.gov/DocumentCenter/View/31425/C-26-0149-PDF",
+    "manufacturer_recommendation":"https://www.sepltd.com/wp-content/uploads/2024/10/FARO_Focus_User-Manual_EN_2024-10.pdf#page=39",
+    "order":"https://www.faro.com/en/Products/Request-Quote",
+    "dimensions":"https://knowledge.faro.com/Hardware/Focus/Focus/Dimensions_and_Weight_of_FARO_Tripods_and_Stands",
+    "mount":"https://knowledge.faro.com/Hardware/Focus/Focus/Tripod_Quick_Release_Mount_Installation_for_the_Focus_Laser_Scanner",
+    "deck_top_m":12,
+    "two_tube_setting_m":1.489,
+    "optical_above_tripod_setting_estimate_m":0.171,
+    "upright_quick_release":"Use one included LS9-PU quick release. OEM coupling model and plate offset require verification.",
+    "site_screen_only":{"half_length_m":0.8,"half_width_m":0.665,"base_clearance_m":0.0001,"height_m":1.83},
+    "installation_approved":false,
+    "gaps":["exact optical datum and footprint at two tubes","licensed matching support mesh","deck load and vibration","egress or walkway occupancy approval","power and locking safety","unknown object collision check"]
+  },
+  "alternative_sites_for_separate_preinstalled_trials_only":[
+    [0,35.25,13.66],[-19.5,-35.25,13.66],[19.5,-35.25,13.66],[-19.5,35.25,13.66],
+    [19.5,35.25,13.66],[-39.25,0,13.66],[39.25,0,13.66]
+  ],
+  "added_fixed_heads":0,
+  "in_run_station_relocation":false,
+  "deployment_approved":false
+}

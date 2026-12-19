@@ -1,0 +1,82 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/LICENSE",
+    "filename": "robotnik_description-LICENSE.txt",
+    "sha256": "3fdabe419eb56e254a6d48f19785c7a226cb3bcd5d6c86dab31ea65e7a931109"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/robots/rbkairos/rbkairos.urdf.xacro",
+    "filename": "rbkairos.urdf.xacro",
+    "sha256": "f3268fccb0749aefeceabe3bb2d0054b12290f7174e7834d8399c7ccf9278195"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/urdf/bases/rbkairos/rbkairos_base.urdf.xacro",
+    "filename": "rbkairos_base.urdf.xacro",
+    "sha256": "da37c687b8cb0f2490c02414ac3cf7b6bb7f2d83ff08a3cc1623c9af8a52323d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/urdf/bodies/rbkairos/rbkairos_body.urdf.xacro",
+    "filename": "rbkairos_body.urdf.xacro",
+    "sha256": "02c06efae5c60f4e12c21b284f80e1eed7300ccb5bff25fb0d52cf719f2ee926"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/urdf/wheels/mecanum_wheel/rbkairos_mecanum_wheel.urdf.xacro",
+    "filename": "rbkairos_mecanum_wheel.urdf.xacro",
+    "sha256": "576f7d5cd35d288d1e8f32584811dfdca52705433016dfffbd2ab62e23c2ae13"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/meshes/bases/rbkairos/rbkairos_chassis.stl",
+    "filename": "rbkairos_chassis.stl",
+    "sha256": "dce75d281461c9d2c31a16d9ab54763aef6c416a326dff7225b35eceba360ec8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/meshes/bases/rbkairos/rbkairos_top_cover.stl",
+    "filename": "rbkairos_top_cover.stl",
+    "sha256": "106684b35e7fc529214e014ec4a13cc969c6bcd38abf46d321107762b1fec4bd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/meshes/wheels/mecanum_wheel/kairos_mecanum_wheel_1.dae",
+    "filename": "kairos_mecanum_wheel_1.dae",
+    "sha256": "728f46627110dda2ea1f6061bc3121eff107ac25f189fbcc86403d6369a13b95"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/meshes/wheels/mecanum_wheel/kairos_mecanum_wheel_2.dae",
+    "filename": "kairos_mecanum_wheel_2.dae",
+    "sha256": "1a935046c78a2f321f43d3f3f6b1b4d4e7c09484162997d569f0ae561afecc8e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/LICENSE",
+    "filename": "robotnik_sensors-LICENSE.txt",
+    "sha256": "9f73bc0a747c3e3c90b8082c4a0537962f9f586242afefe7503402da50ebdecb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/urdf/2d_lidar/sick_s300.urdf.xacro",
+    "filename": "sick_s300.urdf.xacro",
+    "sha256": "12538e15b929299cf16aeb9c41434896611b354681ca8c5a08cea196e3f5122a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/urdf/depth/intel_realsense_d435.urdf.xacro",
+    "filename": "intel_realsense_d435.urdf.xacro",
+    "sha256": "8d137ec5b2ec96201a6c82cf828e226203f1278deec3aa69b9d2c97c8fee7e44"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/urdf/imu/vectornav.urdf.xacro",
+    "filename": "vectornav.urdf.xacro",
+    "sha256": "989c9ca72593920e26d781fc9a959f0951c28153b4498520fddad88c705b16c3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/meshes/imu/vectornav_vn100.stl",
+    "filename": "vectornav_vn100.stl",
+    "sha256": "48a5ed50cec0620330b68a139b7fe11a090516b30bc1f8babab4e1596da60502"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/meshes/depth/intel_realsense_d435/intel_d435.stl",
+    "filename": "intel_d435.stl",
+    "sha256": "cd9220ab63005c2e27b107fc67fa1a1459dc1c894c992a8296d882997988ac76"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/meshes/2d_lidar/sick/s300.dae",
+    "filename": "s300.dae",
+    "sha256": "613fc219afa102e7672976f54e32f6cd03659bc70d328728758210b6f872299a"
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "schema": "gray-matter.research.r11-power-timing.v1",
+  "as_of": "2026-12-18",
+  "active": false,
+  "physical_dispatch": false,
+  "scanner": "Leica ScanStation P40",
+  "sources": {
+    "electrical_consumption": "https://echosurveying.com/docs/Leica-ScanStation-P50-P40-P30-User-Manual.pdf#page=50",
+    "typical_runtime_and_charge": "https://echosurveying.com/docs/Leica-ScanStation-P50-P40-P30-User-Manual.pdf#page=51",
+    "datasheet": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_plant_ds.ashx?hash=ECEE27C92741C8787666C953AB395F30&sc_lang=en-in#page=2",
+    "internal_switch": "https://naic.nrao.edu/arecibo/phil/hardware/laserscanner/scanstationp40p30SystemFieldMan.pdf#page=24",
+    "scan_duration": "https://echosurveying.com/docs/Leica-ScanStation-P50-P40-P30-User-Manual.pdf#page=48",
+    "window_estimate_ui": "https://echosurveying.com/docs/Leica_ScanStation_P40_P30_Laser_Scanner_Field_Manual.pdf#page=112",
+    "window_example": "https://echosurveying.com/docs/Leica_ScanStation_P40_P30_Laser_Scanner_Field_Manual.pdf#page=114"
+  },
+  "external": {
+    "model": "GEB271 766783",
+    "supplier_charge_kit": ["GKL271 766784", "GEV259 789617", "GEV225 767652"],
+    "nominal_lower_nameplate_wh": 248.64,
+    "alternate_nameplate_wh": 282.24,
+    "manufacturer_typical_continuous_operating_s": 27000,
+    "operating_conditions": "Room temperature; external operating-time rating separately listed. Specific acquisition duty, test configuration and whether internal packs were physically removed not documented.",
+    "manufacturer_typical_charge_s": 12600,
+    "manufacturer_charge_timeout_s": 21600,
+    "completion_indicator": "Three flashing green LEDs",
+    "in_run_charge_credit_wh": 0,
+    "actual_delivered_wh": null,
+    "actual_active_scan_runtime_s": null
+  },
+  "internal": {
+    "model": "GEB242 793975",
+    "count": 2,
+    "nominal_each_wh": 85.84,
+    "manufacturer_typical_pair_operating_s": 19800,
+    "GKL341_pair_budget_s": 14400,
+    "automatic_internal_switch_documented": true,
+    "simultaneous_external_and_internal_connected_supported": true,
+    "hot_swap_documented": true,
+    "automatic_external_depletion_transfer_documented": false,
+    "external_internal_priority": null,
+    "additional_internal_credit_wh": 0
+  },
+  "instrument": {
+    "manufacturer_typical_consumption_w": 60,
+    "manufacturer_max_consumption_w": 95,
+    "actual_idle_w": null,
+    "actual_native_scan_average_w": null,
+    "actual_startup_wh": null,
+    "actual_time_to_ready_s": null
+  },
+  "timing": {
+    "manufacturer_full_native_estimate_s": 3246,
+    "manufacturer_coarse_estimate_s": 58,
+    "native_logical_grid": [80555, 32446],
+    "native_reference_window": [1790, 1790],
+    "nominal_raster_fraction_estimate_s": 3.979247129055247,
+    "stripe_fraction_estimate_s": 72.12885606107628,
+    "manufacturer_exact_native_window_s": null,
+    "engineering_startup_s": 60,
+    "engineering_stage_overhead_s": 20,
+    "engineering_timing_factor": 2,
+    "include_all_powered_elapsed_s": true
+  },
+  "profiles": {
+    "manufacturer_typical_time": {
+      "kind": "catalogue_time_sensitivity",
+      "total_s": 27000,
+      "reserve_time_fraction_example": 0.05,
+      "reserve_adjusted_example_s": 25650,
+      "override_admission": false,
+      "claim_actual_soc": false
+    },
+    "instrument_typical_w_sensitivity": {
+      "kind": "constant_w_sensitivity_not_measured_acquisition_draw",
+      "watts": 60,
+      "usable_fraction_assumed": 0.8,
+      "reserve_fraction_of_usable": 0.05,
+      "total_allowed_s": 11337.984,
+      "override_admission": false
+    },
+    "current_r11_peak_bound": {
+      "kind": "external_only_conservative_constant_95w",
+      "watts": 95,
+      "usable_fraction_assumed": 0.8,
+      "reserve_fraction_of_usable": 0.05,
+      "total_allowed_s": 7160.832,
+      "hard_admission": true,
+      "claim_actual_average": false
+    }
+  },
+  "historical_schedule_arithmetic": {
+    "windows": 151,
+    "adaptive_stages": 4,
+    "raster_stage_total_s": 695.211390904099,
+    "stripe_stage_total_s": 3284.8965303209,
+    "post_two_surveys_r11_peak_s": 608.832,
+    "post_two_surveys_60w_sensitivity_s": 4785.984,
+    "post_two_surveys_typical_time_s": 20448,
+    "post_two_surveys_typical_time_with_5pct_reserve_s": 19098,
+    "actual_new_acquisition": false
+  }
+}

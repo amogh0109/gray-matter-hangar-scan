@@ -1,0 +1,11 @@
+TurtleBot3 Burger with LDS-01
+ROBOTIS and TurtleBot3 contributors
+turtlebot3_description 2.4.1 by Darby Lim, Pyo and Will Son
+https://github.com/ROBOTIS-GIT/turtlebot3/tree/68c10923b42b144d13abaeab4090ad7590cdcf9c/turtlebot3_description
+Licensed under Apache License 2.0. See LICENSE.txt.
+
+This modified visualization combines the Burger URDF and its four original
+STL visuals into one metric, chassis-centered GLB. Changes include display
+materials, vertex normals, indexing, a reconstructed spherical caster ball
+and wheel contact alignment. The scan origin follows the URDF base_scan
+joint after recentering. The LDS assembly is static in this asset.

@@ -1,0 +1,48 @@
+{
+  "schema": "gray-matter/sensor-review/2",
+  "date": "2026-12-17",
+  "hardware_release": false,
+  "active": false,
+  "reason": "Commercial head options only. Native grid, mount or power gaps preclude a claim of simulation readiness. No silent fallback.",
+  "station_ids_for_one_for_one_replacement": [1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17],
+  "reserved_mobile_products": 4,
+  "excluded": [{"name":"Leica ScanStation P40","reason":"Manufacturer replaced P series on 2026-06-09. Historical p40-review.json is excluded from procurement and runs.","source":"https://leica-geosystems.com/about-us/news-room/news-overview/2026/06/new-leica-rtc-laser-scanner-series"}],
+  "candidates": [
+    {
+      "manufacturer": "Zoller + Froehlich",
+      "model": "Z+F IMAGER 5024 Supreme",
+      "source": "https://zf-usa.com/wp-content/uploads/2025/02/ZF-IMAGER-5024-Datasheet.pdf#page=2",
+      "order": "https://www.zofre.de/en/laser-scanners/3d-laser-scanner/z-f-imagerr-5024s-1",
+      "fov_horizontal_deg": 360, "vertical_mirror_sweep_deg": 320,
+      "range_m": [0.3,365], "maximum_is_ambiguity_interval": true,
+      "range_resolution_mm": 0.1,
+      "finest_resolution_mm_at_10m": 0.6,
+      "native_raster_hw": null, "full_native_duration_s": null,
+      "max_points_per_s": 2187000,
+      "linearity_upper_mm_plus_ppm": [1,10], "angular_accuracy_rms_arcsec_hv": [14.4,14.4],
+      "beam_diameter_mm_at_1m": 3.5, "beam_half_angle_1e2_mrad": 0.3,
+      "noise": {"type":"unfiltered single sigma range noise, high resolution quality+, 137000 pixels/s only, finest quality pairing unverified", "albedo_pct":[14,37,80],"rms_mm_at_10m":[0.3,0.25,0.2],"rms_mm_at_25m":[0.4,0.3,0.25],"rms_mm_at_50m":[0.8,0.5,0.3]},
+      "dimensions_mm": [150,258,328], "listed_mass_kg": 6.7,
+      "power": {"scanner_V":24,"scanning_max_W":45,"operating_max_s":18000,"batteries":2,"each_kg":0.5,"charge_s":null},
+      "tripod": null, "authentic_mjcf": null,
+      "usd": null
+    },
+    {
+      "manufacturer": "Leica Geosystems", "model": "RTC700", "firmware_reference": "1.3.5",
+      "source": "https://leica-geosystems.com/-/media/28c2f307a3cb4430a9715a9c6ca3e21c.ashx?hash=463BD993000412ECB129729EF152E4B7&sc_lang=en#page=2",
+      "firmware": "https://rcdocs.leica-geosystems.com/docs/leica-rtc-series-v1-3-5-release-notes",
+      "order": "https://shop.leica-geosystems.com/reality-capture/rtc/buy",
+      "fov_horizontal_deg":360, "vertical_mirror_sweep_deg":300,
+      "min_m":0.5, "max_range_m_by_minimum_albedo_pct":{"3.5":85,"8":130,"32":270},
+      "finest_full_dome_mm_at_10m":1.6, "finest_area_only_mm_at_10m":0.8,
+      "native_raster_hw":null, "area_limits_deg":null, "full_native_duration_s":null,
+      "max_points_per_s":2000000,
+      "angular_accuracy_arcsec_hv":[10,10],
+      "at_89pct_albedo":{"range_accuracy_mm_plus_ppm":[1,10],"single_shot_noise_mm_at_10m_50m":[0.2,0.4],"position_accuracy_mm_at_10m_50m":[1.3,3.7]},
+      "beam_exit_diameter_mm":6,"beam_full_angle_1e2_mrad":0.5,
+      "dimensions_mm":[121,240,254],"mass_kg_without_batteries":5.5,
+      "power":{"battery":"GEB461","count":2,"each_kg":0.34,"typical_max_s":14400,"charger":"GKL341","charger_1_to_2_upper_s":14400,"exact_charge_s":null,"manual":"https://www.manualslib.com/manual/4185024/Leica-Geosystems-Gkl341.html"},
+      "tripod":"Leica GST80 via 5/8 inch stub", "tripod_usd":2900, "authentic_mjcf":null, "usd":null
+    }
+  ]
+}

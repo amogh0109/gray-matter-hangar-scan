@@ -1,0 +1,419 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "scope": "Read-only engineering cross-check. No values override active measurements. Gap fields must remain null until supported.",
+  "sources": {
+    "p40manual": {
+      "url": "https://www.ecomexico.net/media/files/20190105_129353d13683947.pdf",
+      "get": 200,
+      "sha256": "c27ac19f160eaba984c2d1571e7aded9430b011e5616c7a3ae18e01ec2e9f2de"
+    },
+    "p40sheet": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en",
+      "get": 200,
+      "sha256": "b8cae4e75a6cc7bd910f5aed3e08f05e1114743e31b0d498a0e84ae19fd967cf"
+    },
+    "p40kit": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/equipment-lists/leica-scanstation-p50-p40-p30-equipment-list-v3-1-0.ashx?hash=868B85A47F9E71FEB5F9FB398E1F966D&sc_lang=en",
+      "get": 200,
+      "sha256": "e609e5f5ef23f8246b43043cb4bdeaac4e3da61e317fda705206d90b97893e61"
+    },
+    "charger": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/manuals%20quickguides/accessories/manuals/06-leica_gkl341_um_multilingual.pdf?hash=0F2287D55692BCE4D1492DC20232650D&rev=f1b373b37a334872b2ecf83bbef3417a",
+      "get": 200,
+      "sha256": "1462f126cd015af430ebec5b55032e5bfc71e9b8eaab848a3b9d83a436cffcd6"
+    },
+    "api": {
+      "url": "https://leica-geosystems.com/en/about-us/compliance-standards/open-source-data",
+      "get": 200
+    },
+    "used": {
+      "url": "https://www.hersch.shop/p/leica-scanstation-p40-gebraucht-wie-neu-ex-demo-1-jahr-leica-garantie",
+      "get": 200
+    },
+    "robotnik": {
+      "url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+      "get": 200
+    },
+    "platform": {
+      "url": "https://drive.google.com/file/d/1unC8p9h4jd6x-llIV-CwiXCbUBmKoTZa/view",
+      "get": 200,
+      "scope": "Manufacturer-linked document landing page. Does not verify delivered hardware."
+    },
+    "dock": {
+      "url": "https://drive.google.com/file/d/12DL1HKmjo93Kxh8UMrMdPVqOdKA9DVV-/view",
+      "get": 200,
+      "scope": "Manufacturer-linked document landing page. Does not verify delivered hardware."
+    },
+    "control": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_simulation/8273bc97470c6c4ec532b4223f0af0e0ab18e644/robotnik_gazebo_ignition/config/profile/rbkairos/rbkairos_ros2_control.yaml",
+      "get": 200,
+      "sha256": "2feb3abc7c1ed73a42d22b434e3e4fa5b6b0b9f38b8bfdb7ae4f7c39a159816a"
+    },
+    "manager": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/simulators/gazebo_ignition/rbkairos/rbkairos_controller_params.yaml",
+      "get": 200,
+      "sha256": "2fdc4b01eabe91bb82175b94b14689cc134c81b11992f1264d2f39daed8adfe3"
+    },
+    "d435_spec": {
+      "url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+      "get": 200,
+      "sha256": "96cb5706bd879479bab36648bd3ec67f6338b4616d696dda55007f898182454f"
+    },
+    "s300_current": {
+      "url": "https://www.sick.com/media/docs/3/13/613/operating_instructions_s300_safety_laser_scanner_en_im0017613.pdf",
+      "get": 200,
+      "sha256": "7d0cc711e0d6fc77b853e62f72df674cfa2d80522ec2c1b6f3829df8cdde433b"
+    },
+    "s300datasheet": {
+      "url": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf",
+      "get": 200,
+      "sha256": "1ca10b3e23730ab771e7bf29c018e5927abd3d6387c45c936a32f5f574242c3a"
+    },
+    "vn": {
+      "url": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf",
+      "get": 200,
+      "sha256": "759aaa7f0da6e275bd1d4a053309be43e28742d597a4f12261c940ddb526a0b8"
+    },
+    "vectornav_production": {
+      "url": "https://www.vectornav.com/products/detail/vn-100",
+      "get": 200
+    },
+    "rbkairos": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/robots/rbkairos/rbkairos.urdf.xacro",
+      "sha256": "f3268fccb0749aefeceabe3bb2d0054b12290f7174e7834d8399c7ccf9278195",
+      "scope": "Pinned local vendor file matched SHA256"
+    },
+    "rbkairos_base": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/urdf/bases/rbkairos/rbkairos_base.urdf.xacro",
+      "sha256": "da37c687b8cb0f2490c02414ac3cf7b6bb7f2d83ff08a3cc1623c9af8a52323d",
+      "scope": "Pinned local vendor file matched SHA256"
+    },
+    "rbkairos_body": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/urdf/bodies/rbkairos/rbkairos_body.urdf.xacro",
+      "sha256": "02c06efae5c60f4e12c21b284f80e1eed7300ccb5bff25fb0d52cf719f2ee926",
+      "scope": "Pinned local vendor file matched SHA256"
+    },
+    "rbkairos_mecanum_wheel": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_description/48b4d3cbe9c9db56cca7b6b1976890547c431d95/urdf/wheels/mecanum_wheel/rbkairos_mecanum_wheel.urdf.xacro",
+      "sha256": "576f7d5cd35d288d1e8f32584811dfdca52705433016dfffbd2ab62e23c2ae13",
+      "scope": "Pinned local vendor file matched SHA256"
+    },
+    "sick_s300": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/urdf/2d_lidar/sick_s300.urdf.xacro",
+      "sha256": "12538e15b929299cf16aeb9c41434896611b354681ca8c5a08cea196e3f5122a",
+      "scope": "Pinned local vendor file matched SHA256"
+    },
+    "intel_realsense_d435": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/urdf/depth/intel_realsense_d435.urdf.xacro",
+      "sha256": "8d137ec5b2ec96201a6c82cf828e226203f1278deec3aa69b9d2c97c8fee7e44",
+      "scope": "Pinned local vendor file matched SHA256"
+    },
+    "vectornav": {
+      "url": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_sensors/0b86070f82b588cae5dd3abfe36fb6e478b7807e/robotnik_sensors/urdf/imu/vectornav.urdf.xacro",
+      "sha256": "989c9ca72593920e26d781fc9a959f0951c28153b4498520fddad88c705b16c3",
+      "scope": "Pinned local vendor file matched SHA256"
+    },
+    "safety_sheet": {
+      "url": "https://static.generation-robots.com/media/robotnik-datasheet-rb-kairos-en.pdf",
+      "get": 200,
+      "sha256": "26997fc03556eef450662e4d2a7c3f413baef1fc293737430e3d1aabdee5d87f"
+    },
+    "safety_price": {
+      "url": "https://www.generationrobots.com/en/404396-rb-kairos-indoor-autonomous-mobile-robot-2075.html#/527-version-safety",
+      "get": 200,
+      "scope": "Safety 404396-2075, A-000000-07969. Variant-specific EUR 44950 excl VAT in item data. Default page from price applies to 404396-2074 Non-safety."
+    }
+  },
+  "p40": {
+    "order": 827494,
+    "qty": 16,
+    "source": [
+      "p40sheet p2",
+      "p40manual pp49-53",
+      "p40kit pp4-6",
+      "used",
+      "api"
+    ],
+    "selected_mode": "0.8mm-120m-normal",
+    "horizontal_deg": 360,
+    "vertical_deg": 290,
+    "min_range_m": 0.4,
+    "mode_max_range_m": 120,
+    "rated_reflectivity_pct_at_120m": 8,
+    "accuracy_test_albedo_pct": 78,
+    "range_single_sigma_m": [
+      0.0012,
+      1e-05
+    ],
+    "angle_sigma_arcsec": 8,
+    "range_noise_rms_m_at_10_50m": [
+      0.0004,
+      0.0005
+    ],
+    "beam_full_FWHM_upper_rad": 0.00023,
+    "beam_FWHM_window_upper_m": 0.0035,
+    "points_per_turn": 80555,
+    "vertical_rows_exported": null,
+    "seam_phase_deg": null,
+    "trial_rows_inferred": 32446,
+    "trial_elevation_deg": [
+      -55,
+      90
+    ],
+    "rate_upper_sps": 1000000,
+    "internal_mirror_max_hz": 50,
+    "full_dome_estimate_s": 3246,
+    "project_size_estimate_MB": 18700,
+    "nominal_pack_count": 2,
+    "pack_order": 793975,
+    "single_pack_V_Ah": [
+      14.8,
+      5.8
+    ],
+    "power_W_typical_max": [
+      60,
+      95
+    ],
+    "runtime_typical_s": 19800,
+    "charger_order": 799187,
+    "charger_source": [
+      "charger pp5-7",
+      "used"
+    ],
+    "charge_pair_allowance_s": 14400,
+    "actual_charge_pair_s": null,
+    "external_control": "Leica P-Series API 2.10 listed. Batch area definition, Ethernet, remote desktop supported. No verified callable remote trigger, simultaneous dispatch or unattended export.",
+    "beam_return_model": "single center ray in recorded trial",
+    "finite_footprint_verified": false
+  },
+  "robot": {
+    "name": "Robotnik RB-KAIROS standard Mecanum 100 kg, no arm",
+    "source": [
+      "robotnik",
+      "platform",
+      "dock",
+      "rbkairos",
+      "rbkairos_base",
+      "rbkairos_mecanum_wheel",
+      "safety_sheet p2",
+      "safety_price"
+    ],
+    "max_payload_kg": 100,
+    "speed_upper_m_s": 1.5,
+    "hardware_acceleration_m_s2": null,
+    "hardware_braking_m_s2": null,
+    "pack_V_Ah": [
+      48,
+      58
+    ],
+    "dock_W": 1200,
+    "runtime_upper_s": 43200,
+    "actual_charge_s": null,
+    "xacro_radius_track_base_m": [
+      0.127,
+      0.518,
+      0.43056
+    ],
+    "arm": false,
+    "received_serial_variant": null,
+    "safety_offer": {
+      "SKU": "A-000000-07969",
+      "dealer_variant": "404396-2075",
+      "motor_W_each": 500,
+      "braked_motors": 4,
+      "wheel_diameter_m": 0.254,
+      "wheelbase_drawing_m": 0.43,
+      "dimensions_m": [
+        0.978,
+        0.776,
+        0.69
+      ],
+      "mass_kg": 115,
+      "ip_claim_conflict": [
+        "IP52 sheet",
+        "IP42 manufacturer site"
+      ]
+    }
+  },
+  "controller": {
+    "source": [
+      "control",
+      "manager"
+    ],
+    "scope": "Vendor ROS 2 simulation profile. Compare commands only. Open-loop geometry differs from Xacro and is not authorized to override its transforms.",
+    "open_loop": true,
+    "radius_track_base_m": [
+      0.11,
+      0.47,
+      0.458
+    ],
+    "publish_hz": 50,
+    "joint_timeout_s": 0.1,
+    "cmd_vel_timeout_s": 2,
+    "xy_velocity_m_s": [
+      -1,
+      1
+    ],
+    "xy_signed_acceleration_m_s2": [
+      -3,
+      1.5
+    ],
+    "yaw_rate_rad_s": [
+      -1.5,
+      1.5
+    ],
+    "yaw_acceleration_rad_s2": [
+      -7.5,
+      7.5
+    ],
+    "wheel_rate_rad_s": [
+      -27.7,
+      27.7
+    ],
+    "wheel_acceleration_rad_s2": [
+      -10,
+      10
+    ]
+  },
+  "mobile_sensors": [
+    {
+      "product": "RealSense D435",
+      "qty": 1,
+      "source": [
+        "d435_spec pp39,69,84-89",
+        "intel_realsense_d435",
+        "rbkairos"
+      ],
+      "reference_order": "82635AWGDVKPRQ",
+      "assembly": "J72479-100",
+      "received_variant": null,
+      "active": "stopped stereo depth",
+      "resolution": [
+        1280,
+        720
+      ],
+      "fov_deg": [
+        87,
+        58
+      ],
+      "baseline_m": 0.05,
+      "minimum_at_hd_m": 0.28,
+      "depth_origin_behind_front_glass_m": 0.0042,
+      "active_range_m": [
+        0.3,
+        3.0
+      ],
+      "factory_target": {
+        "max_depth_m": 2,
+        "roi_fraction": 0.8,
+        "autoexposure": true,
+        "laser_mW": 150,
+        "target": "textureless white",
+        "absolute_accuracy_fraction": 0.02,
+        "max_spatial_rms_fraction": 0.02,
+        "max_temporal_noise_fraction": 0.01,
+        "min_fill_fraction": 0.99
+      },
+      "calibrated_runtime_noise": null
+    },
+    {
+      "product": "SICK S300 Expert Medium Range S30B-2011GB",
+      "qty": 2,
+      "source": [
+        "s300datasheet pp2-3",
+        "s300_current pp125-126,139-140",
+        "sick_s300",
+        "rbkairos"
+      ],
+      "reference_order": 1050193,
+      "received_variant": null,
+      "active": "navigation only",
+      "interface": "RS-422 CMS",
+      "plug_reference_only": "SX0B-X0000XS06 2100518, exact harness and cost unknown",
+      "horizontal_deg": 270,
+      "angular_pitch_deg": 0.5,
+      "plane_height_m": 0.116,
+      "warning_range_m_at_15pct": 8,
+      "distance_max_m": 30,
+      "protective_field_max_m": 2,
+      "protective_field_max_m_at_30mm_resolution": 1.25,
+      "beam_full_angle_rad": 0.014,
+      "spot_m_at_2m": 0.028,
+      "rs422_through_2m": {
+        "systematic_typical_abs_m": 0.02,
+        "inclusive_abs_m_at_1_to_5_sigma": [
+          0.028,
+          0.036,
+          0.044,
+          0.052,
+          0.06
+        ],
+        "inferred_increment_m": 0.008
+      },
+      "beyond_2m_error_model": null
+    },
+    {
+      "product": "VectorNav VN-100",
+      "qty": 1,
+      "source": [
+        "vectornav_production",
+        "vn pp1-2",
+        "vectornav",
+        "rbkairos"
+      ],
+      "received_variant": null,
+      "active": "geometry only",
+      "case_match": "Rugged",
+      "reference_case_mm": [
+        36,
+        33,
+        9
+      ],
+      "configured_no_measurement": true
+    }
+  ],
+  "conservative_sensor_count": 20,
+  "hardware_release_ready": false,
+  "unresolved": [
+    "Current 58 Ah platform exact acceleration, braking, encoder and charging profile",
+    "Delivery-specific mobile sensor revisions, harness and calibration",
+    "P40 export grid phase and finite spot, reflectance and concurrent operation",
+    "Battery discharge curves and actual charge cycles",
+    "Control and data transfer validation, project safety and complete installed price"
+  ],
+  "next_procurement_only": {
+    "replace_one_for_one": true,
+    "source": [
+      "safety_sheet p2",
+      "d435_spec pp65,69,73,89,139-140"
+    ],
+    "primary_camera": "D435f",
+    "order": "82635D435FDK",
+    "assembly": "M52867-100",
+    "MM": "99ANHK",
+    "ir_filter": "CLAREX NIR-75N",
+    "filter_m": 0.0005,
+    "front_cover_to_depth_origin_m": 0.0047,
+    "resolution": [
+      1280,
+      720
+    ],
+    "fov_deg": [
+      87,
+      58
+    ],
+    "baseline_m": 0.05,
+    "minimum_at_hd_m": 0.28,
+    "camera_count": 1,
+    "bundled_imu_family": "VectorNav",
+    "safety_lidar_model": null,
+    "release_gate": "Verify geometry, transforms, filtered response, safety scanner variants and actual package before applying. No retrospective changes.",
+    "nominal_origin_m_floor": [
+      0.3685,
+      0.02,
+      0.37762
+    ],
+    "origin_basis": "Inherited from D435 Xacro as a nominal transform. Filter front glass differs. Do not infer a mechanical shift."
+  }
+}

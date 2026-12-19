@@ -1,0 +1,264 @@
+{
+  "id": "trial-p40-gst-r08",
+  "review_date": "2026-12-18",
+  "scope": "R08 experimental study, separate from archived 16-head installation. Hold mobile pending exact hardware and power.",
+  "stations": [
+    {
+      "id": 1,
+      "xyz": [
+        39.2,
+        0,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 3,
+      "xyz": [
+        -39.2,
+        0,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 4,
+      "xyz": [
+        0,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 5,
+      "xyz": [
+        39.25,
+        -22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 6,
+      "xyz": [
+        -39.25,
+        -22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 7,
+      "xyz": [
+        -39.25,
+        22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 8,
+      "xyz": [
+        39.25,
+        22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 9,
+      "xyz": [
+        0,
+        -35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 11,
+      "xyz": [
+        0,
+        35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 12,
+      "xyz": [
+        -19.5,
+        -35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 13,
+      "xyz": [
+        19.5,
+        -35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 14,
+      "xyz": [
+        -19.5,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 15,
+      "xyz": [
+        19.5,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 16,
+      "xyz": [
+        -19.5,
+        35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 17,
+      "xyz": [
+        19.5,
+        -35.25,
+        13.65
+      ],
+      "inverted": false
+    }
+  ],
+  "sensor_contract": "p40-used.json",
+  "fixed_model": "Leica ScanStation P40",
+  "fixed_quantity": 15,
+  "station_ids": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "inverted_station_ids": [],
+  "nominal_quaternion_wxyz": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "live_mask": {
+    "type": "uint32",
+    "bit": "id - 1",
+    "valid": 130557,
+    "note": "Bit 1 and bit 9 clear. IDs preserved."
+  },
+  "bit_by_station_id": {
+    "1": 0,
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 5,
+    "7": 6,
+    "8": 7,
+    "9": 8,
+    "11": 10,
+    "12": 11,
+    "13": 12,
+    "14": 13,
+    "15": 14,
+    "16": 15,
+    "17": 16
+  },
+  "reserved_mobile_sensor_count": 5,
+  "reserved_mobile_products": [
+    {
+      "model": "Reserved base RGB-D, revision pending",
+      "quantity": 1
+    },
+    {
+      "model": "Reserved safety lidars",
+      "quantity": 2
+    },
+    {
+      "model": "Reserved IMU",
+      "quantity": 1
+    },
+    {
+      "model": "Zivid 2+ MR130 ZVD2P-MR130",
+      "quantity": 1
+    }
+  ],
+  "support_reference": "Leica GDF323 777970, GST120-9 667301, GST4 332200. Optical center 1.650 m above floor or upper deck. Local x along first spreader arm, no added platform. Internal sizes approximated in p40-gst.md.",
+  "support_source": "https://g2survey.com/leica-scanstation-p40-3d-laser-scanner-used/",
+  "tripods": [
+    {
+      "model": "Leica GST120-9 667301",
+      "qty": 7,
+      "station_ids": [
+        1,
+        3,
+        4,
+        12,
+        13,
+        14,
+        15
+      ],
+      "level": "floor",
+      "deck_z_m": 0,
+      "estimated_instrument_reference_m": 1.4,
+      "optical_offset_m": 0.25,
+      "spreader": "GST4 332200",
+      "tribrach": "GDF323 777970"
+    },
+    {
+      "model": "Leica GST120-9 667301",
+      "qty": 8,
+      "station_ids": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        16,
+        17
+      ],
+      "level": "catwalk",
+      "deck_z_m": 12,
+      "estimated_instrument_reference_m": 1.4,
+      "optical_offset_m": 0.25,
+      "spreader": "GST4 332200",
+      "tribrach": "GDF323 777970"
+    }
+  ],
+  "mesh": "research.industrial.p40_gst",
+  "gaps": [
+    "CAD and fleet validation, operator access, load rating with tribrach, vibration, anchorage and structural approval, installed mounting tolerances, autonomous API. No moving mounts."
+  ],
+  "contact_classifier": "research.industrial.p40_gst_checks.inspect_seating",
+  "accessories": {
+    "tripod": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/gst120-9-wooden-tripod/buy",
+    "star": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/leica-tripod-star-gst4/buy",
+    "tribrach": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/gdf323-tribrach-without-optical-plummet/buy"
+  }
+}

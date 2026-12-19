@@ -1,0 +1,402 @@
+{
+  "schema": "gray-matter-effective-sensors-07",
+  "date": "2026-12-17",
+  "scope": "Engineering simulation. Derived read-only record. No actuation or hardware approval.",
+  "selection": {
+    "layout": "trial-p40-gst",
+    "profile": "1/1",
+    "mobile_profile": "rbkairos-safety-d435f",
+    "depth_noise_profile": "d435f-envelope-v1",
+    "controller": "safety-ramp-v1",
+    "energy": "safety-all-powered-v1"
+  },
+  "inventory_count": 20,
+  "sensors": [
+    {
+      "model": "Leica ScanStation P40",
+      "qty": 16,
+      "article": "827494",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "datasheet_url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2",
+      "grid_url": "https://www.ecomexico.net/media/files/20190105_129353d13683947.pdf#page=52",
+      "fov_deg": {
+        "horizontal": 360,
+        "vertical": 290,
+        "elevation": [
+          -55,
+          90
+        ]
+      },
+      "reflectance_assumed": 0.1,
+      "mode": "0.8mm-120m-normal",
+      "physical_grid": [
+        80555,
+        32446
+      ],
+      "stride": 1,
+      "noise": {
+        "angular_sigma_arcsec": 8,
+        "range_sigma_m_10m": 0.0004,
+        "range_sigma_m_25m": 0.0004375,
+        "range_sigma_m_50m": 0.0005,
+        "range_accuracy_m": 0.0012,
+        "range_accuracy_ppm": 10,
+        "point_accuracy_m_50m": 0.003,
+        "point_accuracy_m_100m": 0.006,
+        "assumed_dropout_fraction": 0.02,
+        "interpretation": "10 and 50 m RMS from Leica. 25 m linear interpolation for simulation only. Dropout is the retained prior study assumption. Range accuracy specification is 1.2 mm + 10 ppm. Use correlated bias and independent scatter, do not add complete 3D accuracy again. Angle accuracy per axis 8 arcsec. Do not use FARO timing/scatter.",
+        "beam_diameter_upper_m_fwhm": 0.0035,
+        "beam_divergence_upper_rad_full_fwhm": 0.00023,
+        "extra_point_error_m_per_m_beyond_25": 2.5e-06
+      },
+      "mount": {
+        "tripod": "Leica GST120-9 667301",
+        "tribrach": "GDF323 777970",
+        "star": "GST4 332200"
+      },
+      "range_m": [
+        0.4,
+        120.0
+      ],
+      "rate_assumption_sps": 805202.5662353666,
+      "sample_time_estimate_s": 3246,
+      "phase": "azimuth=k*2pi/80555. elevation=-55deg+(j+0.5)*2pi/80555. No duplicate seam.",
+      "rays_per_station": 2613687530,
+      "verified_cycle_time": false,
+      "simulation": "Independent Gaussian angular errors. One Gaussian factor per head multiplies both range accuracy terms. Gaussian range scatter held below 10 m, linear to 50 m then extrapolated. Single ray per sample. Rows and phase inferred."
+    },
+    {
+      "model": "RealSense D435f",
+      "qty": 1,
+      "article": "82635D435FDK",
+      "assembly": "M52867-100",
+      "datasheet_url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+      "range_m": [
+        0.28,
+        3.0
+      ],
+      "resolution": [
+        1280,
+        720
+      ],
+      "fov_deg": [
+        87,
+        58
+      ],
+      "sample_stride": 1,
+      "mode": {
+        "min_z_m": 0.28,
+        "nominal_fps": 30,
+        "transport": "USB 3.1 Gen 1",
+        "usage": "One native settled frame. Geometric 0.28-3 m. Raw Z16 tails preserved. Fusion restricts measured depth to the same interval.",
+        "z16_rates_hz": [
+          6,
+          15,
+          30
+        ]
+      },
+      "filter": {
+        "name": "CLAREX NIR-75N",
+        "nominal_cuton_nm": 750,
+        "nominal_thickness_mm": 0.5,
+        "path": "Both stereo imagers. RGB and projector openings clear."
+      },
+      "optical": {
+        "assumed_mount_floor_m": [
+          0.3685,
+          0.02,
+          0.37762
+        ],
+        "depth_start_behind_front_glass_mm": 4.7,
+        "extrinsic": "D435 Xacro optical origin assumed unchanged. Verify mounted reference.",
+        "projector_fov_deg": [
+          90,
+          63
+        ],
+        "projector_right_of_left_m": 0.029,
+        "stereo_baseline_m": 0.05,
+        "thread_to_left_imager_mm": 17.5,
+        "wavelength_nm": 850,
+        "wavelength_tolerance_nm_at_20C": 10
+      },
+      "quality_spec": {
+        "condition": "HD up to 2 m, 80% ROI",
+        "minimum_fill_pct": 99,
+        "spatial_noise_pct_max": 2,
+        "target": "Flat white textureless target, 150 mW, auto exposure. Controlled proxy only.",
+        "temporal_noise_pct_max": 1,
+        "z_accuracy_pct": 2
+      },
+      "uncertainty": {
+        "beyond_2m": "Extrapolation: conditional loss times (z/2)^2, increasing disparity effect.",
+        "depth_step_m": 0.001,
+        "disparity_sigma_px": 0.14,
+        "disparity_step_px": 0.03125,
+        "eligible_loss_through_2m": 0.009397,
+        "field_limits": "Unknown for dark, low NIR reflectance, grazing, interference or heated devices.",
+        "frame_scale_sigma": 0.003,
+        "loss_derivation": "Largest ppm below binomial survival limit for 5898 losses, 589824 eligible IID sites in one frame, tail <=1e-6.",
+        "loss_latent_persistent_fraction": 0.5,
+        "source_notes": "D435 example motivates 0.14 px scale, not measured D435f temporal scatter. Unit, frame and pixel contributions and correlation are modeling assumptions.",
+        "sources": [
+          "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf#page=85",
+          "https://dev.realsenseai.com/docs/projectors/",
+          "https://www.realsenseai.com/wp-content/uploads/2019/11/BKMs_Tuning_RealSense_D4xx_Cam.pdf#page=3"
+        ],
+        "static_filter_sigma_px": 1.0,
+        "static_pixel_sigma_ratio": 0.017693300564093392,
+        "unit_scale_sigma": 0.003,
+        "visibility_tolerance_m": 0.002
+      },
+      "response": "Direct 850 nm projector and stereo visibility. Plain diffuse matte, low ambient NIR, adequate return assumed. No radiometry, dot matching, thermal drift or exposure simulation.",
+      "intrinsics_fx_fy_cx_cy_px": [
+        674.4192801798159,
+        649.4571918977125,
+        639.5,
+        359.5
+      ],
+      "noise_model": "d435f-envelope-v1",
+      "mount_translation_sigma_m_per_axis": 0.001,
+      "mount_pitch_yaw_sigma_rad": 0.0015,
+      "raw": "Z16 tails retained. Measured Z gated again for fusion.",
+      "settled_views": 67
+    },
+    {
+      "model": "SICK S300 Expert Medium Range S30B-2011GB",
+      "qty": 2,
+      "article": "1050193",
+      "datasheet_url": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf#page=2",
+      "noise_url": "https://www.sick.com/media/docs/3/13/613/operating_instructions_s300_safety_laser_scanner_en_im0017613.pdf#page=126",
+      "confirmed_in_bundle": false,
+      "range_m": [
+        0.05,
+        8.0
+      ],
+      "fov_deg": [
+        270,
+        0
+      ],
+      "angular_resolution_deg": 0.5,
+      "navigation_fov_deg": 240,
+      "response_time_s": 0.08,
+      "protective_range_m": 2,
+      "distance_measuring_range_m": 30,
+      "sigma_floor_m": 0.03,
+      "sigma_ratio": 0,
+      "dropout": 0.02,
+      "noise": "Assumed 30 mm sigma and 2% dropout. Xacro near cutoff, restrict to 8 m warning field at 15% reflectance and +/-120 degrees within Xacro. No protective field certification.",
+      "samples_per_sweep": 541,
+      "simulated_sweeps_hz": 10.0,
+      "mounts_floor_xyz_m_yaw_deg": [
+        [
+          0.2865,
+          -0.20894,
+          0.3083,
+          -45.0
+        ],
+        [
+          -0.2865,
+          0.20894,
+          0.3083,
+          135.0
+        ]
+      ],
+      "processing": "Gaussian range error. Gate before and after noise, apply stochastic loss, then restrict to +/-120 degrees."
+    },
+    {
+      "model": "VectorNav VN-100 Rugged reference",
+      "qty": 1,
+      "datasheet_url": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2",
+      "confirmed_in_bundle": false,
+      "measurements_enabled": false,
+      "role": "mounted geometry only",
+      "fov_deg": null,
+      "range_m": null,
+      "resolution": null,
+      "noise": null,
+      "reason": "Inactive inertial unit. No optical or inertial observations."
+    }
+  ],
+  "inactive_depth_defaults": {
+    "model": "RealSense D435 from Robotnik Xacro",
+    "range_m": [
+      0.3,
+      3.0
+    ],
+    "sigma_floor_m": 0.003,
+    "sigma_ratio": 0.02,
+    "dropout": 0.03
+  },
+  "robot": {
+    "model": "Robotnik RB-KAIROS Safety, standard 100 kg Mecanum",
+    "dealer_sku": "A-000000-07969",
+    "variant": "404396-2075",
+    "datasheet_url": "https://static.generation-robots.com/media/robotnik-datasheet-rb-kairos-en.pdf#page=2",
+    "sku_confirmed_for_installed_sensors": false,
+    "mass_kg": 115,
+    "payload_kg": 100,
+    "dimensions_m": [
+      0.978,
+      0.776,
+      0.69
+    ],
+    "vendor_mesh_envelope_m": [
+      0.76,
+      0.668,
+      0.697
+    ],
+    "speed_max_m_s": 1.5,
+    "hardware_acceleration_m_s2": null,
+    "nominal": {
+      "speed_m_s": 0.35,
+      "acceleration_m_s2": 0.2,
+      "yaw_rate_rad_s": 0.32,
+      "yaw_acceleration_rad_s2": 0.4,
+      "dt_s": 0.005,
+      "sense_hz": 10,
+      "initial_xy_sigma_m": 0.02,
+      "initial_yaw_sigma_deg": 0.3,
+      "encoder_scale_sigma": 0.002
+    },
+    "effective_ramp": {
+      "policy": "safety-ramp-v1",
+      "verified_hardware_limits": false,
+      "scope": "Engineering command ramp and simulated force caps only",
+      "speed_m_s": 0.29975696890069714,
+      "turn_rad_s": 0.32,
+      "command_planar_m_s2": 0.1782945736255814,
+      "clearance_m": 0.95,
+      "stopping_margin_m": 0.29576847243991267,
+      "brake_response_s": 0.14607142857142857,
+      "command_yaw_rad_s2": 0.3439007304897585,
+      "brake_s": 1.9000000000000001,
+      "planar_cap_m_s2": 0.2,
+      "yaw_cap_rad_s2": 0.4,
+      "guard_forward_m": 1.02,
+      "force_n_and_torque_nm": [
+        23.0,
+        23.0,
+        3.6781305753600004
+      ],
+      "commanded_every_s": 0.005,
+      "observed_peak_planar_m_s2": 0.17829457362558182,
+      "observed_peak_yaw_rad_s2": 0.34390073048975456,
+      "observed_peak_wheel_rad_s2": 3.201673180167397,
+      "operational_caps_met": true
+    },
+    "geometry": {
+      "wheel_radius_m": 0.127,
+      "wheel_geometry": "Robotnik Xacro 48b4d3c",
+      "wheel_acceleration_reference_rad_s2": 10.0,
+      "controller_source": "https://raw.githubusercontent.com/RobotnikAutomation/robotnik_simulation/8273bc97470c6c4ec532b4223f0af0e0ab18e644/robotnik_gazebo_ignition/config/profile/rbkairos/rbkairos_ros2_control.yaml",
+      "limits_note": "Simulation comparison only. ROS 2 radius 0.11 differs from 0.127 m Xacro.",
+      "mechanical_gap": "Xacro case front 14.9 mm ahead of optical origin. Housing/chassis overlap. Verify assembly."
+    },
+    "encoder_model": "Independent scale per wheel fixed for the mission. Initial S300 wall fit and wheel odometry.",
+    "controller_comparison_only": {
+      "radius_track_base_m": [
+        0.11,
+        0.47,
+        0.458
+      ],
+      "xy_velocity_m_s": [
+        -1,
+        1
+      ],
+      "xy_signed_acceleration_m_s2": [
+        -3,
+        1.5
+      ],
+      "yaw_rate_rad_s": [
+        -1.5,
+        1.5
+      ],
+      "yaw_acceleration_rad_s2": [
+        -7.5,
+        7.5
+      ],
+      "wheel_rate_rad_s": [
+        -27.7,
+        27.7
+      ],
+      "wheel_acceleration_rad_s2": [
+        -10,
+        10
+      ]
+    }
+  },
+  "power": {
+    "status": "HOLD_UNVERIFIED",
+    "per_head": {
+      "battery": "GEB242 793975",
+      "count": 2,
+      "capacity_wh": 171.68,
+      "charger": "GKL341 799187",
+      "typical_runtime_s": 19800,
+      "charge_upper_s_1_or_2": 14400,
+      "exact_charge_s": null
+    },
+    "rover_pack": "UN38.3, nominal 48 V, 58 Ah, part and revision unconfirmed",
+    "rover_runtime_upper_s": 43200,
+    "rover_charge_s": null,
+    "simultaneous_scan_s": 3246,
+    "drive_s": 1777.4,
+    "known_powered_delay_s": 265.8100000000021,
+    "accounted_powered_s": 5289.210000000003,
+    "automatic_charge_credit_wh": 0
+  },
+  "sha256": {
+    "files_manifest": "d339b6d8471b9e173d99aaf11de22739a61b9ced3239ef980d5598c0fb33ff47",
+    "source": {
+      "research/industrial/p40-used.json": "7dafd5506d8db2c5f4b96a7d6894ec57165943cfa3a9c55fbe42dd8a1f418dc4",
+      "research/industrial/trial-p40-gst.json": "6054dfcb891daa7893d6247765df72115c2bf9e7c10a1ae6a257a7997d9f1083",
+      "research/industrial/p40-safety-2026-12-17/p40-energy.json": "116df0e7556f64b0cf682da2729224945c4408caed0f47ccd636954341a8cef2",
+      "research/industrial/gst-audit-2026-12-17/safety-sensors-v2.json": "54a28320fa5ef246dc84e5920726039d9278d50976efa4e6a93be974223b913d",
+      "research/industrial/gst-audit-2026-12-17/hardware-evidence.json": "6e42f4f6e1508f1fefcb3c5351c5b2c0b8efeb531e1fd665a865b11fff43ef9a",
+      "rebuild/energy_config.json": "a7dc0950cfe9acacf8423dd72636b516c265f11f56aea4eb7e1df286b4be7fab",
+      "rebuild/depth-envelope-v1.json": "b530c265e1cfc058e5737789d575d1470538014185d446828990506166d7143e",
+      "rebuild/mobile_config.json": "30e651e2432f37602509d45d97d2594158dbb218981b83b13a018936365defa7",
+      "rebuild/p40_trial.py": "24387f1c144325eddfea325e8a0b6da92847a3ee7f6d07a4231e039066ac9b24",
+      "rebuild/native_sensor.py": "178436ffa1a6f2419d1c3a24cf6c8cdd67e0cda83d795176d63b68c2c43433ad",
+      "rebuild/mobile_rig.py": "39fe6f82eb37a95f32ad1fd6d212d3ced220f3525daac187079dc1d3cf306871",
+      "rebuild/mobile_profiles.py": "73e42995cec7e20be5319e77d53f0c39cdc43405fed7b782819ab37a0d3b4646",
+      "rebuild/mobile_physics.py": "381351ec128abb0dafe271562ad6fdb0cec80e3c0b2a2faabdc25ddcf5de8399",
+      "rebuild/mobile_scan.py": "25b8971474ebcc76b29f03f77e785dc380aad17df2813fb73bb5abbdc42989a9",
+      "rebuild/mobile_scan_sensor.py": "9713de6298e26cde28a0cc7a2ba23fb7855c086a75843be52a74b46356de72d6",
+      "rebuild/mobile_scan_envelope.py": "6ca9c6b80c84d59475ef04595597c95b922dae8d4ca93144afd3d6c89d2024b4",
+      "rebuild/mission_report.py": "701eedaa05896474af57fea5f30ea3ec78a92976f6960a3cf4382bb79df5cc3c"
+    },
+    "records": {
+      "run.json": "db0c80d70a52b018385806c74c4963e6c2de48a8f15216a768e34f955d9ad3f9",
+      "instrument.json": "a05762de07a24732c779491bd8d22bfafb34e59a08a016168240de3d27db2286",
+      "safety-sensors.json": "54a28320fa5ef246dc84e5920726039d9278d50976efa4e6a93be974223b913d",
+      "mobile.json": "0fe37e8e6a8101cbd230594ed28e900a20105fd607ab45677d93caaf0c6e8af4",
+      "fusion.json": "161cc1c6a677b8163ba1095ce9a31c6c2208b23abe8862f2b0fbf9ccf01fec85",
+      "energy.json": "036ba4ec71a305c0b4a4969ba658156f23d1e3692ce512ee8e4ca9542ff13ef3",
+      "mission.json": "4c33bed568fb3ee6d1f419350a75ae776382987659d5e63d7f9e4f1aa21026ad",
+      "summary.json": "e5eb2e9299ffb78686cd8d2ca072861e060881357b21ecf398036e5d07c00928"
+    },
+    "reported_payloads": {
+      "scan.ply": "54c8a06d13140399619e770b86799fbd8ab450dccf53942aa217f27167020c4f",
+      "mobile.ply": "6450de9250555d3077490bdc87060af2d1dfd258101ab78ecfd846a0cefff98d",
+      "merged.ply": "25036ab6c24f10b2f810d922fc0c8cfca6aee1202590b0f0128e6e0b83ec5405"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+charset-normalizer==3.5.3
+glfw==2.11.1
+ipctk==1.6.2 # installed local wheel; obtain exact Windows cp311 wheel from approved source; hash 169805258f5c1776061208ace73cdb7599586760826ba81a0a9bb71157aac4d7
+libigl==2.6.3
+mujoco==4.2.0
+mujoco-core==4.2.0
+mujoco-studio==4.2.0
+mujoco-studio-wasm==4.2.0
+numpy==2.4.6
+pillow==13.0.0
+plyfile==1.1.5
+pygame-ce==2.5.8
+PyOpenGL==4.0.0
+reportlab==5.1.3
+scipy==1.17.1
+trimesh==5.2.5
+warp-lang==1.6.2
+websockets==17.4

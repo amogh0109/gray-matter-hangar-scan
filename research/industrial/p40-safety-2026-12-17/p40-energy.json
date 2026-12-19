@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "scope": "External planning evidence. Full 16-head single-sweep scenario only. No acquired energy or state of charge telemetry.",
+  "profile": "0.8mm-120m-normal",
+  "station_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "head_count": 16,
+  "model": "Leica ScanStation P40",
+  "article": 827494,
+  "sensor_source": "research/industrial/p40-used.json",
+  "source_sha256": "7dafd5506d8db2c5f4b96a7d6894ec57165943cfa3a9c55fbe42dd8a1f418dc4",
+  "receipt_id": "92aec56cda84e4d6a1c0fa33",
+  "receipt_instrument_sha256": "a05762de07a24732c779491bd8d22bfafb34e59a08a016168240de3d27db2286",
+  "source_files": [
+    "instrument.json",
+    "run.json",
+    "summary.json",
+    "safety-sensors.json",
+    "fusion.json",
+    "mobile.json"
+  ],
+  "power": {
+    "typical_w": 60,
+    "max_w": 95,
+    "idle_w": null,
+    "startup_wh": null,
+    "shutdown_wh": null,
+    "transfer_wh": null,
+    "typical_runtime_s": 19800,
+    "rated_conditions": "Two internal batteries at room temperature. Typical duty and typical power are distinct vendor figures. Do not derive a power curve from runtime.",
+    "battery": "GEB242 793975",
+    "count": 2,
+    "nominal_v": 14.8,
+    "each_ah": 5.8,
+    "each_nominal_wh": 85.84,
+    "capacity_wh": 171.68,
+    "guaranteed_usable_wh": null,
+    "min_soc": null,
+    "initial_soc_measured": null,
+    "charge_curve": null,
+    "exact_charge_s": null,
+    "charge_upper_s_1_or_2": 14400,
+    "charger": "GKL341 799187",
+    "source": "manual pp52-53 and used kit"
+  },
+  "charger": {
+    "article": 799187,
+    "model": "GKL341",
+    "quantity": 16,
+    "bays": 4,
+    "active_priority_positions": 2,
+    "waiting_positions": 2,
+    "full_charge_schedule_s_by_pack_count": {
+      "0": 0,
+      "1": 14400,
+      "2": 14400,
+      "3": 28800,
+      "4": 28800
+    },
+    "calibration_is_additional": true,
+    "power_input_ac_v": [
+      100,
+      240
+    ],
+    "included_lead": "731439 EU",
+    "parallel_pairs_if_independent_ac_available": 16,
+    "site_power_verified": false,
+    "automatic_pack_handling": false,
+    "in_run_recharge": false,
+    "in_run_swap": false,
+    "kit_spare_pack_count": 0,
+    "source": "charger pp5-15, used kit. Two active packs first. No continuous charging function or exact partial-state data established."
+  },
+  "timing": {
+    "scan_duration_s": 3246,
+    "simultaneous_heads_assumed": 16,
+    "concurrent_sweep_window_s": 3246,
+    "hardware_synchronization_verified": false,
+    "per_head_typical_sweep_wh": 54.1,
+    "per_head_max_sweep_wh": 85.65833333333333,
+    "fleet_typical_sweep_wh": 865.6,
+    "fleet_max_sweep_wh": 1370.5333333333333,
+    "source": "manual pp50-52. Excludes setup, start skew, transfer and other overhead. Take max of individual completion times for real overlap."
+  },
+  "sources": {
+    "p40manual": {
+      "url": "https://www.ecomexico.net/media/files/20190105_129353d13683947.pdf",
+      "get": 200,
+      "sha256": "c27ac19f160eaba984c2d1571e7aded9430b011e5616c7a3ae18e01ec2e9f2de"
+    },
+    "p40sheet": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en",
+      "get": 200,
+      "sha256": "b8cae4e75a6cc7bd910f5aed3e08f05e1114743e31b0d498a0e84ae19fd967cf"
+    },
+    "charger": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/manuals%20quickguides/accessories/manuals/06-leica_gkl341_um_multilingual.pdf?hash=0F2287D55692BCE4D1492DC20232650D&rev=f1b373b37a334872b2ecf83bbef3417a",
+      "get": 200,
+      "sha256": "1462f126cd015af430ebec5b55032e5bfc71e9b8eaab848a3b9d83a436cffcd6"
+    },
+    "used": {
+      "url": "https://www.hersch.shop/p/leica-scanstation-p40-gebraucht-wie-neu-ex-demo-1-jahr-leica-garantie",
+      "get": 200
+    },
+    "p40kit": {
+      "url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/equipment-lists/leica-scanstation-p50-p40-p30-equipment-list-v3-1-0.ashx?hash=868B85A47F9E71FEB5F9FB398E1F966D&sc_lang=en",
+      "get": 200,
+      "sha256": "e609e5f5ef23f8246b43043cb4bdeaac4e3da61e317fda705206d90b97893e61"
+    }
+  }
+}

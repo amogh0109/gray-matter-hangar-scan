@@ -1,0 +1,93 @@
+{
+  "schema": "gray-matter.submission.sensor-evidence-draft.v1",
+  "date": "2026-12-18",
+  "status": "DRAFT_REVIEW_INDEX_NOT_RUNTIME_CONFIGURATION",
+  "scope": "Powered S04, R11-R15 candidate. Reconcile against the exact frozen release and actual effective parameters before committing the final D3 configuration.",
+  "hardware_inventory_source": "rebuild/r08_inventory.json",
+  "layout": {
+    "name": "s04",
+    "station_ids": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17],
+    "station_4_xyz_m": [-4, 27.2, 1.65],
+    "source": "research/industrial/release11/powered-scene.md",
+    "effective_layout_receipt": "E:/GrayMatter-runs/r11-da6d226372705d7a381b/summary.json",
+    "physical_layout_sha256": "997ed1c7ba94780c20cd9a86ced6c0fba722871f2b759994bb3422509999d533"
+  },
+  "perception_product_count_conservative": 20,
+  "sensors": [
+    {
+      "model": "Leica ScanStation P40",
+      "article": "827494",
+      "quantity": 15,
+      "role": "fixed native surface scanning",
+      "fov_deg_horizontal_vertical": [360, 290],
+      "range_m": [0.4, 120],
+      "logical_native_resolution_columns_rows": [80555, 32446],
+      "noise": "8 arcsec; range scatter 0.4/0.5 mm RMS at 10/50 m; correlated 1.2 mm + 10 ppm accuracy term; 2% assumed dropout. Grid phase and vertical rows inferred.",
+      "datasheet_url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2",
+      "effective_config_sources": ["research/industrial/p40-used.json", "rebuild/r08_p40_strict.py", "rebuild/r11_powered_scene.py", "rebuild/r11_power.py"],
+      "gaps": ["Real native grid seam and narrow-window timing/control", "Installed calibration and physical duty endurance"]
+    },
+    {
+      "model": "SICK S300",
+      "reference_article": "S30B-2011GB 1050193",
+      "quantity": 2,
+      "role": "base navigation and clearance measurements",
+      "fov_deg_horizontal_vertical": [270, 0],
+      "reference_navigation_fov_deg": 240,
+      "angular_resolution_deg": 0.5,
+      "reference_full_directions": 541,
+      "range_m": [0.05, 8],
+      "noise": "Inventory engineering 30 mm sigma and 2% assumed loss if used; confirm effective runtime profile.",
+      "datasheet_url": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf#page=2",
+      "effective_config_sources": ["rebuild/r08_inventory.json", "rebuild/r08_nav.py"],
+      "gaps": ["Exact delivered submodel", "Effective scanner sectors, noise and physical protective-field validation"]
+    },
+    {
+      "model": "Intel RealSense D435 (Robotnik Plus Xacro reference)",
+      "quantity": 1,
+      "role": "Reference housing and POV only; no separate object-depth measurement stream",
+      "fov_deg_horizontal_vertical": [87, 58],
+      "resolution_px": [1280, 720],
+      "range_m": null,
+      "noise": null,
+      "datasheet_url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+      "effective_config_sources": ["rebuild/r08_inventory.json"],
+      "gaps": ["Delivered revision; applicable real range/noise parameters if sensing is active"]
+    },
+    {
+      "model": "VectorNav VN-100 Rugged (Robotnik Plus Xacro reference)",
+      "quantity": 1,
+      "role": "Inertial housing reference; no optical measurement",
+      "fov_deg": null,
+      "range": null,
+      "resolution": null,
+      "noise": null,
+      "datasheet_url": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2",
+      "effective_config_sources": ["rebuild/r08_inventory.json"],
+      "gaps": ["Exact delivered IMU revision and effective sensing duties/parameters if active"]
+    },
+    {
+      "model": "Zivid 2+ MR130",
+      "article": "ZVD2P-MR130",
+      "quantity": 1,
+      "role": "stationary native wrist inspection capture",
+      "resolution_px": [2448, 2048],
+      "range_m": [0.8, 2.7],
+      "focus_m": 1.3,
+      "fov_deg_imager": [33.91, 28.62],
+      "fov_deg_projector": [39.12, 28.7],
+      "noise": {
+        "distance_m": [0.8, 1, 1.3, 1.6, 2, 2.4, 2.7],
+        "point_sigma_mm": [0.135, 0.175, 0.285, 0.48, 0.91, 1.62, 2.41],
+        "local_plane_mm": [0.19, 0.235, 0.43, 0.75, 1.36, 2.18, 2.93],
+        "basis": "Approximate datasheet graph reading at 250 lux; full engineering assumptions and optical response in r08_mr130.json"
+      },
+      "datasheet_url": "https://www.zivid.com/hubfs/User%20guides%20and%20datasheets/Zivid%202%2B%20MR130%20Datasheet.pdf",
+      "effective_config_sources": ["rebuild/r08_mr130.json", "rebuild/r08_mr130_optics.json", "rebuild/r08_wrist_mjwarp.py", "research/industrial/release11/wrist-power-evidence.json"],
+      "gaps": ["Actual installed optics/calibration and external power/harness qualification"]
+    }
+  ],
+  "power_evidence": ["research/industrial/release09/p40-extended-power.json", "rebuild/r11_power.py", "rebuild/r11_mobile_energy.py", "research/industrial/release11/wrist-power-evidence.json"],
+  "robot_evidence": ["rebuild/r08_inventory.json", "research/industrial/release08/robot.md"],
+  "unresolved": ["Exact final release and effective runtime configuration identity", "Original archived FARO sensors.json is not the current P40 config", "Incomplete actual base sensor revision and applicable range/noise data", "Loaded rover power, charge and real MR130 supply", "Mechanical integration and exact commercial configuration"]
+}

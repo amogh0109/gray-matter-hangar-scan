@@ -1,0 +1,66 @@
+# R11 industrial fiducial geometric placement and observability — 2026-12-18 Central
+
+**Whole-object coverage unchanged.** A small launch reference bay is geometrically plausible; periodic wall/station landmarks do not reach the interior routes already recorded. Hold permanent installation and actual RGB acquisition until mounting, measured survey and camera calibration are established. No new sensor slots, no object STL, no assessment maps, no true robot poses, no hardware installation or GPU. No production modules changed.
+
+## Exact target and mounting admission
+
+See [industrial product qualification](fiducial-products.md). The CALITAR CALI100030TAR.9 ten-pack is standard 300×300×4 mm boards, unique Tag36h11 IDs 0–9, 240 mm black edge, manufacturing relative pattern tolerance ±100 µm, EUR 265 excluding tax. [OEM pack route](https://www.calitar.com/AprilTag-Boards/CALI100030TAR.9). The same model family with 25 pieces would reuse IDs from zero, so do not combine the kits without explicit ID plan. Direct documentation and prices were previously verified by hardware team; this attempt to reopen the exact CALITAR variant via the web tool was unavailable. Existing hardware evidence is linked. No print pattern fabricated here. The alternative Laserscanning Europe 030-13702 set of 20 uses distinct IDs 60–79, printed 200 mm targets on 220×260 mm plates, four Ø6 mm mounting holes; screw or adhesive installation documented. EUR 520 ex tax; [manufacturer purchase](https://shop.laserscanning-europe.com/Set-of-20-AprilTag-plates-20x20cm), rechecked 2026-12-18. The exact black edge size, plate thickness/flatness and suitable stock anchor for the hangar's actual material remain GAP. The CALITAR target has better explicit optical geometry but no validated installed wall mount or adhesive/anchor. The available hangar STL has geometry without wall substrate or structural anchorage properties.
+
+The CT-ACC-M-FIX14 catalogue edge clamp and Bosch Professional BT 150 construction tripod 0601096B10 have a plausible stock ¼-20 interface, but rigid load capacity, full board fixture/seating and anti-tip in traffic remain unqualified. This is a bench proposal, with $275.97 public combined support price before board and USD board price unknown. [Clamp manufacturer](https://calib.tools/targets/mounting-fixture/), [Bosch manufacturer](https://www.boschtools.com/us/en/products/bt-150-0601096B10), [stock purchase](https://www.homedepot.com/p/204192288), as in prior research. No mounting product for attaching markers to occupied P40/GST legs or crown was documented. Such attachment could obstruct lidar or disturb its pose. Existing floor scanner positions are near walls; higher scanner/catwalk fixtures are unsuitable for the low forward camera and no current stock post within working interior has a target-qualified mounting. No user authorization to fabricate posts or attach to the scan object.
+
+## Fixed wall patch screen without object input
+
+[CPU MuJoCo geometric test](fiducial_visibility.py) accepts only public hangar mesh, documented fixed fixture positions and archived measured rover state estimates/exposure timestamps. Receipt [fiducial-visibility.json](F:/GrayMatter-runs/mobile-energy/gocator-study/fiducial-visibility.json), SHA-256 `c81420b06d32a5ca3503855256a1292424c52020156a108d3121219073ef973c`, simulated ray occlusion on modeled original GST and separate R11 powered GST assemblies, ~5 s CPU. Hangar geometry analysis found 414 low vertical facets intersecting the height band .2–1 m, with 390 interior facets bounding x=35.65–37.15, y=24.5–34.8 m (existing access stairs). No low interior walls/columns near the recorded working paths. This is a geometry screen, not a survey or installation model.
+
+Ten candidate patch centers derived solely from enclosure dimensions, no object-specific locations. All z=.50 m in hangar frame. For the engineering optical projection only, the board face is nominally 4 mm inward from each backing wall, using CALITAR catalog thickness. All ten have geometric backing at four corners + center (50/50 official MuJoCo wall intersections at 0.400 ±.001 m probe distance). Genuine attachment, structural properties, tolerances and actual installed poses are not established. Do not give these nominal coordinates to runtime localization as surveyed positions.
+
+| Candidate IDs | Backing plane | Other horizontal coordinate m | Inward board normal |
+|---|---|---|---|
+| 0–3 | x=-40 m | y=-1.2,-.4,.4,1.2 | +X |
+| 4–5 | x=+40 m | y=-1.2,1.2 | -X |
+| 6–7 | y=-36 m | x=-1.2,1.2 | +Y |
+| 8–9 | y=+36 m | x=-1.2,1.2 | -Y |
+
+The camera approximation is D435f 1920×1080 native RGB, 69°×42° FoV, existing nominal low optical origin (0.3685, 0.0200, 0.37762) m in base floor frame, forward +X, level. Actual R08–R10 have D435 Xacro reference, D435f shares nominal color characteristics; exact color-to-base extrinsic and camera intrinsics are needed for actual pose work. [Current OEM family datasheet](https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf#page=16), [D435f product](https://www.realsenseai.com/products/d435f-3/). Existing camera display path is a downsampled depth-oriented visualization, and cannot serve as native calibrated RGB measurements. CALITAR's 96-pixel reliability heuristic applied to minimum projected side of exact 240 mm code, plus whole 300 mm board in view. Nominal maximum frontal reliable axial range 3.49 m; ideal 32-pixel threshold ~10.47 m. Oblique viewing, image quality, occlusion and uncertainty reduce applicability. The LSE 200 mm nominal target gives at most 2.91 m at 96 px if its full advertised width were coded.
+
+| Archived measured-estimate path | Base pose records | Wrist exposures | Projected ≥96 px candidates along recorded heading, any | Nearest possible wall from RGB eye at any exposure and any base heading | Nearest ground P40 axis at exposure |
+|---|---:|---:|---:|---:|---:|
+| R09 strip | 613 | 4 | 0 | 16.012 m | 15.585 m |
+| R09 deficiency | 1,501 | 6 | 0 | 34.421 m | 34.400 m |
+| R10 augmented | 1,019 | 8 | 0 | 24.407 m | 24.007 m |
+| R08 final | 4,277 | 53 | 0 | 19.041 m | 18.620 m |
+
+Distances to nearest ground fixture axis use base position. Even allowing GST4 0.51 m support radius, 0.369 m camera offset, board dimensions and favorable orientation, these are well past the ideal 32-pixel range for 240 mm tags. The nearest exposure is ≥47.9 m from the ground stair bounding box in all records. Thus, independent of marker spacing or wall orientation, no perimeter-only installation of these exact products can yield wrist-time landmarks on these trajectories. This is an optimistic geometric reach exclusion, with no aircraft occlusion needed. It says nothing about whole-object coverage improvement. Smaller LSE tags cannot increase the reachable range.
+
+## Launch bay geometric witness
+
+Two non-traversed candidate stops with base facing wall (estimated pose hypothesis y=0, yaw π rad) were checked in the **empty** hangar with official MuJoCo rays through the actual R08 GST fixtures and separately the R11 powered engineering scene. Each candidate target screened at 9 corners/midpoints over its full outer rectangle; no renderer, installed target or actual sensor readings. Both scenes yield identical visibility counts at these positions. Existing start x=-36 m is slightly too far even after turning toward the wall. At x=-37.0 and x=-37.5 m the entire four candidate rectangles are within nominal FoV and code size exceeds 96 px. Existing S03 fixture near (-39.2,0) obscures parts of inner boards. The two outer boards retain all nine geometric rays.
+
+| Candidate base x (m) | Min code-side (px) | Clear probes by board ID 0/1/2/3 |
+|---:|---:|---|
+| -36.0 | <96; none qualified | — |
+| -37.0 | 127.59 | 9 / 7 / 6 / 9 |
+| -37.5 | 157.57 | 9 / 7 / 7 / 9 |
+
+Outer IDs 0 and 3 give a 2.4 m surveyed horizontal-baseline candidate. Nine clear probes do not prove complete visibility, detection, actual installed attachment or a safe approach. These candidate stops require measured free-space support and collision checks of the complete parked/turn approach, including the actual object in the physics side, before any command. No targeted route was executed. A calibration-only alternate installation at a real hangar corner could offer two nonparallel mounting planes, subject to access, support and visibility; current paths do not approach such corners.
+
+## Conditional pose information and periodic relocalization
+
+[Linearized corner-conditioning test](fiducial_conditioning.py), [raw receipt](F:/GrayMatter-runs/mobile-energy/gocator-study/fiducial-conditioning.json) SHA-256 `917c84896a5282f4b8d7c5d0a6235b0c21ed059edaafbb867d7f9996037e63b0`, ~1.59 s CPU. Uses geometrically visible 240 mm code squares of IDs 0/3, 8 known-design mathematical corners at proposed stops, not actual image measurements. No ideal marker simulated as a sensor. Conditional illustrative .2 px image uncertainty, .1 mm independent corner noise, independent shared survey translation .2 or 1 mm and per-board .2 or .5 mm. These are sensitivity assumptions, distinct from source manufacturing tolerances and unmeasured installed survey uncertainty. 6D visual Jacobian rank six despite the same plane. With optimistic .2/.2 mm common/per-board uncertainty:
+
+| Candidate x | Factors | Wall-normal x std mm | Wall-tangent y std mm | Vertical z std mm | Yaw std mrad | Largest rotational-axis std mrad |
+|---:|---|---:|---:|---:|---:|---:|
+| -37.0 | visual | .583 | 3.601 | 6.598 | 1.128 | 2.504 |
+| -37.0 | visual + S300 sensitivity | .563 | 1.751 | 6.536 | .543 | 2.480 |
+| -37.5 | visual | .453 | 2.150 | 3.605 | .759 | 1.685 |
+| -37.5 | visual + S300 sensitivity | .443 | 1.376 | 3.590 | .480 | 1.677 |
+
+The S300 combined sensitivities reuse the uncertainty from the measured original single-wall launch fit (2.195 mm normal, .619 mrad yaw) as an independent hypothetical factor. They do not assume actual new stop measurements or identical independence/accuracy. With 1 mm shared/.5 mm per-board survey uncertainty even the closer combined tangent σ grows to 1.720 mm and largest position σ to 3.741 mm. The missing wall-tangent mode becomes observable, but other correlated pose modes still fail allocated metrology thresholds. Real IMU tilt, calibrated camera/base height and independently surveyed nonparallel anchors could improve conditioning, and require their actual measured uncertainties. None of the simulated geometry establishes achieved 3 mm pose accuracy.
+
+At archived first/each exposure the estimated cumulative travel from initial alignment is 12.495 m for R09 strip, 31.516 m R09 deficiency, 21.052 m R10, and 16.223–49.020 m across R08 exposures. Merely propagating existing wheel-scale sensitivity .2% gives 25.0/63.0/42.1/32.4–98.0 mm scale contributions, with .619 mrad yaw sensitivity over those distances giving 7.7/19.5/13.0/10.0–30.3 mm displacement proxies. These are uncertainty sensitivities, never actual pose errors. Even successful launch relocalization alone cannot maintain a 3 mm wrist cloud across these distances.
+
+Proposed sequence for integration after mounting qualification:
+
+- Stop and align in a measured-supported perimeter bay, observe uniquely coded targets using actual native D435 RGB with calibrated intrinsics, calibrated RGB-to-base mounting, settled rolling shutter, observed corner error and independently measured survey coordinates/covariance. Use measured S300 normal/yaw and measured IMU observations as additional factors. Retain held-out anchors or multi-pose observations. Candidate wall geometry should inform commissioning only; runtime must consume the surveyed estimate and uncertainty, never perfect scene positions.
+- Carry pose covariance through wheel/IMU odometry, measured RGB-D scan matching and overlapping measured wrist/fixed surface registration. Re-anchor before each strip when feasible and covariance demands; use real measured overlap/independent structure factors in interior. With the existing scale sensitivity, a .8 mm translation allocation by scale alone implies only .4 m from a fully precise anchor, showing why 16–34 m wall distance cannot support this job even with periodic perimeter visits. Do not silently reset the covariance after a return trip or use a detection alone to correct globally unobservable modes.
+- If interior pose confidence remains insufficient, stop or return over measured-supported route, seek another geometrically independent observed patch, and reject unqualified strip output. Additional object-independent, stable industrial interior references would need qualified supports, mount, surveyed poses, traffic clearance and fresh scene acquisition. No such complete placement is currently established. For a first bounded real RGB test, obtain exact installed target mounts and native RGB calibration/noise timing, with actual modeled marker pattern and optical scene lighting/response, then use real detector pixels and independently surveyed measurements. Current geometry/sensing evidence does not authorize rendering unattached boards and treating perfect simulated corners as measured landmarks. No production changes or GPU activity.

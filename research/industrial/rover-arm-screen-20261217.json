@@ -1,0 +1,656 @@
+{
+  "ur7e": {
+    "arm": "ur7e",
+    "shoulder_m": 0.1625,
+    "reach_m": 0.85,
+    "floor_aabb_excluded": 0,
+    "mujoco": "4.2.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "source_sha256": {
+      "urdf/ur.urdf.xacro": "f5a9d09b8962401fd57f11eccdd18311b7b4da761ba5cbe576791f7ba9c1ea3e",
+      "urdf/ur_macro.xacro": "5e496360ce0f5c7e7302a49e93f65ae9f52a4a433689d2c08298ff0e9d1648bc",
+      "urdf/inc/ur_common.xacro": "70edfb657368ba53d3ab9717054cb1cbecba061229d2ffaa179ed0c43205f0f2",
+      "config/ur7e/default_kinematics.yaml": "4ffc6086bb0118a5a8e4a3576ef41de878de946710799ea4835789063fa9c0bc",
+      "config/ur7e/joint_limits.yaml": "1e908454a0fb073761a0c675f708eb003ca7d5333a9e0863ef87fe40d9abb3c7",
+      "config/ur7e/physical_parameters.yaml": "0e58b89069d8d87b24cce0c2c02832d88de0f3229baf42916953ce1c71f0fa2d",
+      "config/ur7e/visual_parameters.yaml": "87e8adba0d4e40cc9a994e7ca2264671cc6b6c732649b675b553639cb275a16d",
+      "meshes/ur5e/collision/base.stl": "9a145e0d46f2130afdf2a2e8825a00a929870c4c3d6d8e4d1adc5f04db3aac1b",
+      "meshes/ur5e/collision/shoulder.stl": "ceb92532177daa77682f5fbd628e01c2137d168f949a7a706ce1dabe9f002387",
+      "meshes/ur5e/collision/upperarm.stl": "ee893044caf00075cb55b4cf666d1f1311c7979786212a501009f33bee945209",
+      "meshes/ur5e/collision/forearm.stl": "2e7423cab807c34160ec4f770daee5e747d70e777eb01b7beeace2b8c5751816",
+      "meshes/ur5e/collision/wrist1.stl": "f8c9f9337b6fd98c75f052e96de10e14a107ddb6874ba6b904e546f8a4e4f43a",
+      "meshes/ur5e/collision/wrist2.stl": "2964a63f60ce3e3cf3ad55bcf190d7876d50e373cb64b70a57cea5885eaf3c86",
+      "meshes/ur5e/collision/wrist3.stl": "83b3666b4ae2badd54af0d2c25a921682ecbc29e849eec646c3ed55fb74c78a3",
+      "robots/rbkairos/rbkairos_plus.urdf.xacro": "43b4af1a27ead7fa4396c29dba5b25f15864958e1a4c3d8cec369e76725059be",
+      "urdf/bodies/rbkairos/rbkairos_body.urdf.xacro": "02c06efae5c60f4e12c21b284f80e1eed7300ccb5bff25fb0d52cf719f2ee926",
+      "urdf/arms/ur_macro.urdf.xacro": "c719e5fb428c1e19052e07345d77b5c29a4346dfe56a636b6fad08ee7c18b1d0"
+    },
+    "z_m": 0.68862,
+    "adjacent_pairs_observed_in": 16384,
+    "q_range": [
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -3.141592653589793,
+        3.141592653589793
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ]
+    ],
+    "accepted": 6692,
+    "accepted_first_4096": 1684,
+    "flange_height_m": [
+      0.20138,
+      0.9716,
+      1.1972,
+      1.41652,
+      1.80607
+    ],
+    "frames_fit": 58,
+    "max_flange_from_shoulder_m": 0.9682820204267575,
+    "radius_pass_before_elbow": 4275,
+    "applied_elbow_limit_deg": 160,
+    "cap_accepted": 4232,
+    "cap_first_4096": 1076,
+    "cap_height_m": [
+      0.20138,
+      0.90303,
+      1.10585,
+      1.26992,
+      1.53528
+    ],
+    "exploratory_urdf_without_catalogue_caps": {
+      "n": 52,
+      "counts": {
+        "D435f_frustum": 51,
+        "D435f_valid_z": 49,
+        "D435f_z_residual_le_0.02": 15,
+        "D435f_z_residual_le_0.05": 27,
+        "deck_MR130": 42,
+        "deck_MR130_opt_omni": 6,
+        "deck_MR60": 0,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 42,
+        "deck_top_MR130_opt_omni": 2,
+        "deck_top_MR60": 0,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_15": 51,
+        "flange_12_MR130_180": 52,
+        "flange_12_MR130_5": 49,
+        "flange_12_MR130_opt_omni_15": 23,
+        "flange_12_MR130_opt_omni_180": 34,
+        "flange_12_MR130_opt_omni_5": 14,
+        "flange_12_MR60_15": 16,
+        "flange_12_MR60_180": 22,
+        "flange_12_MR60_5": 8,
+        "flange_12_MR60_opt_15": 11,
+        "flange_12_MR60_opt_180": 16,
+        "flange_12_MR60_opt_5": 7,
+        "flange_14_MR130_15": 51,
+        "flange_14_MR130_180": 52,
+        "flange_14_MR130_5": 51,
+        "flange_14_MR130_opt_omni_15": 30,
+        "flange_14_MR130_opt_omni_180": 34,
+        "flange_14_MR130_opt_omni_5": 22,
+        "flange_14_MR60_15": 20,
+        "flange_14_MR60_180": 23,
+        "flange_14_MR60_5": 14,
+        "flange_14_MR60_opt_15": 14,
+        "flange_14_MR60_opt_180": 16,
+        "flange_14_MR60_opt_5": 11
+      },
+      "nearest_deck_m": [
+        1.17707,
+        1.67149,
+        2.10762,
+        2.6264,
+        3.58223
+      ],
+      "lowest_pitch_to_center_in_MR130_range_deg": [
+        -5.01005,
+        0.27841,
+        12.67222,
+        25.80273,
+        29.45363
+      ],
+      "min_shift_to_MR60_outer_radius_m": [
+        0.07707,
+        0.57149,
+        1.00762,
+        1.5264,
+        2.48223
+      ],
+      "MR60_deck_only_both_flange_only_neither": [
+        0,
+        0,
+        14,
+        38
+      ],
+      "MR130_deck_only_both_flange_only_neither": [
+        0,
+        42,
+        9,
+        1
+      ]
+    },
+    "input_sha256": {
+      "display.bin": "42b17cf810550fed20a5da920a6d6b392714e92d67db4a3d895798f5034072f7",
+      "proposal.json": "149637de7d0a7866fcfdb915af52ab9270e08159b3dcbf512b5baa107384fb1f",
+      "fusion.json": "161cc1c6a677b8163ba1095ce9a31c6c2208b23abe8862f2b0fbf9ccf01fec85"
+    },
+    "estimate": {
+      "n": 52,
+      "counts": {
+        "D435f_frustum": 51,
+        "D435f_valid_z": 49,
+        "D435f_z_residual_le_0.02": 15,
+        "D435f_z_residual_le_0.05": 27,
+        "deck_MR130": 42,
+        "deck_MR130_opt_omni": 6,
+        "deck_MR60": 0,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 42,
+        "deck_top_MR130_opt_omni": 2,
+        "deck_top_MR60": 0,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_15": 50,
+        "flange_12_MR130_180": 51,
+        "flange_12_MR130_5": 46,
+        "flange_12_MR130_opt_omni_15": 20,
+        "flange_12_MR130_opt_omni_180": 29,
+        "flange_12_MR130_opt_omni_5": 11,
+        "flange_12_MR60_15": 13,
+        "flange_12_MR60_180": 17,
+        "flange_12_MR60_5": 5,
+        "flange_12_MR60_opt_15": 10,
+        "flange_12_MR60_opt_180": 13,
+        "flange_12_MR60_opt_5": 4,
+        "flange_14_MR130_15": 51,
+        "flange_14_MR130_180": 51,
+        "flange_14_MR130_5": 50,
+        "flange_14_MR130_opt_omni_15": 25,
+        "flange_14_MR130_opt_omni_180": 29,
+        "flange_14_MR130_opt_omni_5": 17,
+        "flange_14_MR60_15": 16,
+        "flange_14_MR60_180": 19,
+        "flange_14_MR60_5": 13,
+        "flange_14_MR60_opt_15": 12,
+        "flange_14_MR60_opt_180": 14,
+        "flange_14_MR60_opt_5": 8
+      },
+      "nearest_deck_m": [
+        1.17707,
+        1.67149,
+        2.10762,
+        2.6264,
+        3.58223
+      ],
+      "lowest_pitch_to_center_in_MR130_range_deg": [
+        -5.01005,
+        0.27841,
+        12.67222,
+        25.80273,
+        29.45363
+      ],
+      "min_shift_to_MR60_outer_radius_m": [
+        0.07707,
+        0.57149,
+        1.00762,
+        1.5264,
+        2.48223
+      ],
+      "MR60_deck_only_both_flange_only_neither": [
+        0,
+        0,
+        13,
+        39
+      ],
+      "MR130_deck_only_both_flange_only_neither": [
+        0,
+        42,
+        8,
+        2
+      ]
+    },
+    "odometry": {
+      "n": 52,
+      "counts": {
+        "D435f_frustum": 52,
+        "D435f_valid_z": 45,
+        "D435f_z_residual_le_0.02": 7,
+        "D435f_z_residual_le_0.05": 15,
+        "deck_MR130": 42,
+        "deck_MR130_opt_omni": 6,
+        "deck_MR60": 0,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 42,
+        "deck_top_MR130_opt_omni": 2,
+        "deck_top_MR60": 0,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_15": 49,
+        "flange_12_MR130_180": 51,
+        "flange_12_MR130_5": 45,
+        "flange_12_MR130_opt_omni_15": 19,
+        "flange_12_MR130_opt_omni_180": 27,
+        "flange_12_MR130_opt_omni_5": 12,
+        "flange_12_MR60_15": 14,
+        "flange_12_MR60_180": 16,
+        "flange_12_MR60_5": 7,
+        "flange_12_MR60_opt_15": 10,
+        "flange_12_MR60_opt_180": 14,
+        "flange_12_MR60_opt_5": 1,
+        "flange_14_MR130_15": 50,
+        "flange_14_MR130_180": 52,
+        "flange_14_MR130_5": 49,
+        "flange_14_MR130_opt_omni_15": 24,
+        "flange_14_MR130_opt_omni_180": 29,
+        "flange_14_MR130_opt_omni_5": 18,
+        "flange_14_MR60_15": 17,
+        "flange_14_MR60_180": 18,
+        "flange_14_MR60_5": 15,
+        "flange_14_MR60_opt_15": 11,
+        "flange_14_MR60_opt_180": 14,
+        "flange_14_MR60_opt_5": 9
+      },
+      "nearest_deck_m": [
+        1.24389,
+        1.63289,
+        2.15601,
+        2.54828,
+        3.50559
+      ],
+      "lowest_pitch_to_center_in_MR130_range_deg": [
+        -4.86157,
+        0.278,
+        11.74376,
+        26.68239,
+        28.71687
+      ],
+      "min_shift_to_MR60_outer_radius_m": [
+        0.14389,
+        0.53289,
+        1.05601,
+        1.44828,
+        2.40559
+      ],
+      "MR60_deck_only_both_flange_only_neither": [
+        0,
+        0,
+        15,
+        37
+      ],
+      "MR130_deck_only_both_flange_only_neither": [
+        0,
+        42,
+        7,
+        3
+      ]
+    },
+    "measured_index": {
+      "n": 349891,
+      "counts": {
+        "D435f_frustum": 11430,
+        "deck_MR130": 24353,
+        "deck_MR130_opt_omni": 933,
+        "deck_MR60": 109,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 10064,
+        "deck_top_MR130_opt_omni": 179,
+        "deck_top_MR60": 3,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_5": 32217,
+        "flange_12_MR130_opt_omni_5": 3215,
+        "flange_12_MR60_5": 1519,
+        "flange_12_MR60_opt_5": 680,
+        "flange_14_MR130_5": 39220,
+        "flange_14_MR130_opt_omni_5": 5944,
+        "flange_14_MR60_5": 2775,
+        "flange_14_MR60_opt_5": 1399
+      }
+    }
+  },
+  "ur12e": {
+    "arm": "ur12e",
+    "shoulder_m": 0.1807,
+    "reach_m": 1.3,
+    "floor_aabb_excluded": 20,
+    "mujoco": "4.2.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "source_sha256": {
+      "urdf/ur.urdf.xacro": "f5a9d09b8962401fd57f11eccdd18311b7b4da761ba5cbe576791f7ba9c1ea3e",
+      "urdf/ur_macro.xacro": "5e496360ce0f5c7e7302a49e93f65ae9f52a4a433689d2c08298ff0e9d1648bc",
+      "urdf/inc/ur_common.xacro": "70edfb657368ba53d3ab9717054cb1cbecba061229d2ffaa179ed0c43205f0f2",
+      "config/ur12e/default_kinematics.yaml": "4bf9a0dfdeb73d7a8b43171fd8a2cedffa9eaf6e342857df44229380e4ad2e49",
+      "config/ur12e/joint_limits.yaml": "de6b27680ef8ca8930d1902fc6869f49b9295dabbb40048eaa538f9d4796bc4b",
+      "config/ur12e/physical_parameters.yaml": "677931caf9cbaec19eedf7671b8070f345ca409de9ab4a99a4c11b75f918655a",
+      "config/ur12e/visual_parameters.yaml": "0e58b93fdce20ef92bf7321d6eb5eaf17aacdf8c146a7b0bf96deb37e0f68cdc",
+      "meshes/ur10e/collision/base.stl": "8a214f3f650e703fa081bd4bd8b1caeb0667598bec22d8b0e572efb97d06e957",
+      "meshes/ur10e/collision/shoulder.stl": "3f7c5f7ee742cf2d57130829be9f20b25625b3513d676ac5e20ca46ae84fd528",
+      "meshes/ur10e/collision/upperarm.stl": "663a935951c802b1c16ad7478e7ce754b2d48efb828bbe5d3915fb6bb51cd7db",
+      "meshes/ur10e/collision/forearm.stl": "7005ed835336ec03ce6a299a356c774bfe2ba989051e37b2a66406173dcb3c96",
+      "meshes/ur10e/collision/wrist1.stl": "1408c3a0a29385fefe30ed44fceca56d2254f51ea93c75c404976816992324cc",
+      "meshes/ur10e/collision/wrist2.stl": "4b9e74eab991af3dc9d38c3dfaad2c5bc69591fadc855f7966627ba4d0956579",
+      "meshes/ur10e/collision/wrist3.stl": "7038904dd03dfea56212191ac61d26746b379dbddfd517b905e13c01e1c12e6a",
+      "robots/rbkairos/rbkairos_plus.urdf.xacro": "43b4af1a27ead7fa4396c29dba5b25f15864958e1a4c3d8cec369e76725059be",
+      "urdf/bodies/rbkairos/rbkairos_body.urdf.xacro": "02c06efae5c60f4e12c21b284f80e1eed7300ccb5bff25fb0d52cf719f2ee926",
+      "urdf/arms/ur_macro.urdf.xacro": "c719e5fb428c1e19052e07345d77b5c29a4346dfe56a636b6fad08ee7c18b1d0"
+    },
+    "z_m": 0.68862,
+    "adjacent_pairs_observed_in": 16384,
+    "q_range": [
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -3.141592653589793,
+        3.141592653589793
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ],
+      [
+        -6.283185307179586,
+        6.283185307179586
+      ]
+    ],
+    "accepted": 7098,
+    "accepted_first_4096": 1764,
+    "flange_height_m": [
+      0.05581,
+      0.97547,
+      1.32769,
+      1.65935,
+      2.21627
+    ],
+    "frames_fit": 58,
+    "max_flange_from_shoulder_m": 1.363156477888295,
+    "radius_pass_before_elbow": 5836,
+    "applied_elbow_limit_deg": 160,
+    "cap_accepted": 5728,
+    "cap_first_4096": 1437,
+    "cap_height_m": [
+      0.05581,
+      0.90766,
+      1.25287,
+      1.53944,
+      1.97807
+    ],
+    "exploratory_urdf_without_catalogue_caps": {
+      "n": 52,
+      "counts": {
+        "D435f_frustum": 51,
+        "D435f_valid_z": 49,
+        "D435f_z_residual_le_0.02": 15,
+        "D435f_z_residual_le_0.05": 27,
+        "deck_MR130": 42,
+        "deck_MR130_opt_omni": 6,
+        "deck_MR60": 0,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 42,
+        "deck_top_MR130_opt_omni": 2,
+        "deck_top_MR60": 0,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_15": 52,
+        "flange_12_MR130_180": 52,
+        "flange_12_MR130_5": 51,
+        "flange_12_MR130_opt_omni_15": 33,
+        "flange_12_MR130_opt_omni_180": 42,
+        "flange_12_MR130_opt_omni_5": 25,
+        "flange_12_MR60_15": 25,
+        "flange_12_MR60_180": 34,
+        "flange_12_MR60_5": 18,
+        "flange_12_MR60_opt_15": 16,
+        "flange_12_MR60_opt_180": 29,
+        "flange_12_MR60_opt_5": 10,
+        "flange_14_MR130_15": 52,
+        "flange_14_MR130_180": 52,
+        "flange_14_MR130_5": 52,
+        "flange_14_MR130_opt_omni_15": 38,
+        "flange_14_MR130_opt_omni_180": 42,
+        "flange_14_MR130_opt_omni_5": 32,
+        "flange_14_MR60_15": 30,
+        "flange_14_MR60_180": 36,
+        "flange_14_MR60_5": 23,
+        "flange_14_MR60_opt_15": 26,
+        "flange_14_MR60_opt_180": 31,
+        "flange_14_MR60_opt_5": 12
+      },
+      "nearest_deck_m": [
+        1.17707,
+        1.67149,
+        2.10762,
+        2.6264,
+        3.58223
+      ],
+      "lowest_pitch_to_center_in_MR130_range_deg": [
+        -5.01005,
+        0.27841,
+        12.67222,
+        25.80273,
+        29.45363
+      ],
+      "min_shift_to_MR60_outer_radius_m": [
+        0.07707,
+        0.57149,
+        1.00762,
+        1.5264,
+        2.48223
+      ],
+      "MR60_deck_only_both_flange_only_neither": [
+        0,
+        0,
+        23,
+        29
+      ],
+      "MR130_deck_only_both_flange_only_neither": [
+        0,
+        42,
+        10,
+        0
+      ]
+    },
+    "input_sha256": {
+      "display.bin": "42b17cf810550fed20a5da920a6d6b392714e92d67db4a3d895798f5034072f7",
+      "proposal.json": "149637de7d0a7866fcfdb915af52ab9270e08159b3dcbf512b5baa107384fb1f",
+      "fusion.json": "161cc1c6a677b8163ba1095ce9a31c6c2208b23abe8862f2b0fbf9ccf01fec85"
+    },
+    "estimate": {
+      "n": 52,
+      "counts": {
+        "D435f_frustum": 51,
+        "D435f_valid_z": 49,
+        "D435f_z_residual_le_0.02": 15,
+        "D435f_z_residual_le_0.05": 27,
+        "deck_MR130": 42,
+        "deck_MR130_opt_omni": 6,
+        "deck_MR60": 0,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 42,
+        "deck_top_MR130_opt_omni": 2,
+        "deck_top_MR60": 0,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_15": 52,
+        "flange_12_MR130_180": 52,
+        "flange_12_MR130_5": 51,
+        "flange_12_MR130_opt_omni_15": 29,
+        "flange_12_MR130_opt_omni_180": 40,
+        "flange_12_MR130_opt_omni_5": 20,
+        "flange_12_MR60_15": 20,
+        "flange_12_MR60_180": 32,
+        "flange_12_MR60_5": 14,
+        "flange_12_MR60_opt_15": 15,
+        "flange_12_MR60_opt_180": 26,
+        "flange_12_MR60_opt_5": 8,
+        "flange_14_MR130_15": 52,
+        "flange_14_MR130_180": 52,
+        "flange_14_MR130_5": 51,
+        "flange_14_MR130_opt_omni_15": 38,
+        "flange_14_MR130_opt_omni_180": 40,
+        "flange_14_MR130_opt_omni_5": 30,
+        "flange_14_MR60_15": 29,
+        "flange_14_MR60_180": 34,
+        "flange_14_MR60_5": 20,
+        "flange_14_MR60_opt_15": 24,
+        "flange_14_MR60_opt_180": 27,
+        "flange_14_MR60_opt_5": 10
+      },
+      "nearest_deck_m": [
+        1.17707,
+        1.67149,
+        2.10762,
+        2.6264,
+        3.58223
+      ],
+      "lowest_pitch_to_center_in_MR130_range_deg": [
+        -5.01005,
+        0.27841,
+        12.67222,
+        25.80273,
+        29.45363
+      ],
+      "min_shift_to_MR60_outer_radius_m": [
+        0.07707,
+        0.57149,
+        1.00762,
+        1.5264,
+        2.48223
+      ],
+      "MR60_deck_only_both_flange_only_neither": [
+        0,
+        0,
+        20,
+        32
+      ],
+      "MR130_deck_only_both_flange_only_neither": [
+        0,
+        42,
+        9,
+        1
+      ]
+    },
+    "odometry": {
+      "n": 52,
+      "counts": {
+        "D435f_frustum": 52,
+        "D435f_valid_z": 45,
+        "D435f_z_residual_le_0.02": 7,
+        "D435f_z_residual_le_0.05": 15,
+        "deck_MR130": 42,
+        "deck_MR130_opt_omni": 6,
+        "deck_MR60": 0,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 42,
+        "deck_top_MR130_opt_omni": 2,
+        "deck_top_MR60": 0,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_15": 52,
+        "flange_12_MR130_180": 52,
+        "flange_12_MR130_5": 52,
+        "flange_12_MR130_opt_omni_15": 30,
+        "flange_12_MR130_opt_omni_180": 42,
+        "flange_12_MR130_opt_omni_5": 15,
+        "flange_12_MR60_15": 19,
+        "flange_12_MR60_180": 32,
+        "flange_12_MR60_5": 13,
+        "flange_12_MR60_opt_15": 14,
+        "flange_12_MR60_opt_180": 24,
+        "flange_12_MR60_opt_5": 10,
+        "flange_14_MR130_15": 52,
+        "flange_14_MR130_180": 52,
+        "flange_14_MR130_5": 52,
+        "flange_14_MR130_opt_omni_15": 37,
+        "flange_14_MR130_opt_omni_180": 42,
+        "flange_14_MR130_opt_omni_5": 27,
+        "flange_14_MR60_15": 29,
+        "flange_14_MR60_180": 32,
+        "flange_14_MR60_5": 20,
+        "flange_14_MR60_opt_15": 22,
+        "flange_14_MR60_opt_180": 27,
+        "flange_14_MR60_opt_5": 14
+      },
+      "nearest_deck_m": [
+        1.24389,
+        1.63289,
+        2.15601,
+        2.54828,
+        3.50559
+      ],
+      "lowest_pitch_to_center_in_MR130_range_deg": [
+        -4.86157,
+        0.278,
+        11.74376,
+        26.68239,
+        28.71687
+      ],
+      "min_shift_to_MR60_outer_radius_m": [
+        0.14389,
+        0.53289,
+        1.05601,
+        1.44828,
+        2.40559
+      ],
+      "MR60_deck_only_both_flange_only_neither": [
+        0,
+        0,
+        20,
+        32
+      ],
+      "MR130_deck_only_both_flange_only_neither": [
+        0,
+        42,
+        10,
+        0
+      ]
+    },
+    "measured_index": {
+      "n": 349891,
+      "counts": {
+        "D435f_frustum": 11430,
+        "deck_MR130": 24353,
+        "deck_MR130_opt_omni": 933,
+        "deck_MR60": 109,
+        "deck_MR60_opt": 0,
+        "deck_top_MR130": 10064,
+        "deck_top_MR130_opt_omni": 179,
+        "deck_top_MR60": 3,
+        "deck_top_MR60_opt": 0,
+        "flange_12_MR130_5": 39960,
+        "flange_12_MR130_opt_omni_5": 6254,
+        "flange_12_MR60_5": 3325,
+        "flange_12_MR60_opt_5": 1903,
+        "flange_14_MR130_5": 50731,
+        "flange_14_MR130_opt_omni_5": 12558,
+        "flange_14_MR60_5": 6379,
+        "flange_14_MR60_opt_5": 3954
+      }
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "schema": "gray-matter.r14.conditional-18.v1",
+  "active": false,
+  "physical_dispatch": false,
+  "station_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "stations": [
+    {
+      "id": 1,
+      "xyz": [
+        39.2,
+        0,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 2,
+      "xyz": [
+        -4.0,
+        -27.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 3,
+      "xyz": [
+        -39.2,
+        0,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 4,
+      "xyz": [
+        -4.0,
+        27.200000000000003,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 5,
+      "xyz": [
+        39.25,
+        -22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 6,
+      "xyz": [
+        -39.25,
+        -22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 7,
+      "xyz": [
+        -39.25,
+        22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 8,
+      "xyz": [
+        39.25,
+        22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 9,
+      "xyz": [
+        0,
+        -35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 11,
+      "xyz": [
+        0,
+        35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 12,
+      "xyz": [
+        -19.5,
+        -35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 13,
+      "xyz": [
+        19.5,
+        -35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 14,
+      "xyz": [
+        -19.5,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 15,
+      "xyz": [
+        19.5,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 16,
+      "xyz": [
+        -19.5,
+        35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 17,
+      "xyz": [
+        19.5,
+        -35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 18,
+      "xyz": [
+        15.5,
+        -27.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 19,
+      "xyz": [
+        19.5,
+        27.2,
+        1.65
+      ],
+      "inverted": false
+    }
+  ],
+  "layout_sha256": "72025b624281373d67ef41bae552388369cf959d1bf5f2c99b9154a6891a756b",
+  "original_layout_sha256": "997ed1c7ba94780c20cd9a86ced6c0fba722871f2b759994bb3422509999d533",
+  "fixed_count": 18,
+  "conservative_perception_count": 23,
+  "conditional_product_count": 20,
+  "factory_integrated_group": {
+    "model": "Robotnik RB-KAIROS+ with UR12e",
+    "count": 1,
+    "devices": [
+      {
+        "model": "Intel RealSense D435 reference",
+        "quantity": 1
+      },
+      {
+        "model": "SICK S300 reference S30B-2011GB 1050193",
+        "quantity": 2
+      },
+      {
+        "model": "VectorNav reference VN-100",
+        "quantity": 1
+      }
+    ],
+    "delivered_variant_verified": false,
+    "source": "https://github.com/RobotnikAutomation/robotnik_description/blob/48b4d3cbe9c9db56cca7b6b1976890547c431d95/robots/rbkairos/rbkairos_plus.urdf.xacro"
+  },
+  "wrist": {
+    "model": "Zivid 2+ MR130",
+    "article": "ZVD2P-MR130",
+    "count": 1
+  },
+  "scanner": {
+    "model": "Leica ScanStation P40",
+    "article": "827494",
+    "count": 18,
+    "fixtures": [
+      "GST120-9 667301",
+      "GST4 332200",
+      "GDF323 777970"
+    ],
+    "external_power": [
+      "GEB271 766783",
+      "GKL271 766784",
+      "GEV259 789617",
+      "GEV225 767652"
+    ]
+  },
+  "evidence": "research/industrial/release14/three-additional-p40.md",
+  "rule": "RULES.md and CHALLENGE.md: one commercial perception product including built-in components",
+  "authorization_required": "operator must confirm exact factory bundle and authorize product-based count; no grouping based solely on geometry"
+}

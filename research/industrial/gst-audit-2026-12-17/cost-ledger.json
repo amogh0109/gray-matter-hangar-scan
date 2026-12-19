@@ -1,0 +1,145 @@
+{
+  "accessed": "2026-12-17",
+  "scenario": "Indicative used heads treated as bare. All six fixed line items counted once. Mobile sensors and dock bundled with base at starting price.",
+  "fx": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2025/12/20251231.pdf#page=1",
+  "fixed_usd": 579680,
+  "mobile_usd": 41066.25,
+  "scenario_total_usd": 620746.25,
+  "if_tribrach_packs_charger_included_usd": 574666.25,
+  "installed_total_usd": null,
+  "notes": "Do not add optional price comparisons. Unknown freight, tax, licensing, safety premium, installation, control, calibration, site, utilities and hosting costs. No crane modification, arm, lift or added active reference equipment priced or assumed.",
+  "lines": [
+    {
+      "group": "Fixed",
+      "model": "Leica ScanStation P40 827494",
+      "quantity": 16,
+      "unit_usd": 32500,
+      "extended_usd": 520000,
+      "basis": "Used estimate",
+      "source_url": "https://oventosystems.com/laser-scanners/leica-geosystems-scanstation-p40/",
+      "notes": "Used head proxy. At 10 m the 0.8 mm mode offers about 3.87 times the local sample density of the earlier FARO at equal incidence. Fleet stock and kit contents remain open.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Fixed",
+      "model": "Leica GST120-9 667301",
+      "quantity": 16,
+      "unit_usd": 540,
+      "extended_usd": 8640,
+      "basis": "Leica store",
+      "source_url": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/gst120-9-wooden-tripod/buy",
+      "notes": "Heavy wood tripod for stability under a 13.05 kg loaded scanner. Verify combined head and tribrach load before use.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Fixed",
+      "model": "Leica GST4 332200",
+      "quantity": 16,
+      "unit_usd": 310,
+      "extended_usd": 4960,
+      "basis": "Leica store",
+      "source_url": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/leica-tripod-star-gst4/buy",
+      "notes": "One spreader per station restrains the feet on hard surfaces. Deck strength, personnel access and retention require site checks.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Fixed",
+      "model": "Leica GDF323 777970",
+      "quantity": 16,
+      "unit_usd": 440,
+      "extended_usd": 7040,
+      "basis": "Leica store",
+      "source_url": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/gdf323-tribrach-without-optical-plummet/buy",
+      "notes": "Leveling and locking. Allow only when absent from the head package.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Fixed",
+      "model": "Leica GEB242 793975",
+      "quantity": 32,
+      "unit_usd": 575,
+      "extended_usd": 18400,
+      "basis": "Hexagon store",
+      "source_url": "https://shop.hexagonmi.com/na/en_AD/USD/Catalogue/Laser-Tracker/Electronics/Batteries/GEB242-Lithium-Ion-Battery/p/793975",
+      "notes": "Two installed per scanner. Same OEM article as the P-series list. Exclude if supplied and capacity-tested with the used head.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Fixed",
+      "model": "Leica GKL341 799187",
+      "quantity": 16,
+      "unit_usd": 1290,
+      "extended_usd": 20640,
+      "basis": "Leica store",
+      "source_url": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/gkl341-charger-pro-5000/buy",
+      "notes": "One per head for parallel precharge. Includes power cable. Exclude if supplied. No unattended recharge in mission.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Mobile",
+      "model": "Robotnik RB-KAIROS 100 kg Mecanum",
+      "quantity": 1,
+      "unit_usd": 41066.25,
+      "extended_usd": 41066.25,
+      "basis": "Dealer starting price",
+      "source_url": "https://www.generationrobots.com/en/404396-rb-kairos-indoor-autonomous-mobile-robot.html",
+      "notes": "One mobile platform adds stopped close views without moving fixed heads. EUR 34,950 at USD 1.175 per EUR. Safety pack price uplift and exact supplied revision are open.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Mobile",
+      "model": "48 V 58 Ah pack and 1,200 W dock",
+      "quantity": 1,
+      "unit_usd": 0,
+      "extended_usd": 0,
+      "basis": "Bundled",
+      "source_url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+      "notes": "Included in platform estimate. Dock parked out of scene and unused. Charge time and usable capacity unverified.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Mobile",
+      "model": "RealSense D435",
+      "quantity": 1,
+      "unit_usd": 0,
+      "extended_usd": 0,
+      "basis": "Bundled",
+      "source_url": "https://www.realsenseai.com/products/430-series/",
+      "notes": "Stereo depth at settled stops. USD 375 standalone comparison. Installed revision unverified. No second RGB sensor counted.",
+      "standalone_comparison_usd": 375
+    },
+    {
+      "group": "Mobile",
+      "model": "SICK S300 Expert 1050193",
+      "quantity": 2,
+      "unit_usd": 0,
+      "extended_usd": 0,
+      "basis": "Bundled",
+      "source_url": "https://www.newark.com/sick/s30b-2011gb/safety-laser-scanner-270-beam/dp/03AM5951",
+      "notes": "Opposed navigation views. USD 6,866.56 each standalone. No duplicate charge. Safety package, exact type and plugs need confirmation.",
+      "standalone_comparison_usd": 6866.56
+    },
+    {
+      "group": "Mobile",
+      "model": "VectorNav VN-100 family",
+      "quantity": 1,
+      "unit_usd": 0,
+      "extended_usd": 0,
+      "basis": "Bundled",
+      "source_url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+      "notes": "IMU in the manufacturer description. Geometry only, no simulated measurement. Variant and separate price unverified.",
+      "standalone_comparison_usd": null
+    },
+    {
+      "group": "Mobile",
+      "model": "CPU i7, router, PLC, wheel sensing",
+      "quantity": 1,
+      "unit_usd": 0,
+      "extended_usd": 0,
+      "basis": "Bundled",
+      "source_url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+      "notes": "Base functions, no separate purchased positioning product. Confirm CPU, safety configuration and encoder revision.",
+      "standalone_comparison_usd": null
+    }
+  ]
+}

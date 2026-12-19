@@ -1,0 +1,228 @@
+{
+  "schema": "gray-matter.r11-powered-p40-engineering.v1",
+  "date": "2026-12-18",
+  "active": false,
+  "engineering_geometry_verified": true,
+  "physical_ready": false,
+  "provider": "rebuild.r11_powered_scene",
+  "layout": "trial-p40-gst-r08",
+  "layout_source": "research/industrial/trial-p40-gst-r08.json",
+  "layout_sha256": "db36c572a6e9e8aceffbf44581ebe9b11abebd6d9b1caac137d72b0863edf7ae",
+  "stations": [
+    {
+      "id": 1,
+      "xyz": [
+        39.2,
+        0,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 3,
+      "xyz": [
+        -39.2,
+        0,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 4,
+      "xyz": [
+        0,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 5,
+      "xyz": [
+        39.25,
+        -22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 6,
+      "xyz": [
+        -39.25,
+        -22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 7,
+      "xyz": [
+        -39.25,
+        22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 8,
+      "xyz": [
+        39.25,
+        22,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 9,
+      "xyz": [
+        0,
+        -35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 11,
+      "xyz": [
+        0,
+        35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 12,
+      "xyz": [
+        -19.5,
+        -35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 13,
+      "xyz": [
+        19.5,
+        -35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 14,
+      "xyz": [
+        -19.5,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 15,
+      "xyz": [
+        19.5,
+        35.2,
+        1.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 16,
+      "xyz": [
+        -19.5,
+        35.25,
+        13.65
+      ],
+      "inverted": false
+    },
+    {
+      "id": 17,
+      "xyz": [
+        19.5,
+        -35.25,
+        13.65
+      ],
+      "inverted": false
+    }
+  ],
+  "seed": 42017,
+  "inventory": {
+    "stations": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "counts": {
+      "P40_827494": 15,
+      "GDF323_777970": 15,
+      "GST120_9_667301": 15,
+      "GST4_332200": 15,
+      "GEB271_766783": 15,
+      "GKL271_766784": 15,
+      "GEV259_789617": 15,
+      "GEV225_767652_off_mission": 15,
+      "GEB242_793975": 30
+    },
+    "fixed_perception": 15,
+    "reserved_rover_perception": 5,
+    "source": "research/industrial/release09/p40-extended-power.md",
+    "model_kind": "manufacturer-dimensioned engineering equivalent",
+    "nominal_length_m": 1.8,
+    "cable_envelope_radius_m": 0.007,
+    "connector_envelope_radius_m": 0.01,
+    "clip_attachment_used": false,
+    "physical_dispatch": false,
+    "physical_gaps": [
+      "Cable OD/allowed bend and strain relief",
+      "P40/P2 connector datum",
+      "Dock engagement/actual casing details",
+      "Secured slack and delivered clip dimensions",
+      "Deck access and physical commissioning"
+    ]
+  },
+  "audit": {
+    "verified": true,
+    "geoms": 856,
+    "bodies": 46,
+    "planned_tripod_seats": 45,
+    "dock_seats": 15,
+    "intended_connector_events": 75,
+    "raw_contacts": 106,
+    "unexpected_contacts": 0,
+    "ray_probes": 12303,
+    "changed_first_hits": 7124,
+    "own_power_hits": 90
+  },
+  "receipt": "F:/GrayMatter-runs/mobile-energy/powered-r11/verified01/receipt.json",
+  "receipt_sha256": "c618a637862d957eb0500b6a766782a673c56aedbaa624f0bd2557eda9adfe1a",
+  "model_preview": {
+    "path": "F:\\GrayMatter-runs\\mobile-energy\\powered-r11\\verified01\\powered-p40-gst.glb",
+    "sha256": "a0f5f8eae69c4869a320fa2bb2bfc4d97bd61511cf0ca469af05207340a4c1c1",
+    "parts": 57,
+    "bounds": [
+      [
+        -0.4320000112056732,
+        -0.4616914987564087,
+        -1.649999976158142
+      ],
+      [
+        0.5229250192642212,
+        0.4616914987564087,
+        0.14499999582767487
+      ]
+    ]
+  },
+  "png": "F:/GrayMatter-runs/mobile-energy/powered-r11/verified01/powered-preview.png"
+}

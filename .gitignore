@@ -1,0 +1,14 @@
+node_modules/
+.rebuild-runs/
+dist/
+.venv*/
+__pycache__/
+*.pyc
+.env*
+*.log
+public/run/
+public/fixed/
+analysis/metrics.json
+analysis/.staging/
+public/models/*.stl
+public/docs/sample-bom.pdf

@@ -1,0 +1,620 @@
+{
+  "schema": "gray-matter.research.fixed-view-candidates.v1",
+  "date": "2026-12-18",
+  "active": false,
+  "scope": "Three independent preinstalled 15-head experimental alternatives. One head displaced per layout. No deployment, acquisition or coverage claim.",
+  "baseline_layout": "trial-p40-gst-r08",
+  "baseline_sha256": "db36c572a6e9e8aceffbf44581ebe9b11abebd6d9b1caac137d72b0863edf7ae",
+  "measurement_screen_sha256": "82e2e4395ce6dc94acac3ccede6ae8a7806221a6a032b4c17074f13bde4a4568",
+  "fixed_count": 15,
+  "reserved_rover_count": 5,
+  "no_fixed_S10": true,
+  "variants": [
+    {
+      "name": "R09-preinstall-option-1",
+      "rank": 1,
+      "replaced": 4,
+      "original_xyz": [
+        0,
+        35.2,
+        1.65
+      ],
+      "candidate_xyz": [
+        -4.0,
+        27.200000000000003,
+        1.65
+      ],
+      "station_count": 15,
+      "reserved_rover_count": 5,
+      "stations": [
+        {
+          "id": 1,
+          "xyz": [
+            39.2,
+            0,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 3,
+          "xyz": [
+            -39.2,
+            0,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 4,
+          "xyz": [
+            -4.0,
+            27.200000000000003,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 5,
+          "xyz": [
+            39.25,
+            -22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 6,
+          "xyz": [
+            -39.25,
+            -22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 7,
+          "xyz": [
+            -39.25,
+            22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 8,
+          "xyz": [
+            39.25,
+            22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 9,
+          "xyz": [
+            0,
+            -35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 11,
+          "xyz": [
+            0,
+            35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 12,
+          "xyz": [
+            -19.5,
+            -35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 13,
+          "xyz": [
+            19.5,
+            -35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 14,
+          "xyz": [
+            -19.5,
+            35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 15,
+          "xyz": [
+            19.5,
+            35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 16,
+          "xyz": [
+            -19.5,
+            35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 17,
+          "xyz": [
+            19.5,
+            -35.25,
+            13.65
+          ],
+          "inverted": false
+        }
+      ],
+      "support_reference": "Leica GDF323 777970, GST120-9 667301, GST4 332200. Optical center 1.650 m above floor or upper deck. Local x along first spreader arm, no added platform. Internal sizes approximated in p40-gst.md.",
+      "mount_provider": "research.industrial.p40_gst",
+      "layout_family": "trial-p40-gst-r08",
+      "physics_seed": 42017,
+      "research_only": true,
+      "geometry_screen": {
+        "verified": true,
+        "seats": 45,
+        "unexpected_contacts": []
+      },
+      "measured_proxy": {
+        "station": 4,
+        "xyz": [
+          -4.0,
+          27.200000000000003,
+          1.65
+        ],
+        "estimated_quality_objective": 652.9254360887269,
+        "actual_unique_source_rows_at_risk": 4,
+        "actual_two_to_one_source_rows": 51,
+        "nominal_projected_candidates": 4704,
+        "unique_rows_without_predicted_reobservation": 4,
+        "nominal_pitch_improved": 1757,
+        "nominal_pitch_worse": 118,
+        "useful_3mm_pitch_crossings": 326,
+        "lost_3mm_pitch_crossings": 27,
+        "median_candidate_range_m": 29.2511936806411,
+        "median_candidate_incidence_deg": 59.232070051880015,
+        "median_candidate_stretched_pitch_mm": 4.63745902795649,
+        "overlapping_other_actual_sources": 4704,
+        "measured_floor_clearance_m": 6.6000000000000005,
+        "installation": {
+          "verified": true,
+          "seats": 45,
+          "unexpected_contacts": []
+        },
+        "comparison": {
+          "same_relocated_source_overlap_rows": 4272,
+          "same_rows_old_range_m_median": 37.26954303063643,
+          "same_rows_new_range_m_median": 29.503102274375365,
+          "same_rows_old_incidence_deg_median": 56.38080762125108,
+          "same_rows_new_incidence_deg_median": 58.98258486148636,
+          "same_rows_old_stretched_pitch_mm_median": 5.288254903990778,
+          "same_rows_new_stretched_pitch_mm_median": 4.607185631647288,
+          "projected_rows_with_30deg_from_all_retained_supports": 364,
+          "measured_sample_endpoints_within_mount_reservation": 0
+        }
+      }
+    },
+    {
+      "name": "R09-preinstall-option-2",
+      "rank": 2,
+      "replaced": 13,
+      "original_xyz": [
+        19.5,
+        -35.2,
+        1.65
+      ],
+      "candidate_xyz": [
+        15.5,
+        -27.200000000000003,
+        1.65
+      ],
+      "station_count": 15,
+      "reserved_rover_count": 5,
+      "stations": [
+        {
+          "id": 1,
+          "xyz": [
+            39.2,
+            0,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 3,
+          "xyz": [
+            -39.2,
+            0,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 4,
+          "xyz": [
+            0,
+            35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 5,
+          "xyz": [
+            39.25,
+            -22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 6,
+          "xyz": [
+            -39.25,
+            -22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 7,
+          "xyz": [
+            -39.25,
+            22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 8,
+          "xyz": [
+            39.25,
+            22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 9,
+          "xyz": [
+            0,
+            -35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 11,
+          "xyz": [
+            0,
+            35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 12,
+          "xyz": [
+            -19.5,
+            -35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 13,
+          "xyz": [
+            15.5,
+            -27.200000000000003,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 14,
+          "xyz": [
+            -19.5,
+            35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 15,
+          "xyz": [
+            19.5,
+            35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 16,
+          "xyz": [
+            -19.5,
+            35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 17,
+          "xyz": [
+            19.5,
+            -35.25,
+            13.65
+          ],
+          "inverted": false
+        }
+      ],
+      "support_reference": "Leica GDF323 777970, GST120-9 667301, GST4 332200. Optical center 1.650 m above floor or upper deck. Local x along first spreader arm, no added platform. Internal sizes approximated in p40-gst.md.",
+      "mount_provider": "research.industrial.p40_gst",
+      "layout_family": "trial-p40-gst-r08",
+      "physics_seed": 42017,
+      "research_only": true,
+      "geometry_screen": {
+        "verified": true,
+        "seats": 45,
+        "unexpected_contacts": []
+      },
+      "measured_proxy": {
+        "station": 13,
+        "xyz": [
+          15.5,
+          -27.200000000000003,
+          1.65
+        ],
+        "estimated_quality_objective": 366.9637130322066,
+        "actual_unique_source_rows_at_risk": 11,
+        "actual_two_to_one_source_rows": 125,
+        "nominal_projected_candidates": 4372,
+        "unique_rows_without_predicted_reobservation": 8,
+        "nominal_pitch_improved": 1429,
+        "nominal_pitch_worse": 41,
+        "useful_3mm_pitch_crossings": 229,
+        "lost_3mm_pitch_crossings": 6,
+        "median_candidate_range_m": 27.814373439848488,
+        "median_candidate_incidence_deg": 63.496042805717565,
+        "median_candidate_stretched_pitch_mm": 5.640541710374074,
+        "overlapping_other_actual_sources": 4369,
+        "measured_floor_clearance_m": 6.800000000000001,
+        "installation": {
+          "verified": true,
+          "seats": 45,
+          "unexpected_contacts": []
+        },
+        "comparison": {
+          "same_relocated_source_overlap_rows": 4235,
+          "same_rows_old_range_m_median": 35.088936241029735,
+          "same_rows_new_range_m_median": 27.707499150253433,
+          "same_rows_old_incidence_deg_median": 60.063923631269276,
+          "same_rows_new_incidence_deg_median": 63.473419249266854,
+          "same_rows_old_stretched_pitch_mm_median": 6.599145506623688,
+          "same_rows_new_stretched_pitch_mm_median": 5.610062120573809,
+          "projected_rows_with_30deg_from_all_retained_supports": 860,
+          "measured_sample_endpoints_within_mount_reservation": 0
+        }
+      }
+    },
+    {
+      "name": "R09-preinstall-option-3",
+      "rank": 3,
+      "replaced": 15,
+      "original_xyz": [
+        19.5,
+        35.2,
+        1.65
+      ],
+      "candidate_xyz": [
+        19.5,
+        27.200000000000003,
+        1.65
+      ],
+      "station_count": 15,
+      "reserved_rover_count": 5,
+      "stations": [
+        {
+          "id": 1,
+          "xyz": [
+            39.2,
+            0,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 3,
+          "xyz": [
+            -39.2,
+            0,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 4,
+          "xyz": [
+            0,
+            35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 5,
+          "xyz": [
+            39.25,
+            -22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 6,
+          "xyz": [
+            -39.25,
+            -22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 7,
+          "xyz": [
+            -39.25,
+            22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 8,
+          "xyz": [
+            39.25,
+            22,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 9,
+          "xyz": [
+            0,
+            -35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 11,
+          "xyz": [
+            0,
+            35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 12,
+          "xyz": [
+            -19.5,
+            -35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 13,
+          "xyz": [
+            19.5,
+            -35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 14,
+          "xyz": [
+            -19.5,
+            35.2,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 15,
+          "xyz": [
+            19.5,
+            27.200000000000003,
+            1.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 16,
+          "xyz": [
+            -19.5,
+            35.25,
+            13.65
+          ],
+          "inverted": false
+        },
+        {
+          "id": 17,
+          "xyz": [
+            19.5,
+            -35.25,
+            13.65
+          ],
+          "inverted": false
+        }
+      ],
+      "support_reference": "Leica GDF323 777970, GST120-9 667301, GST4 332200. Optical center 1.650 m above floor or upper deck. Local x along first spreader arm, no added platform. Internal sizes approximated in p40-gst.md.",
+      "mount_provider": "research.industrial.p40_gst",
+      "layout_family": "trial-p40-gst-r08",
+      "physics_seed": 42017,
+      "research_only": true,
+      "geometry_screen": {
+        "verified": true,
+        "seats": 45,
+        "unexpected_contacts": []
+      },
+      "measured_proxy": {
+        "station": 15,
+        "xyz": [
+          19.5,
+          27.200000000000003,
+          1.65
+        ],
+        "estimated_quality_objective": 297.1081578667632,
+        "actual_unique_source_rows_at_risk": 6,
+        "actual_two_to_one_source_rows": 63,
+        "nominal_projected_candidates": 4244,
+        "unique_rows_without_predicted_reobservation": 5,
+        "nominal_pitch_improved": 1213,
+        "nominal_pitch_worse": 24,
+        "useful_3mm_pitch_crossings": 265,
+        "lost_3mm_pitch_crossings": 4,
+        "median_candidate_range_m": 27.62677508115778,
+        "median_candidate_incidence_deg": 64.21163253650096,
+        "median_candidate_stretched_pitch_mm": 5.8830069425726155,
+        "overlapping_other_actual_sources": 4243,
+        "measured_floor_clearance_m": 6.6000000000000005,
+        "installation": {
+          "verified": true,
+          "seats": 45,
+          "unexpected_contacts": []
+        },
+        "comparison": {
+          "same_relocated_source_overlap_rows": 4076,
+          "same_rows_old_range_m_median": 34.94861335228787,
+          "same_rows_new_range_m_median": 27.518503518411045,
+          "same_rows_old_incidence_deg_median": 59.49078998810749,
+          "same_rows_new_incidence_deg_median": 64.13067828584336,
+          "same_rows_old_stretched_pitch_mm_median": 6.379678601730733,
+          "same_rows_new_stretched_pitch_mm_median": 5.819838987354477,
+          "projected_rows_with_30deg_from_all_retained_supports": 2060,
+          "measured_sample_endpoints_within_mount_reservation": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "schema": "gray-matter.release08.hardware.v1",
+  "as_of": "2026-12-18",
+  "scope": "Experimental sensor and nominal rigid tool simulation only. No release, physical dispatch or calibrated serial hardware.",
+  "simulation_eligible": true,
+  "physical_ready": false,
+  "actuation_authorized": false,
+  "layout": "trial-p40-gst-r08",
+  "layout_sha256": "db36c572a6e9e8aceffbf44581ebe9b11abebd6d9b1caac137d72b0863edf7ae",
+  "station_ids": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "sensor_count": 20,
+  "cap": 20,
+  "arm_feedback": "Internal joint encoders and flange force sensing used only for robot state, no separate scene perception system.",
+  "sensors": [
+    {
+      "id": "fixed",
+      "quantity": 15,
+      "model": "Leica ScanStation P40",
+      "article": "827494",
+      "fov_deg": [
+        360,
+        290
+      ],
+      "range_m": [
+        0.4,
+        120
+      ],
+      "resolution": [
+        80555,
+        32446
+      ],
+      "noise": "8 arcsec, range scatter 0.4/0.5 mm RMS at 10/50 m and correlated 1.2 mm + 10 ppm accuracy term. 2% assumed dropout. Vertical rows and phase inferred.",
+      "datasheet": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2",
+      "order": "https://www.hersch.shop/p/leica-scanstation-p40-gebraucht-wie-neu-ex-demo-1-jahr-leica-garantie",
+      "support": [
+        "GST120-9 667301",
+        "GST4 332200",
+        "GDF323 777970"
+      ],
+      "installed_usd": null
+    },
+    {
+      "id": "base_rgbd",
+      "quantity": 1,
+      "model": "Intel RealSense D435 (Robotnik Plus Xacro reference)",
+      "included": true,
+      "delivered_revision": null,
+      "fov_deg": [
+        87,
+        58
+      ],
+      "resolution": [
+        1280,
+        720
+      ],
+      "range_m": null,
+      "noise": null,
+      "role": "Reference housing and POV only. Not an additional object depth stream.",
+      "datasheet": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf"
+    },
+    {
+      "id": "base_safety",
+      "quantity": 2,
+      "model": "SICK S300 (Robotnik Plus Xacro reference)",
+      "included": true,
+      "delivered_revision": null,
+      "reference": "S30B-2011GB 1050193",
+      "fov_deg": [
+        270,
+        0
+      ],
+      "navigation_deg": 240,
+      "resolution_deg": 0.5,
+      "directions": 541,
+      "range_m": [
+        0.05,
+        8
+      ],
+      "noise": "Engineering 30 mm sigma and 2% assumed loss if used. Not a certified protective field.",
+      "datasheet": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf#page=2"
+    },
+    {
+      "id": "base_imu",
+      "quantity": 1,
+      "model": "VectorNav (Robotnik Plus Xacro reference)",
+      "included": true,
+      "reference": "VN-100 Rugged visual reference",
+      "delivered_revision": null,
+      "fov_deg": null,
+      "resolution": null,
+      "range_m": null,
+      "noise": null,
+      "role": "Inertial sensor, geometry only. No optical field or measurement.",
+      "datasheet": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2"
+    },
+    {
+      "id": "wrist",
+      "quantity": 1,
+      "model": "Zivid 2+ MR130",
+      "article": "ZVD2P-MR130",
+      "resolution": [
+        2448,
+        2048
+      ],
+      "range_m": [
+        0.8,
+        2.7
+      ],
+      "focus_m": 1.3,
+      "imager_fov_deg": [
+        33.91,
+        28.62
+      ],
+      "projector_fov_deg": [
+        39.12,
+        28.7
+      ],
+      "projector_toe_deg": 4,
+      "field_at_focus_m": [
+        0.79,
+        0.65
+      ],
+      "point_repeatability_at_focus_m": 0.00021,
+      "plane_precision_at_focus_m": 0.0003,
+      "noise": "Typical near focus only. Distinct statistics, not additive. See sensor model for noise, projector visibility, calibration and limitations.",
+      "mass_kg": 1,
+      "datasheet": "https://www.zivid.com/hubfs/User%20guides%20and%20datasheets/Zivid%202%2B%20MR130%20Datasheet.pdf",
+      "product": "https://www.zivid.com/zivid-2-plus-mr130",
+      "order": "https://www.zivid.com/en/quote-request",
+      "price_usd": null
+    }
+  ],
+  "platform": {
+    "quantity": 1,
+    "manufacturer": "Robotnik",
+    "model": "RB-KAIROS+",
+    "variant": "Standard 100 kg Mecanum, Safety Pack 360, UR12e OEM DC",
+    "factory_order_code": null,
+    "base_speed_max_m_s": 1.5,
+    "base_acceleration_rating_m_s2": null,
+    "base_link_T_arm_base_xyz_m": [
+      0,
+      0,
+      0.56162
+    ],
+    "base_link_T_arm_base_rpy_rad": [
+      0,
+      0,
+      0
+    ],
+    "arm_reference": "Plus Xacro sets top_cover parent, zero transform, parameterized ur_type defaults to ur10e. UR12e named on current product page. Verify built calibration.",
+    "included": [
+      "industrial PC",
+      "charging station",
+      "safety PLC",
+      "5G router",
+      "base_rgbd",
+      "base_imu",
+      "base_safety"
+    ],
+    "excluded": [
+      "optional 3D lidar",
+      "AI vision package",
+      "additional metrology trackers",
+      "gripper"
+    ],
+    "price_usd": null,
+    "product": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+    "order": "https://robotnik.eu/contact/",
+    "ur_plus": "https://www.universal-robots.com/marketplace/products/01tP40000071NgSIAU/",
+    "description": "https://github.com/RobotnikAutomation/robotnik_description/blob/48b4d3cbe9c9db56cca7b6b1976890547c431d95/robots/rbkairos/rbkairos_plus.urdf.xacro",
+    "deck": "https://github.com/RobotnikAutomation/robotnik_description/blob/48b4d3cbe9c9db56cca7b6b1976890547c431d95/urdf/bodies/rbkairos/rbkairos_body.urdf.xacro"
+  },
+  "arm": {
+    "model": "Universal Robots UR12e",
+    "quantity": 1,
+    "package_pricing": "Request OEM DC integrated quote, no separate arm charge assumed.",
+    "joints": 6,
+    "reach_m": 1.3,
+    "payload_max_kg": 12.5,
+    "peak_rates_deg_s": [
+      120,
+      120,
+      180,
+      180,
+      180,
+      180
+    ],
+    "simulation_abs_limits_deg": [
+      360,
+      360,
+      160,
+      360,
+      360,
+      360
+    ],
+    "catalogue_repeatability_m": 0.00005,
+    "rated_acceleration_rad_s2": null,
+    "datasheet": "https://www.universal-robots.com/manuals/EN/HTML/SW10_15/Content/prod-usr-man/complianceUR12e/H_g5_sections/appendix_g5/tech_spec_UR12e.htm"
+  },
+  "wrist": {
+    "mount": "ZVDA-MNT-OA111",
+    "quantity": 1,
+    "flange": "ISO 9409-1-50-4-M6",
+    "mount_mass_kg": 0.17,
+    "index_deg": 180,
+    "tool_T_optical": [
+      [
+        1,
+        0,
+        0,
+        -0.056
+      ],
+      [
+        0,
+        1,
+        0,
+        -0.0945
+      ],
+      [
+        0,
+        0,
+        1,
+        0.0405
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "calibrated": false,
+    "site": "mr130_optical",
+    "price_eur": 400,
+    "price_usd": null,
+    "order": "https://shop.zivid.com/products/on-arm-mount-robot-zivid-3d",
+    "datasheet": "https://www.zivid.com/hubfs/User%20guides%20and%20datasheets/Zivid%20On-Arm%20Mount%20Datasheet%20Rev.1.1.pdf#page=2",
+    "optical_reference": "https://support.zivid.com/en/v2.16/reference-articles/camera-coordinate-system.html",
+    "driver": "https://github.com/zivid/zivid-ros/blob/1c67a65a6230bb8cacb58d92b47a483bd4ab5d32/zivid_description/urdf/macros/zivid_camera.xacro"
+  },
+  "cad": [
+    {
+      "name": "mr130",
+      "step": "https://www.zivid.com/hubfs/files/CAD/Zivid%202%20Plus%20MR130%20with%20FOV.step",
+      "step_sha256": "73b6d3a5105b69889ed0a3248ccef5364f363ccb7e574b00f94d571591a0afc2",
+      "mesh_sha256": "7706e6edc8aa4e8ce6fc62aaf07e815488b2b4c32420d2e36772add65dfb2e19"
+    },
+    {
+      "name": "oa111",
+      "step": "https://www.zivid.com/hubfs/images/Documentation/ZVDA-MNT-OA111.stp",
+      "step_sha256": "bb663b839202c78d2b369d216325bf3495605ac5041638c68bc3ca07cc9545ca",
+      "mesh_sha256": "b48d598c774985365d5c23de6e238711ee5222fa21904bba8d670dc4d90c0f77"
+    }
+  ],
+  "power": {
+    "pack_v": 48,
+    "pack_ah": 58,
+    "catalogue_max_runtime_s": 43200,
+    "loaded_runtime_s": null,
+    "charge_s": null,
+    "robot_usable_wh": null,
+    "arm_typical_program_w": 350,
+    "tool_output_v": 24,
+    "tool_dual_pin_a": 2,
+    "camera_required_supply_v": 24,
+    "camera_required_supply_a": 5,
+    "camera_idle_w": 15,
+    "camera_tdp_w": 45,
+    "approved_auxiliary_w": null,
+    "camera_supply": "https://support.zivid.com/en/latest/camera/reference-articles/approved-power-supply-and-power-cables.html",
+    "fixed_batteries_per_head": 2,
+    "fixed_pack": "GEB242",
+    "fixed_charger": "GKL341",
+    "fixed_chargers": 15,
+    "fixed_typical_s": 19800,
+    "fixed_charge_pair_allowance_s": 14400,
+    "fixed_sweep_s": 3246,
+    "fixed_passes": 2
+  },
+  "cables": [
+    {
+      "article": "ZVDA-CBL-PWR-3M-RA",
+      "quantity": 1,
+      "length_m": 3,
+      "order": "https://shop.zivid.com/products/power-cables-90-deg",
+      "price_eur": 80,
+      "bend_dynamic_mm": 28,
+      "bend_static_mm": 17,
+      "datasheet": "https://www.zivid.com/hubfs/Zivid%20Power%20Extension%20Cable%20Datasheet%20Rev.1.3.pdf#page=3"
+    },
+    {
+      "article": "ZVDA-CBL-ETH-3M-RA-M12EXT",
+      "quantity": 1,
+      "length_m": 3,
+      "order": "https://shop.zivid.com/products/data-cables-cables-90-deg",
+      "price_eur": 190,
+      "bend_dynamic_mm": 70,
+      "bend_static_mm": 35,
+      "datasheet": "https://www.zivid.com/hubfs/Zivid%20Ethernet%20Cable%20Datasheet%20Rev.1.4.pdf#page=4"
+    },
+    {
+      "article": "ZVDA-CBL-ETH-5M",
+      "quantity": 1,
+      "length_m": 5,
+      "order": "https://shop.zivid.com/products/data-cables-ethernet",
+      "price_eur": 160,
+      "bend_dynamic_mm": 70,
+      "bend_static_mm": 35,
+      "datasheet": "https://www.zivid.com/hubfs/Zivid%20Ethernet%20Cable%20Datasheet%20Rev.1.4.pdf#page=2"
+    }
+  ],
+  "gaps": [
+    "Exact delivered OEM DC revision, factory sensor submodels, calibration and itemized RFQ pending.",
+    "No qualified 24 V 5 A independent camera power from robot. Tool power excluded.",
+    "Cables listed for fit review only. No dynamic routing, strain qualification, cable model, NIC or compute approval.",
+    "Loaded runtime, charge interval, acceleration and safety validation open.",
+    "No proven field noise, P40 phase, fleet availability or simultaneous triggering. No claimed contest compliance."
+  ]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scan replay · Release 08</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#07121d;color:#eef6fe;font:14px/1.4 "Segoe UI",sans-serif;overflow:hidden}canvas{display:block;touch-action:none}header,footer{position:fixed;left:16px;right:16px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none}header{top:16px}footer{bottom:16px;flex-direction:column;align-items:stretch}.box{pointer-events:auto;background:#0b1c2aee;box-shadow:0 8px 24px #0002;border:1px solid #284354;padding:13px 16px;border-radius:12px;backdrop-filter:blur(10px)}.bar{display:flex;align-items:center;gap:7px;flex-wrap:wrap}button,a,select,label{background:#152f42;color:#ddeeff;font:inherit;padding:7px 10px;border:1px solid transparent;border-radius:7px;cursor:pointer;text-decoration:none}button:hover,a:hover,select:hover,label:hover{border-color:#70b2cc}button.on,#play{color:#081821;background:#63e6cc;font-weight:600}h1{margin:4px 0;font-size:21px;letter-spacing:-.5px}small{font-size:12px;color:#9fbace}b{font-size:11px;color:#65e9d4;letter-spacing:1.5px}#time{font-variant-numeric:tabular-nums}#message{color:#ffcf7d;max-width:40em}#seek{flex:1;min-width:50px;accent-color:#63e6cc}.spacer{flex:1}#upload{display:none}.dots{color:#70c6fa}.amber{color:#ffb950}#status{position:fixed;top:47%;left:8%;right:8%;text-align:center}#facts{max-width:340px}.hidden,[hidden]{display:none!important}
+@media(max-width:810px){header,footer{left:7px;right:7px;gap:5px}header{top:7px;flex-wrap:wrap}footer{bottom:7px}.box{padding:8px 10px}h1{font-size:16px}button,a,select,label{padding:5px 6px;font-size:12px}.bar{gap:4px}small,body{font-size:12px}#facts{max-width:100%}.wide{display:none}}
+#depth{position:fixed;right:16px;top:31%;width:min(300px,27vw);padding:9px;pointer-events:none}#depth canvas{display:block;width:100%;aspect-ratio:612/512;border-radius:5px;background:#07121d;margin:6px 0}
+@media(max-width:810px){#depth{right:6px;top:36%;width:32vw}#depth small{font-size:10px}}
+</style>
+<script type="importmap">{"imports":{"three":"/three.module.js"}}</script></head>
+<body>
+<header>
+<div class="box"><b>08 &nbsp; / &nbsp; ENGINEERING TRIAL</b><h1>Measured scan replay</h1>
+<div id="numbers"></div><small class="wide">15 P40s × 2 &nbsp; · &nbsp; RB-KAIROS+ &nbsp; / &nbsp; UR12e &nbsp; / &nbsp; MR130</small>
+<div class="bar"><span class="dots">● Fixed</span><span class="amber">● Wrist</span><span style="color:#77edd2">━ Drive</span><span style="color:#d2adff">┄ Plan</span></div></div>
+<div class="box" id="facts"><div id="message">Loading measurements…</div><div id="checks"></div><small>Fixed rays via Warp on MuJoCo meshes. Mobile rays via MuJoCo. Physical dispatch disabled.</small></div>
+</header>
+<div id="status"></div>
+<aside id="depth" class="box" hidden><b>LAST WRIST FRAME</b><canvas id="axial" width="612" height="512"></canvas><small id="shotLabel"></small></aside>
+<footer>
+<div class="bar box" id="tools"><button id="home">Overview</button><button id="close">Follow rover</button><button id="scan">Next exposure</button><button id="wrist">Depth</button><button id="fov" class="on">FOV</button><button id="points" class="on">Points</button><span class="spacer"></span><a href="/mission-result.json">Report</a><a href="/motion.json">Motion</a><a id="ply" href="/merged.ply">Merged PLY</a><label id="upload">Run STL<input hidden type="file" accept=".stl"></label></div>
+<div class="box"><div class="bar"><button id="play">Play</button><span id="time">0 s</span><input type="range" aria-label="Drive time" id="seek" min="0" value="0" step=".05" max="1"><select aria-label="Playback speed" id="speed"><option value=".5">½×</option><option value="1">1×</option><option value="4" selected>4×</option><option value="12">12×</option></select></div>
+<small id="caption">Drag to orbit · Right-drag to pan · Scroll to zoom</small></div>
+</footer>
+<script type="module" src="/r08.js"></script></body></html>

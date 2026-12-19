@@ -1,0 +1,1153 @@
+{
+  "scope": "Bounded raw native evidence block compression, 5 blocks per head across two archived passes; no sensor or score",
+  "heads": 30,
+  "raw_sample_bytes": 300000000,
+  "encoded_sample_bytes": 72958350,
+  "weighted_fraction": 0.2431945,
+  "worst_sample_fraction": 0.2800445,
+  "largest_head_raw_bytes": 484928928,
+  "largest_nav_raw_bytes": 41806562,
+  "wall_s": 2.7189999999827705,
+  "heads_results": [
+    {
+      "pass_index": 0,
+      "sid": 1,
+      "raw_bytes": 420403672,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 526822,
+          "fraction": 0.263411
+        },
+        {
+          "offset": 13075114,
+          "raw": 2000000,
+          "encoded": 487259,
+          "fraction": 0.2436295
+        },
+        {
+          "offset": 26150229,
+          "raw": 2000000,
+          "encoded": 480629,
+          "fraction": 0.2403145
+        },
+        {
+          "offset": 39225344,
+          "raw": 2000000,
+          "encoded": 489255,
+          "fraction": 0.2446275
+        },
+        {
+          "offset": 52300459,
+          "raw": 2000000,
+          "encoded": 527293,
+          "fraction": 0.2636465
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 3,
+      "raw_bytes": 484912624,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 481737,
+          "fraction": 0.2408685
+        },
+        {
+          "offset": 15091019,
+          "raw": 2000000,
+          "encoded": 504870,
+          "fraction": 0.252435
+        },
+        {
+          "offset": 30182039,
+          "raw": 2000000,
+          "encoded": 501594,
+          "fraction": 0.250797
+        },
+        {
+          "offset": 45273058,
+          "raw": 2000000,
+          "encoded": 506302,
+          "fraction": 0.253151
+        },
+        {
+          "offset": 60364078,
+          "raw": 2000000,
+          "encoded": 481454,
+          "fraction": 0.240727
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 4,
+      "raw_bytes": 403845992,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 504965,
+          "fraction": 0.2524825
+        },
+        {
+          "offset": 12557687,
+          "raw": 2000000,
+          "encoded": 472621,
+          "fraction": 0.2363105
+        },
+        {
+          "offset": 25115374,
+          "raw": 2000000,
+          "encoded": 476823,
+          "fraction": 0.2384115
+        },
+        {
+          "offset": 37673061,
+          "raw": 2000000,
+          "encoded": 458360,
+          "fraction": 0.22918
+        },
+        {
+          "offset": 50230749,
+          "raw": 2000000,
+          "encoded": 488923,
+          "fraction": 0.2444615
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 5,
+      "raw_bytes": 244938168,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 473616,
+          "fraction": 0.236808
+        },
+        {
+          "offset": 7591817,
+          "raw": 2000000,
+          "encoded": 468147,
+          "fraction": 0.2340735
+        },
+        {
+          "offset": 15183635,
+          "raw": 2000000,
+          "encoded": 501001,
+          "fraction": 0.2505005
+        },
+        {
+          "offset": 22775453,
+          "raw": 2000000,
+          "encoded": 494600,
+          "fraction": 0.2473
+        },
+        {
+          "offset": 30367271,
+          "raw": 2000000,
+          "encoded": 538950,
+          "fraction": 0.269475
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 6,
+      "raw_bytes": 306254256,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 510635,
+          "fraction": 0.2553175
+        },
+        {
+          "offset": 9507945,
+          "raw": 2000000,
+          "encoded": 472056,
+          "fraction": 0.236028
+        },
+        {
+          "offset": 19015891,
+          "raw": 2000000,
+          "encoded": 472036,
+          "fraction": 0.236018
+        },
+        {
+          "offset": 28523836,
+          "raw": 2000000,
+          "encoded": 457659,
+          "fraction": 0.2288295
+        },
+        {
+          "offset": 38031782,
+          "raw": 2000000,
+          "encoded": 520591,
+          "fraction": 0.2602955
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 7,
+      "raw_bytes": 306167184,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 520036,
+          "fraction": 0.260018
+        },
+        {
+          "offset": 9505224,
+          "raw": 2000000,
+          "encoded": 457990,
+          "fraction": 0.228995
+        },
+        {
+          "offset": 19010449,
+          "raw": 2000000,
+          "encoded": 472143,
+          "fraction": 0.2360715
+        },
+        {
+          "offset": 28515673,
+          "raw": 2000000,
+          "encoded": 471985,
+          "fraction": 0.2359925
+        },
+        {
+          "offset": 38020898,
+          "raw": 2000000,
+          "encoded": 510496,
+          "fraction": 0.255248
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 8,
+      "raw_bytes": 244831632,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 539159,
+          "fraction": 0.2695795
+        },
+        {
+          "offset": 7588488,
+          "raw": 2000000,
+          "encoded": 494353,
+          "fraction": 0.2471765
+        },
+        {
+          "offset": 15176977,
+          "raw": 2000000,
+          "encoded": 500762,
+          "fraction": 0.250381
+        },
+        {
+          "offset": 22765465,
+          "raw": 2000000,
+          "encoded": 468074,
+          "fraction": 0.234037
+        },
+        {
+          "offset": 30353954,
+          "raw": 2000000,
+          "encoded": 473934,
+          "fraction": 0.236967
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 9,
+      "raw_bytes": 424155240,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 488724,
+          "fraction": 0.244362
+        },
+        {
+          "offset": 13192351,
+          "raw": 2000000,
+          "encoded": 452136,
+          "fraction": 0.226068
+        },
+        {
+          "offset": 26384702,
+          "raw": 2000000,
+          "encoded": 482416,
+          "fraction": 0.241208
+        },
+        {
+          "offset": 39577053,
+          "raw": 2000000,
+          "encoded": 464994,
+          "fraction": 0.232497
+        },
+        {
+          "offset": 52769405,
+          "raw": 2000000,
+          "encoded": 511045,
+          "fraction": 0.2555225
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 11,
+      "raw_bytes": 424030336,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 511905,
+          "fraction": 0.2559525
+        },
+        {
+          "offset": 13188448,
+          "raw": 2000000,
+          "encoded": 465587,
+          "fraction": 0.2327935
+        },
+        {
+          "offset": 26376896,
+          "raw": 2000000,
+          "encoded": 481995,
+          "fraction": 0.2409975
+        },
+        {
+          "offset": 39565344,
+          "raw": 2000000,
+          "encoded": 452309,
+          "fraction": 0.2261545
+        },
+        {
+          "offset": 52753792,
+          "raw": 2000000,
+          "encoded": 489190,
+          "fraction": 0.244595
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 12,
+      "raw_bytes": 342282864,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 504253,
+          "fraction": 0.2521265
+        },
+        {
+          "offset": 10633839,
+          "raw": 2000000,
+          "encoded": 496362,
+          "fraction": 0.248181
+        },
+        {
+          "offset": 21267679,
+          "raw": 2000000,
+          "encoded": 447169,
+          "fraction": 0.2235845
+        },
+        {
+          "offset": 31901518,
+          "raw": 2000000,
+          "encoded": 435044,
+          "fraction": 0.217522
+        },
+        {
+          "offset": 42535358,
+          "raw": 2000000,
+          "encoded": 528305,
+          "fraction": 0.2641525
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 13,
+      "raw_bytes": 293088360,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 469247,
+          "fraction": 0.2346235
+        },
+        {
+          "offset": 9096511,
+          "raw": 2000000,
+          "encoded": 437965,
+          "fraction": 0.2189825
+        },
+        {
+          "offset": 18193022,
+          "raw": 2000000,
+          "encoded": 451042,
+          "fraction": 0.225521
+        },
+        {
+          "offset": 27289533,
+          "raw": 2000000,
+          "encoded": 486627,
+          "fraction": 0.2433135
+        },
+        {
+          "offset": 36386045,
+          "raw": 2000000,
+          "encoded": 550851,
+          "fraction": 0.2754255
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 14,
+      "raw_bytes": 342304792,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 528789,
+          "fraction": 0.2643945
+        },
+        {
+          "offset": 10634524,
+          "raw": 2000000,
+          "encoded": 434894,
+          "fraction": 0.217447
+        },
+        {
+          "offset": 21269049,
+          "raw": 2000000,
+          "encoded": 447105,
+          "fraction": 0.2235525
+        },
+        {
+          "offset": 31903574,
+          "raw": 2000000,
+          "encoded": 496174,
+          "fraction": 0.248087
+        },
+        {
+          "offset": 42538099,
+          "raw": 2000000,
+          "encoded": 504725,
+          "fraction": 0.2523625
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 15,
+      "raw_bytes": 292998600,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 550801,
+          "fraction": 0.2754005
+        },
+        {
+          "offset": 9093706,
+          "raw": 2000000,
+          "encoded": 486518,
+          "fraction": 0.243259
+        },
+        {
+          "offset": 18187412,
+          "raw": 2000000,
+          "encoded": 451104,
+          "fraction": 0.225552
+        },
+        {
+          "offset": 27281118,
+          "raw": 2000000,
+          "encoded": 438131,
+          "fraction": 0.2190655
+        },
+        {
+          "offset": 36374825,
+          "raw": 2000000,
+          "encoded": 470266,
+          "fraction": 0.235133
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 16,
+      "raw_bytes": 334098680,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 560089,
+          "fraction": 0.2800445
+        },
+        {
+          "offset": 10378083,
+          "raw": 2000000,
+          "encoded": 435611,
+          "fraction": 0.2178055
+        },
+        {
+          "offset": 20756167,
+          "raw": 2000000,
+          "encoded": 452639,
+          "fraction": 0.2263195
+        },
+        {
+          "offset": 31134251,
+          "raw": 2000000,
+          "encoded": 511195,
+          "fraction": 0.2555975
+        },
+        {
+          "offset": 41512335,
+          "raw": 2000000,
+          "encoded": 504642,
+          "fraction": 0.252321
+        }
+      ]
+    },
+    {
+      "pass_index": 0,
+      "sid": 17,
+      "raw_bytes": 321685128,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 469776,
+          "fraction": 0.234888
+        },
+        {
+          "offset": 9990160,
+          "raw": 2000000,
+          "encoded": 437822,
+          "fraction": 0.218911
+        },
+        {
+          "offset": 19980320,
+          "raw": 2000000,
+          "encoded": 466289,
+          "fraction": 0.2331445
+        },
+        {
+          "offset": 29970480,
+          "raw": 2000000,
+          "encoded": 473462,
+          "fraction": 0.236731
+        },
+        {
+          "offset": 39960641,
+          "raw": 2000000,
+          "encoded": 544322,
+          "fraction": 0.272161
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 1,
+      "raw_bytes": 420397304,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 526850,
+          "fraction": 0.263425
+        },
+        {
+          "offset": 13074915,
+          "raw": 2000000,
+          "encoded": 487264,
+          "fraction": 0.243632
+        },
+        {
+          "offset": 26149831,
+          "raw": 2000000,
+          "encoded": 480679,
+          "fraction": 0.2403395
+        },
+        {
+          "offset": 39224747,
+          "raw": 2000000,
+          "encoded": 489364,
+          "fraction": 0.244682
+        },
+        {
+          "offset": 52299663,
+          "raw": 2000000,
+          "encoded": 527648,
+          "fraction": 0.263824
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 3,
+      "raw_bytes": 484928928,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 481569,
+          "fraction": 0.2407845
+        },
+        {
+          "offset": 15091529,
+          "raw": 2000000,
+          "encoded": 505173,
+          "fraction": 0.2525865
+        },
+        {
+          "offset": 30183058,
+          "raw": 2000000,
+          "encoded": 501867,
+          "fraction": 0.2509335
+        },
+        {
+          "offset": 45274587,
+          "raw": 2000000,
+          "encoded": 506490,
+          "fraction": 0.253245
+        },
+        {
+          "offset": 60366116,
+          "raw": 2000000,
+          "encoded": 481530,
+          "fraction": 0.240765
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 4,
+      "raw_bytes": 403827056,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 505168,
+          "fraction": 0.252584
+        },
+        {
+          "offset": 12557095,
+          "raw": 2000000,
+          "encoded": 472522,
+          "fraction": 0.236261
+        },
+        {
+          "offset": 25114191,
+          "raw": 2000000,
+          "encoded": 476771,
+          "fraction": 0.2383855
+        },
+        {
+          "offset": 37671286,
+          "raw": 2000000,
+          "encoded": 458925,
+          "fraction": 0.2294625
+        },
+        {
+          "offset": 50228382,
+          "raw": 2000000,
+          "encoded": 488751,
+          "fraction": 0.2443755
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 5,
+      "raw_bytes": 244905080,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 474158,
+          "fraction": 0.237079
+        },
+        {
+          "offset": 7590783,
+          "raw": 2000000,
+          "encoded": 468155,
+          "fraction": 0.2340775
+        },
+        {
+          "offset": 15181567,
+          "raw": 2000000,
+          "encoded": 500851,
+          "fraction": 0.2504255
+        },
+        {
+          "offset": 22772351,
+          "raw": 2000000,
+          "encoded": 494394,
+          "fraction": 0.247197
+        },
+        {
+          "offset": 30363135,
+          "raw": 2000000,
+          "encoded": 539014,
+          "fraction": 0.269507
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 6,
+      "raw_bytes": 306220024,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 510554,
+          "fraction": 0.255277
+        },
+        {
+          "offset": 9506875,
+          "raw": 2000000,
+          "encoded": 471943,
+          "fraction": 0.2359715
+        },
+        {
+          "offset": 19013751,
+          "raw": 2000000,
+          "encoded": 471876,
+          "fraction": 0.235938
+        },
+        {
+          "offset": 28520627,
+          "raw": 2000000,
+          "encoded": 457908,
+          "fraction": 0.228954
+        },
+        {
+          "offset": 38027503,
+          "raw": 2000000,
+          "encoded": 520257,
+          "fraction": 0.2601285
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 7,
+      "raw_bytes": 306166216,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 520264,
+          "fraction": 0.260132
+        },
+        {
+          "offset": 9505194,
+          "raw": 2000000,
+          "encoded": 457358,
+          "fraction": 0.228679
+        },
+        {
+          "offset": 19010388,
+          "raw": 2000000,
+          "encoded": 472001,
+          "fraction": 0.2360005
+        },
+        {
+          "offset": 28515582,
+          "raw": 2000000,
+          "encoded": 472197,
+          "fraction": 0.2360985
+        },
+        {
+          "offset": 38020777,
+          "raw": 2000000,
+          "encoded": 510295,
+          "fraction": 0.2551475
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 8,
+      "raw_bytes": 244802992,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 539580,
+          "fraction": 0.26979
+        },
+        {
+          "offset": 7587593,
+          "raw": 2000000,
+          "encoded": 494169,
+          "fraction": 0.2470845
+        },
+        {
+          "offset": 15175187,
+          "raw": 2000000,
+          "encoded": 500835,
+          "fraction": 0.2504175
+        },
+        {
+          "offset": 22762780,
+          "raw": 2000000,
+          "encoded": 468139,
+          "fraction": 0.2340695
+        },
+        {
+          "offset": 30350374,
+          "raw": 2000000,
+          "encoded": 474075,
+          "fraction": 0.2370375
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 9,
+      "raw_bytes": 424135744,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 488526,
+          "fraction": 0.244263
+        },
+        {
+          "offset": 13191742,
+          "raw": 2000000,
+          "encoded": 452186,
+          "fraction": 0.226093
+        },
+        {
+          "offset": 26383484,
+          "raw": 2000000,
+          "encoded": 481796,
+          "fraction": 0.240898
+        },
+        {
+          "offset": 39575226,
+          "raw": 2000000,
+          "encoded": 465752,
+          "fraction": 0.232876
+        },
+        {
+          "offset": 52766968,
+          "raw": 2000000,
+          "encoded": 511397,
+          "fraction": 0.2556985
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 11,
+      "raw_bytes": 424015464,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 511238,
+          "fraction": 0.255619
+        },
+        {
+          "offset": 13187983,
+          "raw": 2000000,
+          "encoded": 465442,
+          "fraction": 0.232721
+        },
+        {
+          "offset": 26375966,
+          "raw": 2000000,
+          "encoded": 481732,
+          "fraction": 0.240866
+        },
+        {
+          "offset": 39563949,
+          "raw": 2000000,
+          "encoded": 452231,
+          "fraction": 0.2261155
+        },
+        {
+          "offset": 52751933,
+          "raw": 2000000,
+          "encoded": 489362,
+          "fraction": 0.244681
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 12,
+      "raw_bytes": 342292968,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 504442,
+          "fraction": 0.252221
+        },
+        {
+          "offset": 10634155,
+          "raw": 2000000,
+          "encoded": 496802,
+          "fraction": 0.248401
+        },
+        {
+          "offset": 21268310,
+          "raw": 2000000,
+          "encoded": 447227,
+          "fraction": 0.2236135
+        },
+        {
+          "offset": 31902465,
+          "raw": 2000000,
+          "encoded": 435079,
+          "fraction": 0.2175395
+        },
+        {
+          "offset": 42536621,
+          "raw": 2000000,
+          "encoded": 528353,
+          "fraction": 0.2641765
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 13,
+      "raw_bytes": 293095472,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 469127,
+          "fraction": 0.2345635
+        },
+        {
+          "offset": 9096733,
+          "raw": 2000000,
+          "encoded": 438225,
+          "fraction": 0.2191125
+        },
+        {
+          "offset": 18193467,
+          "raw": 2000000,
+          "encoded": 451142,
+          "fraction": 0.225571
+        },
+        {
+          "offset": 27290200,
+          "raw": 2000000,
+          "encoded": 486879,
+          "fraction": 0.2434395
+        },
+        {
+          "offset": 36386934,
+          "raw": 2000000,
+          "encoded": 551076,
+          "fraction": 0.275538
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 14,
+      "raw_bytes": 342316256,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 528615,
+          "fraction": 0.2643075
+        },
+        {
+          "offset": 10634883,
+          "raw": 2000000,
+          "encoded": 434796,
+          "fraction": 0.217398
+        },
+        {
+          "offset": 21269766,
+          "raw": 2000000,
+          "encoded": 447371,
+          "fraction": 0.2236855
+        },
+        {
+          "offset": 31904649,
+          "raw": 2000000,
+          "encoded": 496146,
+          "fraction": 0.248073
+        },
+        {
+          "offset": 42539532,
+          "raw": 2000000,
+          "encoded": 504438,
+          "fraction": 0.252219
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 15,
+      "raw_bytes": 293011584,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 550831,
+          "fraction": 0.2754155
+        },
+        {
+          "offset": 9094112,
+          "raw": 2000000,
+          "encoded": 486470,
+          "fraction": 0.243235
+        },
+        {
+          "offset": 18188224,
+          "raw": 2000000,
+          "encoded": 451059,
+          "fraction": 0.2255295
+        },
+        {
+          "offset": 27282336,
+          "raw": 2000000,
+          "encoded": 438101,
+          "fraction": 0.2190505
+        },
+        {
+          "offset": 36376448,
+          "raw": 2000000,
+          "encoded": 469969,
+          "fraction": 0.2349845
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 16,
+      "raw_bytes": 334094648,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 559018,
+          "fraction": 0.279509
+        },
+        {
+          "offset": 10377957,
+          "raw": 2000000,
+          "encoded": 435847,
+          "fraction": 0.2179235
+        },
+        {
+          "offset": 20755915,
+          "raw": 2000000,
+          "encoded": 452791,
+          "fraction": 0.2263955
+        },
+        {
+          "offset": 31133873,
+          "raw": 2000000,
+          "encoded": 511140,
+          "fraction": 0.25557
+        },
+        {
+          "offset": 41511831,
+          "raw": 2000000,
+          "encoded": 504726,
+          "fraction": 0.252363
+        }
+      ]
+    },
+    {
+      "pass_index": 1,
+      "sid": 17,
+      "raw_bytes": 321682296,
+      "nav_bytes": 41806562,
+      "blocks": [
+        {
+          "offset": 0,
+          "raw": 2000000,
+          "encoded": 470037,
+          "fraction": 0.2350185
+        },
+        {
+          "offset": 9990071,
+          "raw": 2000000,
+          "encoded": 437945,
+          "fraction": 0.2189725
+        },
+        {
+          "offset": 19980143,
+          "raw": 2000000,
+          "encoded": 466161,
+          "fraction": 0.2330805
+        },
+        {
+          "offset": 29970215,
+          "raw": 2000000,
+          "encoded": 473323,
+          "fraction": 0.2366615
+        },
+        {
+          "offset": 39960287,
+          "raw": 2000000,
+          "encoded": 544308,
+          "fraction": 0.272154
+        }
+      ]
+    }
+  ]
+}

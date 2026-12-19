@@ -1,0 +1,32 @@
+# Template only. Requires an authorized hostname, local TLS certificate and
+# existing organization access policy at ingress. Do not expose the backend.
+{
+    auto_https off
+    admin off
+    servers {
+        timeouts {
+            read_header 10s
+            read_body 90s
+            idle 2m
+        }
+    }
+}
+https://{$SCAN_HOST} {
+    tls {$SCAN_CERT} {$SCAN_KEY}
+    request_body {
+        max_size 32MiB
+    }
+    header {
+        -Server
+        Referrer-Policy no-referrer
+        X-Content-Type-Options nosniff
+    }
+    reverse_proxy 127.0.0.1:5188 {
+        header_up Host {host}
+        header_up -Authorization
+        header_up -X-Forwarded-For
+        transport http {
+            response_header_timeout 120s
+        }
+    }
+}

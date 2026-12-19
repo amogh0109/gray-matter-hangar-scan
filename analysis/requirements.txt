@@ -1,0 +1,4 @@
+libigl==2.6.3
+numpy==2.4.6
+plyfile==1.1.5
+scipy==1.17.1

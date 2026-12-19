@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-17",
+  "inventory": {
+    "mobile_current_sha256": "30e651e2432f37602509d45d97d2594158dbb218981b83b13a018936365defa7",
+    "p40_current_sha256": "7dafd5506d8db2c5f4b96a7d6894ec57165943cfa3a9c55fbe42dd8a1f418dc4",
+    "configured_camera": "RealSense D435 from Robotnik Xacro",
+    "safety_camera_name_matches": false,
+    "supplement_sha256": "6e42f4f6e1508f1fefcb3c5351c5b2c0b8efeb531e1fd665a865b11fff43ef9a",
+    "count": 20,
+    "controller_geometry_matches": false
+  },
+  "evidence": [
+    {
+      "run": "b0b37e0792ee102fba309f8f",
+      "layout": "trial-p40-gst",
+      "fixed_only_checked": false,
+      "verified_seats_reported": 48,
+      "nominal_pair_Wh": 171.68,
+      "peak_sweep_Wh": 85.6583,
+      "physical_full_duration_s": null,
+      "wheel_check": {
+        "samples": 16768,
+        "max_interval_s": 0.1,
+        "observations": {
+          "wheel_rate_rad_s": {
+            "min": -1.1951,
+            "max": 3.0955,
+            "outside_intervals": 0
+          },
+          "wheel_acceleration_rad_s2": {
+            "min": -3.279,
+            "max": 3.367,
+            "outside_intervals": 0
+          },
+          "xy_velocity_m_s": {
+            "min": -0.0215773,
+            "max": 0.3500057,
+            "outside_intervals": 0
+          },
+          "xy_signed_acceleration_m_s2": {
+            "min": -0.2004695,
+            "max": 0.202184,
+            "outside_intervals": 0
+          },
+          "yaw_rate_rad_s": {
+            "min": -0.3200171,
+            "max": 0.3200171,
+            "outside_intervals": 0
+          },
+          "yaw_acceleration_rad_s2": {
+            "min": -0.4003226,
+            "max": 0.4003226,
+            "outside_intervals": 0
+          }
+        }
+      },
+      "mobile_elapsed_s": 1676.7,
+      "mobile_plus_fixed_s_excluding_overheads": 4922.7,
+      "mobile_recorded_config_reference": "mobile_config.json",
+      "active_depth_views": 68
+    },
+    {
+      "run": "d566710118fe5f3d9cdc889f",
+      "layout": "trial-p40-gst",
+      "fixed_only_checked": true,
+      "verified_seats_reported": 48,
+      "nominal_pair_Wh": 171.68,
+      "peak_sweep_Wh": 85.6583,
+      "physical_full_duration_s": null
+    }
+  ]
+}

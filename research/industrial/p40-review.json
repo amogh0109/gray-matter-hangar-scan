@@ -1,0 +1,35 @@
+{
+  "review_date": "2026-12-17",
+  "status": "research only, excluded from runtime pending validation",
+  "active": false,
+  "model": "Leica ScanStation P40",
+  "package": "6009377",
+  "scanner": "827494",
+  "mount": {"upright": true, "tribrach_included": "GDF323", "tripod": "670238", "hard_floor_star": "GST4", "verified_installed_geometry": false},
+  "mode": {
+    "range_mode_m": 120, "min_m": 0.4, "rated_reflectivity_at_120m_pct": 8,
+    "sensitivity": "Normal", "scan": "full dome",
+    "fov_horizontal_deg": 360, "fov_vertical_mirror_deg": 290,
+    "native_setting_mm_at_10m": 0.8, "points_per_360_deg": 80555,
+    "native_export_rows": null, "native_export_seam": null,
+    "published_scan_estimate_s": 3246, "maximum_points_per_s": 1000000,
+    "range_noise_rms_mm": {"10m": 0.4, "50m": 0.5},
+    "range_accuracy_mm_plus_ppm": [1.2, 10],
+    "angular_accuracy_arcsec_hv": [8,8],
+    "position_accuracy_mm": {"50m": 3, "100m": 6},
+    "fwhm_exit_diameter_upper_mm": 3.5, "fwhm_full_divergence_upper_mrad": 0.23
+  },
+  "power": {
+    "pack": "GEB242", "nominal_V": 14.8, "Ah": 5.8, "simultaneous_packs": 2, "included_packs": 4,
+    "typical_runtime_s": 19800, "charger": "GKL311", "manual_typical_charge_upper_s_two_packs": 12600,
+    "operating_assumption": "Start fully charged, no mid-mission swap, charging or external tether. Verify single-slot charger scheduling before repeated use."
+  },
+  "open": ["firmware FOV and row/seam export", "scan API access and unattended control", "noise and bias model across range, incidence and target reflectivity", "power cycle test", "equipment CAD, installed height, occupancy and structural approval", "cost and availability confirmation", "disk and return limits"],
+  "references": {
+    "datasheet": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2",
+    "manual": "https://www.ecomexico.net/media/files/20190105_129353d13683947.pdf#page=51",
+    "equipment": "https://leica-geosystems.com/-/media/files/leicageosystems/products/equipment-lists/leica-scanstation-p50-p40-p30-equipment-list-v3-1-0.ashx?hash=868B85A47F9E71FEB5F9FB398E1F966D&sc_lang=en#page=4",
+    "product": "https://leica-geosystems.com/products/laser-scanners/scanners/leica-scanstation-p40--p30",
+    "sales": "https://leica-geosystems.com/products/laser-scanners/contact-us"
+  }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scan Lab · Boeing 787-10</title>
+<link rel="stylesheet" href="/src/style.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><div class="brand"><i data-lucide="scan-line"></i>Scan Lab</div>
+<nav><button id="brief"><i data-lucide="book-open"></i>Brief</button><a href="/docs/sample-bom.pdf" target="_blank" rel="noopener">Sample BOM <i data-lucide="arrow-up-right"></i></a>
+<a class="active" id="fixedLink" href="/?fixed&dense&raised&roof">Fixed LiDAR</a>
+<a id="tests" href="/?test=spool">Test objects</a>
+<button id="settings"><i data-lucide="sliders-horizontal"></i>Run</button>
+<a id="export" class="primary" hidden download="787-scan.ply" href="/run/scan.ply"><i data-lucide="download"></i> PLY</a></nav></header>
+<main>
+<section id="scene" aria-label="Interactive hangar">
+<div class="heading"><small>HANGAR 01 &nbsp; / &nbsp; DEVELOPMENT RUN</small><h1>Boeing 787-10</h1>
+<div id="robotName">TurtleBot3 Burger</div></div>
+<div class="layers">
+<button id="layers" aria-expanded="false"><i data-lucide="layers"></i> Layers <i data-lucide="chevron-down"></i></button>
+<div id="options" hidden></div></div>
+<div id="loading" role="status">Loading hangar…</div>
+<div id="marker" hidden><span>01</span></div>
+<div class="views">
+<button data-view="overview" class="active" title="Reset camera"><i data-lucide="box"></i>Overview</button>
+<button data-view="top"><i data-lucide="grid-2x2"></i>Top</button>
+<button data-view="follow"><i data-lucide="focus"></i>Robot</button>
+<button data-view="cloud"><i data-lucide="scatter-chart"></i>Cloud</button></div>
+</section>
+<footer>
+<div class="readout"><span id="status">Preparing</span><span id="points">0 points</span>
+<span id="clock"></span></div>
+<div class="playback">
+<button id="play" class="primary" aria-label="Play" disabled><i data-lucide="play"></i></button>
+<button id="reset" aria-label="Restart" title="Restart"><i data-lucide="rotate-ccw"></i></button>
+<input type="range" id="time" min="0" max="10000" value="0" aria-label="Scan time" disabled>
+<button id="end" aria-label="Jump to end" title="Jump to end"><i data-lucide="skip-forward"></i></button>
+<select id="speed" aria-label="Playback speed"><option>1×</option><option>5×</option><option>10×</option><option selected>25×</option><option>50×</option><option>100×</option></select>
+</div>
+</footer>
+</main>
+<dialog id="question"><div class="docbar"><b>Challenge brief</b><button id="close" aria-label="Close brief"><i data-lucide="x"></i></button></div><article></article></dialog>
+<dialog id="runPanel">
+<div class="docbar"><b>Scan settings</b><button aria-label="Close settings" id="dismiss"><i data-lucide="x"></i></button></div>
+<div class="config">
+<h2>Full run</h2>
+<div id="stats"></div>
+<p>Fixed loop around the 787-10. The vertical scanner measures one slice at a time. Wheel and gyro estimates align the slices.</p>
+<form id="simulate">
+<label>Profiles per second<select id="hz"><option>1</option><option>2</option><option selected value="2.3529411764705883">2.35</option><option>4</option></select></label>
+<label>Noise seed<input id="seed" type="number" min="0" max="999999" step="1" value="787" required></label>
+<p>Running again replaces the local replay and PLY. Download the current cloud first if you want to keep it.</p>
+<button class="primary" id="runScan">Run simulation</button>
+<p id="progress" role="status"></p>
+</form></div></dialog>
+<script type="module" src="/src/main.js"></script></body></html>

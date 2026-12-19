@@ -1,0 +1,353 @@
+{
+  "accessed": "2026-12-17",
+  "layout": "trial-p40-gst",
+  "release_approved": false,
+  "use": "Documentation only. Any unverified field remains an acceptance check. No station origins or truth files.",
+  "count": {
+    "fixed": 16,
+    "commercial_mobile_navigation_products": 4,
+    "conservative_total": 20,
+    "spare": 0,
+    "onboard_integrated_product_interpretation": 17,
+    "note": "Integrated accessory cameras, IMUs and wheel sensing are not additional commercial products. No extra localization equipment allowed without recounting."
+  },
+  "evidence_policy": "Full native depth and fixed scan. No reference-derived observations or localization. RGB JPEG stream is visualization only.",
+  "source_index": {
+    "AGENTS.md": "bdb907665758654a1803dbe28d9afd39a0e71d99e2ca9af2a0c8579dd781f9fe",
+    "CHALLENGE.md": "5b02e7c0185091fd4573b4a62145c2f734cad13c51ed09d4103328f1f33b02d1",
+    "RULES.md": "889f4eec938b64cb40de0142784039f0228acf951d3dff2821777f54a06255fc",
+    "rebuild/app.py": "2b7a56bdf4ab303099dfc9cb99068cd9488ffb45c79e83ec6e99ff0f0d212369",
+    "rebuild/desktop.py": "1308dbfdd852a39a1294b8a63842233fdac343d0c012b4c4578afb8c35cc6669",
+    "rebuild/web.py": "a5fcaa0210299d14c4ca205b51bc3130fd61f5fe82f93c177533c86c9336643a",
+    "rebuild/runner.py": "655d0f7aa475f7e38536e8c6ede6f4544d9947abb114ada8228e8ec084843555",
+    "rebuild/viewer.js": "bacccf60819e72e1276f79fafc1d41f8bc2fce17c53fcab25ec87d84cd5460a1",
+    "rebuild/p40_trial.py": "24387f1c144325eddfea325e8a0b6da92847a3ee7f6d07a4231e039066ac9b24",
+    "rebuild/native.py": "e83b0f55b3f233e8e09a159e46ff9bef470215c3830676df10b12f3a27c895ae",
+    "rebuild/native_sensor.py": "178436ffa1a6f2419d1c3a24cf6c8cdd67e0cda83d795176d63b68c2c43433ad",
+    "rebuild/native_stream.py": "f005d48da554f23dfe40a8dd7222d140a893efbc65963b2f56d74fe0f37dad23",
+    "rebuild/engine_registration.py": "5e99fca1d401a58cb232e6ec641a2fb758ce6db382318198511f920389ad04b1",
+    "rebuild/engine_scene.py": "40685182e4892bfb33880c10e4e66222352c1b7e76a3efe79cb0cacce444937f",
+    "rebuild/engine_contacts.py": "a878a7eaf0b754be7d6b6e9f726ed100e33eee00ea84e9c1291e39fe86b70e0f",
+    "rebuild/mobile.py": "e04c4d9811c97b1364cc0212cae3429cee6f269adf7e2630f668842e2f64ee7d",
+    "rebuild/mobile_clearance.py": "46d83ba058a437a19b094be6faf30b6e0b73468e2d73e3841723af28d4872060",
+    "rebuild/mobile_explore.py": "2397b374356ffd5889b231b972a42dc5f5f5d4c174cef597d1d71065b37353e6",
+    "rebuild/mobile_physics.py": "df4446735fd324848d4187ebaff523b49c1c3a86dba063ce16f1d40c06661b6d",
+    "rebuild/mobile_rig.py": "56a49e1e5a3952a73c70b61ff4b1f82f7923cf5ffdfcd58fb9933c96dea5d67c",
+    "rebuild/mobile_scan.py": "fc8f5aaed0200bcd40e7465914873c6d1ab403d859a04f011b7b21fe7737606f",
+    "rebuild/mobile_scan_registration.py": "c1b8954dc4087f1d0ebe80cc9327291ed3b8752bb81fd82f1b22c06f57535787",
+    "rebuild/mobile_scan_refine.py": "2870dcfd2d406491d8a8be3d74529a2ad81311d1271280a05d5ea6922e79d0ec",
+    "rebuild/mobile_scan_sensor.py": "e84d4fcc3f8e00686b19a37094023e448285a8de255b5e299b08ca8a120dd8bf",
+    "rebuild/robot_camera.py": "f01dbf4fd68eaa30020f676b5043cbd8b91a44b43037fe8c3390bedbb47a451d",
+    "rebuild/mobile_config.json": "30e651e2432f37602509d45d97d2594158dbb218981b83b13a018936365defa7",
+    "rebuild/mobile_assets/sources.json": "5f04bf8bc7034d0694e6eb8adabbed0e2134f428319776beae481321bed185ab",
+    "rebuild/requirements.txt": "1df9ba991ca24e9dd2be55ab9d8db3f859338a9e96422e9ccad275c3d5eb58ba",
+    "research/industrial/p40-used.json": "7dafd5506d8db2c5f4b96a7d6894ec57165943cfa3a9c55fbe42dd8a1f418dc4",
+    "research/industrial/trial-p40-gst.json": "6054dfcb891daa7893d6247765df72115c2bf9e7c10a1ae6a257a7997d9f1083",
+    "research/industrial/p40_gst.py": "e1e7d57956076b427f083b1179427e7300f57f5bc24e529c059a38d9dc9f7b69",
+    "research/industrial/p40_gst_checks.py": "03d5743ce9af8ab4e8ae2b8bcf6fe289787f833216a2f1a83c26df33e1379e3b",
+    "research/industrial/check_p40_gst.py": "1d49da084b7041e2abbf2da8d8424139b9678532dea27b32cf75159a0b09b809",
+    "research/industrial/p40-gst.glb": "f85ad3e19e8170653ac3fd815cfe5550584519890dbe338164984e61bd73fdd1"
+  },
+  "fixed": {
+    "schema": 1,
+    "model": "Leica ScanStation P40",
+    "manufacturer_article": "827494",
+    "active": false,
+    "accessed": "2026-12-17",
+    "station_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "reserved_mobile_sensor_count": 4,
+    "live_mask": {
+      "type": "uint32",
+      "bit": "id - 1",
+      "valid": 130559,
+      "note": "Bit 9 always clear. Never read legacy dense16 ordinal masks as live masks."
+    },
+    "manufacturer_url": "https://leica-geosystems.com/products/laser-scanners/scanners/leica-scanstation-p40--p30",
+    "datasheet_url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2",
+    "manual_url": "https://www.ecomexico.net/media/files/20190105_129353d13683947.pdf#page=51",
+    "equipment_url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/equipment-lists/leica-scanstation-p50-p40-p30-equipment-list-v3-1-0.ashx?hash=868B85A47F9E71FEB5F9FB398E1F966D&sc_lang=en#page=6",
+    "used_kit_url": "https://www.hersch.shop/p/leica-scanstation-p40-gebraucht-wie-neu-ex-demo-1-jahr-leica-garantie",
+    "kit_eur": 27360,
+    "rental_url": "https://www.noartechnologies.com/rentals",
+    "used_usd_indicative": 32500,
+    "usd_source": "https://oventosystems.com/laser-scanners/leica-geosystems-scanstation-p40/",
+    "dimensions_m": [
+      0.238,
+      0.358,
+      0.395
+    ],
+    "dimension_order": "depth width height",
+    "mass_with_battery_kg": 13.05,
+    "optical_axis_m_above_instrument_reference": 0.25,
+    "dimension_source": "https://echosurveying.com/docs/Leica_ScanStation_P40_P30_Laser_Scanner_User_Manual.pdf#page=132",
+    "mount": {
+      "tripod": "GST120-9 667301",
+      "tribrach": "GDF323 777970",
+      "star": "GST4 332200",
+      "sources": {
+        "tripod": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/gst120-9-wooden-tripod/buy",
+        "star": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/leica-tripod-star-gst4/buy",
+        "tribrach": "https://shop.leica-geosystems.com/reality-capture/accessory/rtc/gdf323-tribrach-without-optical-plummet/buy"
+      },
+      "orientation": "upright",
+      "reference_height_m": 1.4,
+      "installed_eye_above_floor_m": 1.65,
+      "qualification": "Commercial pairing, geometric assumptions and seating tests only"
+    },
+    "range_m": [
+      0.4,
+      120.0
+    ],
+    "reflectance_assumed": 0.1,
+    "rated_reflectance_min_pct_at_120m": 8,
+    "fov_deg": {
+      "horizontal": 360,
+      "vertical": 290,
+      "elevation": [
+        -55,
+        90
+      ]
+    },
+    "geometry": "Field manual -55 to +90 elevation. Logical row count rounded to 32446. Azimuth k*2pi/80555 and elevation -55 deg + (j+0.5)*2pi/80555. Phase is assumed.",
+    "columns_per_turn": 80555,
+    "max_vertical_hz": 50,
+    "max_points_s": 1000000,
+    "profiles": {
+      "0.8mm-120m-normal": [
+        80555,
+        32446
+      ]
+    },
+    "profile_semantics": "Full native 0.8 mm at 10 m setting. 80555 points per 360 published. Logical elevations round(80555*145/360), not verified export padding. No preview, no upsampling, no interpolation, no resweep.",
+    "noise": {
+      "angular_sigma_arcsec": 8,
+      "range_sigma_m_10m": 0.0004,
+      "range_sigma_m_25m": 0.0004375,
+      "range_sigma_m_50m": 0.0005,
+      "range_accuracy_m": 0.0012,
+      "range_accuracy_ppm": 10,
+      "point_accuracy_m_50m": 0.003,
+      "point_accuracy_m_100m": 0.006,
+      "assumed_dropout_fraction": 0.02,
+      "interpretation": "10 and 50 m RMS from Leica. 25 m linear interpolation for simulation only. Dropout is the retained prior study assumption. Range accuracy specification is 1.2 mm + 10 ppm. Use correlated bias and independent scatter, do not add complete 3D accuracy again. Angle accuracy per axis 8 arcsec. Do not use FARO timing/scatter.",
+      "beam_diameter_upper_m_fwhm": 0.0035,
+      "beam_divergence_upper_rad_full_fwhm": 0.00023,
+      "systematic_model": "One normal variate per station scales 1.2 mm and 10 ppm together. Independent angular error per ray and independent distance scatter. No beam integration. Interpretation not experimentally calibrated."
+    },
+    "power": {
+      "battery": "GEB242 793975",
+      "count": 2,
+      "capacity_wh": 171.68,
+      "nominal_v": 14.8,
+      "each_ah": 5.8,
+      "charger": "GKL341 799187",
+      "charger_source": "https://www.manualslib.com/manual/4185024/Leica-Geosystems-Gkl341.html",
+      "typical_runtime_s": 19800,
+      "charge_upper_s_1_or_2": 14400,
+      "exact_charge_s": null,
+      "policy": "Operate on two full internal batteries, no tether, no in-run charging or swaps. Runtime cap 5.5 h at room temperature. GKL341 rating is a bound, not the scanner manual GKL311 cycle.",
+      "typical_w": 60,
+      "max_w": 95,
+      "typical_scan_wh": 54.1,
+      "peak_bound_wh": 85.65833333333333,
+      "source": "https://echosurveying.com/docs/Leica_ScanStation_P40_P30_Laser_Scanner_User_Manual.pdf#page=117"
+    },
+    "timing": {
+      "scan_duration_s": 3246,
+      "basis": "Leica manual p51, 120m Normal sensitivity 0.8 mm full dome estimate. Excludes startup and extra mission work. No imagery or second scan.",
+      "physical_grid_direction_count": 2613687530,
+      "all_stations_count": 41819000480,
+      "verified_full_clock": false,
+      "physical_wall_clock_required": "parallel scan + sequential startup, waits, transfer, estimation, route planning and mobile acquisition through final sample"
+    },
+    "restrictions": [
+      "Verify GKL341 charging cycle and regional lead, 290-degree firmware, calibration and used battery capacity, autonomous API and package quantity.",
+      "No approved tilted or inverted structure. Verify tripod footprint and plate heights, model fidelity and collisions independently."
+    ],
+    "original_status": "Commercially offered calibrated legacy kit. Proposed native simulation. No current production, fleet supply or installation approval claimed. Supersedes p40-review.json for used sourcing.",
+    "field_manual": "https://echosurveying.com/docs/Leica_ScanStation_P40_P30_Laser_Scanner_Field_Manual.pdf#page=112",
+    "quantity": 16,
+    "model_asset": "research/industrial/p40-gst.glb",
+    "notes": "active=false inherited from legacy procurement note. Current runner explicitly loads the named engineering trial. Audit file is not executable."
+  },
+  "mobile": {
+    "accessed": "2026-12-17",
+    "model": "Robotnik RB-KAIROS standard 100 kg Mecanum AMR, without arm",
+    "quantity": 1,
+    "price_usd": null,
+    "order": "https://robotnik.eu/contact/",
+    "industrial": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+    "datasheet_url": "https://drive.google.com/file/d/1unC8p9h4jd6x-llIV-CwiXCbUBmKoTZa/view",
+    "asset_sources": "mobile_assets/sources.json",
+    "status": "RFQ. Vendor Xacro reference rig. Exact sensor revisions in current shipment and any lift or inspection head are GAPs.",
+    "dimensions_m": [
+      0.978,
+      0.776,
+      0.69
+    ],
+    "vendor_mesh_envelope_m": [
+      0.76,
+      0.668,
+      0.697
+    ],
+    "mass_kg": 115,
+    "payload_kg": 100,
+    "speed_max_m_s": 1.5,
+    "hardware_acceleration_m_s2": null,
+    "test_only": {
+      "speed_m_s": 0.35,
+      "acceleration_m_s2": 0.2,
+      "yaw_rate_rad_s": 0.32,
+      "yaw_acceleration_rad_s2": 0.4,
+      "dt_s": 0.005,
+      "sense_hz": 10,
+      "initial_xy_sigma_m": 0.02,
+      "initial_yaw_sigma_deg": 0.3,
+      "encoder_scale_sigma": 0.002
+    },
+    "power": {
+      "pack": "48 V 58 Ah included, 12 V / 24 V / VBAT taps, current unknown",
+      "runtime_upper_s": 43200,
+      "charge_s": null,
+      "dock": "1 included 1200 W station, 543 x 359 x 435 mm. No separate price or automatic recharge simulated.",
+      "dock_url": "https://drive.google.com/file/d/12DL1HKmjo93Kxh8UMrMdPVqOdKA9DVV-/view",
+      "gap": "No measured load curve or charge time. Stop after one bounded check. Never assume a battery swap or infer SOC from the runtime ceiling.",
+      "pack_nominal_wh": 2784,
+      "ideal_1200W_empty_to_full_h": 2.32,
+      "caution": "Arithmetic assuming all 1200 W reaches cells. No measured charging time or SOC model. No in-run dock."
+    },
+    "bundled": "CPU i7, 5G, IMU, RGB-D, safety PLC and 2D safety LiDARs, charging station. Count commercial navigation package once provisionally. Confirm bundle and variant before BOM release.",
+    "sensors": [
+      {
+        "model": "RealSense D435 from Robotnik Xacro",
+        "quantity": 1,
+        "role": "Stationary stereo depth acquisition, proximity and measured map updates. Registration quality unverified.",
+        "datasheet_url": "https://www.realsenseai.com/product-family/430-series/",
+        "order": "https://store.realsenseai.com/buy-realsense-depth-camera-d435.html",
+        "standalone_reference_usd": 375,
+        "additional_cost_usd": null,
+        "cost_note": "Retail reference only. Confirm included RGB-D revision. Never add separately to platform RFQ.",
+        "range_m": [
+          0.3,
+          3.0
+        ],
+        "fov_deg": [
+          87,
+          58
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "sample_stride": 1,
+        "stopped_sample_stride": 1,
+        "acquisition": "All 1280 x 720 pixels at each settled pose. Navigation and scanner share one exposure.",
+        "sigma_floor_m": 0.003,
+        "sigma_ratio": 0.02,
+        "dropout": 0.03,
+        "noise": "Vendor accuracy <2% at 2 m. Test depth sigma 2% with 3 mm floor, 3% dropout. No measured stereo error model, no metrology claim.",
+        "product_url": "https://www.realsenseai.com/products/stereo-depth-camera-d435/",
+        "nominal_min_z_m_at_max_resolution": 0.28,
+        "physical_depth_grid": [
+          1280,
+          720
+        ],
+        "assumed_baseline_m": 0.05,
+        "display_camera_only": true,
+        "acquisition_policy": "Stop-only Z16, all pixels. No RGB registration. Approximate optical alignment and common errors."
+      },
+      {
+        "model": "SICK S300, reference S30B-2011GB order 1050193",
+        "quantity": 2,
+        "role": "navigation proximity only. Exact S300 variant in vendor model unspecified, not a validated safety channel.",
+        "datasheet_url": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf",
+        "order": "https://www.sick.com/1050193",
+        "order_table": "https://cdn.sick.com/media/docs/3/13/613/Operating_instructions_S300_Safety_laser_scanner_en_IM0017613.PDF#page=138",
+        "order_gap": "Sheet identifies the product route. Standalone stock, exact installed revision, plug and price unconfirmed. Treat as base RFQ.",
+        "response_time_s": 0.08,
+        "range_m": [
+          0.05,
+          8.0
+        ],
+        "protective_range_m": 2,
+        "fov_deg": [
+          270,
+          0
+        ],
+        "angular_resolution_deg": 0.5,
+        "simulated_fov_deg": 270,
+        "navigation_fov_deg": 240,
+        "distance_measuring_range_m": 30,
+        "mounting_mask": "All 541 directions acquired. Outer 15 degrees on each side excluded from navigation per Robotnik +/-2.1 rad mounting window.",
+        "sigma_floor_m": 0.03,
+        "sigma_ratio": 0,
+        "dropout": 0.02,
+        "noise": "Assumed 30 mm sigma and 2% dropout. Xacro near cutoff, restrict to 8 m warning field at 15% reflectance and +/-120 degrees within Xacro. No protective field certification.",
+        "measurement_source": "https://www.sick.com/media/docs/3/13/613/operating_instructions_s300_safety_laser_scanner_en_im0017613.pdf#page=126",
+        "measured_output": "RS-422 CMS",
+        "vendor_medium_range_limit_m": 2,
+        "systematic_mm": 20,
+        "combined_error_mm_by_sigma": [
+          28,
+          36,
+          44,
+          52,
+          60
+        ],
+        "acquired_rays": 541,
+        "control_hz": 10,
+        "caveat": "Vendor bounds through 2 m only. Runtime uses 30 mm independent sigma out to 8 m. 8 m warning field at 15% reflectivity is not a rated safety field. System plug separate for standalone purchases."
+      },
+      {
+        "model": "VectorNav VN-100 reference IMU",
+        "quantity": 1,
+        "role": "geometry only, exact variant GAP, no data used",
+        "datasheet_url": "https://www.vectornav.com/products/detail/vn-100",
+        "order": "https://www.vectornav.com/resources/detail/vn-100-purchasing-guide",
+        "product_brief": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2",
+        "fov": "not applicable, inertial",
+        "range_accel_g": 16,
+        "range_gyro_deg_s": 2000,
+        "max_imu_hz": 800,
+        "angular_resolution_deg": 0.001,
+        "gyro_noise_deg_s_sqrtHz": 0.0035,
+        "accel_noise_mg_sqrtHz": 0.14,
+        "used_for_estimation": false,
+        "caveat": "No simulated data or order variant established. Nominal family values do not add a measurement to the pipeline."
+      }
+    ],
+    "excluded": [
+      "myAGV",
+      "lift",
+      "arm",
+      "stabilizers",
+      "Zivid",
+      "S10"
+    ],
+    "wheel_encoder": {
+      "role": "built-in estimated odometry",
+      "channels": 4,
+      "control_hz": 10,
+      "angular_noise_model": "Per-wheel Gaussian scale error sigma 0.002. Native encoder quantization and slip model unverified.",
+      "resolution_ticks": null,
+      "commercial_product_additions": 0
+    }
+  }
+}

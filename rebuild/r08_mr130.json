@@ -1,0 +1,30 @@
+{
+  "model": "Zivid 2+ MR130", "sku": "ZVD2P-MR130", "profile": "mr130-r08-1",
+  "data_sheet": "https://www.zivid.com/hubfs/User%20guides%20and%20datasheets/Zivid%202%2B%20MR130%20Datasheet.pdf",
+  "coordinate_reference": "https://support.zivid.com/en/latest/camera/reference-articles/camera-coordinate-system.html",
+  "optics": "r08_mr130_optics.json",
+  "resolution": [2448,2048], "resolution_mm_at_focus": 0.32,
+  "fov_deg": [33.91,28.62], "range_m": [0.8,2.7], "focus_m": 1.3,
+  "projector": {"baseline_m":0.110,"inward_deg":4,"fov_deg":[39.12,28.70]},
+  "settings_reference": "Settings/Zivid_Two_Plus_MR130_ManufacturingSmallFeatures_60Hz.yml",
+  "settings_sha256":"236626c7316feb6b47e51f35b96bf1ba1f318124b929b233b8905013d9e98001",
+  "engine_reference":"stripe", "pixel":"all", "exposure_us":[8333,16667], "f_number":[5.66,4],
+  "brightness":[1.25,2.5],"gain":[1,1],"resampling":false,"repair":false,
+  "warmup_s":600, "settle_allowance_s":1, "capture_allowance_s":1.5,
+  "power":{"supply_V":24,"supply_A":5,"idle_W":15,"tdp_W":45,"peak_bound_W":120,"source":"external DC"},
+  "noise":{
+    "source":"Datasheet pp. 10–13. Approximate graph reading at 250 lux. Single-acquisition no-filter precision, no credit for HDR averaging.",
+    "z_m":[0.8,1.0,1.3,1.6,2.0,2.4,2.7],
+    "point_sigma_mm":[0.135,0.175,0.285,0.48,0.91,1.62,2.41],
+    "local_plane_mm":[0.19,0.235,0.43,0.75,1.36,2.18,2.93],
+    "focus_0_lux_point_mm":0.21, "focus_0_lux_local_plane_mm":0.30,
+    "focus_global_plane_mm":0.24,"focus_dimension_error_p70_pct":0.35
+  },
+  "engineering_assumptions":{
+    "surface":"diffuse, 250 lux, 15–30 C, warmed-up, no active projector interference",
+    "scale_sigma":0.0025,"spatial_correlation_px":8,"axial_bow_m":0.0002,
+    "mount_translation_sigma_m":0.0008,"mount_rotation_sigma_rad":0.0008,
+    "minimum_cosine":0.18, "base_dropout":0.02, "grazing_dropout":0.35,
+    "comment":"Stress parameters, not measured camera or mount tolerances. No actual photometric decoder. Invalid shadows and depth edges retained as holes. No generated repairs or interpolated depth."
+  }
+}
