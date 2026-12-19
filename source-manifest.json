@@ -2468,20 +2468,20 @@
     "sha256": "13fb93c88560f63f269e9161fe3656853c0c79afb66391085d639c916c5a1c0b"
   },
   "submission/bom.csv": {
-    "bytes": 6435,
-    "sha256": "5ffd25c758e0e7306fc74bfa20770030ef5e775552e762b98f2745dd7e48dd16"
+    "bytes": 7623,
+    "sha256": "df6d7bef72f850f953e320cf80b127af5551d32308347709bf95aef2a98d422f"
   },
   "submission/build_bom.py": {
-    "bytes": 8625,
-    "sha256": "88594c5c644c5e1d2aecd4d4046e2fb1a4f251447d65926de6f29e1453664b46"
+    "bytes": 14113,
+    "sha256": "32921e7945fe5723db576f25900a5e95f2fba866b0e7d2bfbc03416306419730"
   },
   "submission/CHECKLIST.md": {
-    "bytes": 9690,
-    "sha256": "b70400135d8d77cbc79578229a8da23b2c71189784a454195d116efab5e8e385"
+    "bytes": 10302,
+    "sha256": "f2b45303ea1b43dce1b3040651375318f4b6e1e8caa8d1b8262b5ab066cf141b"
   },
   "submission/DELIVERY-STATUS.md": {
-    "bytes": 7210,
-    "sha256": "98155e5641242215ef4f125d55b481e7396b3adf3a29b3b0015bf8884998d58f"
+    "bytes": 8213,
+    "sha256": "98f065d412b5d1b676e2ab6bbba58676eed57ea34985609304529246b667b0ad"
   },
   "submission/FINAL-RUN-RECEIPT.md": {
     "bytes": 4032,
@@ -2492,8 +2492,8 @@
     "sha256": "30bfc5d7f9c8a6f7229bfbb07c3504b0f7b337d2230e21e31e4f5c916b10bdb3"
   },
   "submission/Gray-Matter-BOM.pdf": {
-    "bytes": 23134,
-    "sha256": "0deb275deef0755b23a4952b02a33b158783dc2e9359c2cafb3d77386e40b612"
+    "bytes": 20557,
+    "sha256": "828bbf36e6e6f3fb48e7799e45765dba64da3d2d672e13236c622a086b9ddf81"
   },
   "submission/organizer-input-hashes.json": {
     "bytes": 270,
@@ -2520,8 +2520,8 @@
     "sha256": "ccac7790f4835c6866cc478b0aa267446841444ef1a08bbfd8ab5a9c19b4e34d"
   },
   "submission/system-writeup.md": {
-    "bytes": 4092,
-    "sha256": "1c6b72da67fc0770f21d2ca2c122736f6acb96023638959930e096d30d06df21"
+    "bytes": 3813,
+    "sha256": "b047edd34697c2f87e3335e763da88bb96b7e5062ceecd6d8504c200ebb76302"
   },
   "tools/bottom-ply.mjs": {
     "bytes": 2098,
@@ -2634,5 +2634,9 @@
   "vite.config.js": {
     "bytes": 2146,
     "sha256": "061a77669530cc0b21a9b110da8005d2f4f6dcfea2c232350b1d8b40d9926e58"
+  },
+  "submission/PRICE-AND-RELEASE-NOTE.md": {
+    "bytes": 6976,
+    "sha256": "cccdc814b9af341ce755cc67d5babee27645ced9f301fac898393a3de05fc1b0"
   }
 }

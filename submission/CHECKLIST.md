@@ -1,3 +1,8 @@
+# Current checklist update — 18 December 2026
+
+See [price evidence and remaining technical gaps](PRICE-AND-RELEASE-NOTE.md), [revised three-page BOM](Gray-Matter-BOM.pdf) and [current delivery status](DELIVERY-STATUS.md). The public source and judge website have been delivered, but the new uploaded job has not completed its stitched PLY. The independently assessed best staged aggregate does not establish the fresh autonomous condition. Full installed pricing remains unknown despite a $621,987 sourced planning subtotal.
+
+The original freeze checklist follows, with its historical prepublication statuses.
 # Submission checklist
 
 **Final freeze:** the existing source and hardware are frozen by Amogh's decision. Statuses reflect local inspection on 2026-12-18, including the [final R15 assessment](FINAL-RUN-RECEIPT.md). OPEN is unresolved; PARTIAL means there is supporting evidence but acceptance has not been established. Mandatory delivery gaps remain disclosed in the final package.
