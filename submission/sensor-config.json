@@ -1,0 +1,441 @@
+{
+  "schema": "gray-matter.submission.sensor-evidence.v1",
+  "date": "2026-12-18",
+  "status": "REVIEWED_EVIDENCE_INDEX_WITH_EXPLICIT_GAPS_NOT_RUNTIME_CONFIGURATION",
+  "scope": "Frozen powered S04 engineering simulation and current fresh R11 upload; R15 best result aggregates separate calibrated launches. Effective runtime files are authoritative. Null means unresolved; engineering values are not certified hardware ratings.",
+  "hardware_inventory_source": "rebuild/r08_inventory.json",
+  "layout": {
+    "name": "s04",
+    "station_ids": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "station_4_xyz_m": [
+      -4,
+      27.2,
+      1.65
+    ],
+    "source": "research/industrial/release11/powered-scene.md",
+    "physical_layout_sha256": "997ed1c7ba94780c20cd9a86ced6c0fba722871f2b759994bb3422509999d533",
+    "receipt_note": "Original R11 interrupted run; see FINAL-RUN-RECEIPT.md. No terminal fresh hosted result yet."
+  },
+  "perception_product_count_conservative": 20,
+  "sensors": [
+    {
+      "model": "Leica ScanStation P40",
+      "article": "827494",
+      "quantity": 15,
+      "role": "fixed native surface scanning",
+      "fov_deg_horizontal_vertical": [
+        360,
+        290
+      ],
+      "range_m": [
+        0.4,
+        120
+      ],
+      "logical_native_resolution_columns_rows": [
+        80555,
+        32446
+      ],
+      "noise": "8 arcsec; range scatter 0.4/0.5 mm RMS at 10/50 m; correlated 1.2 mm + 10 ppm accuracy term; 2% assumed dropout. Grid phase and vertical rows inferred.",
+      "datasheet_url": "https://leica-geosystems.com/-/media/files/leicageosystems/products/datasheets/leica_scanstation_p30-p40_heritage_ds.ashx?hash=DAD03F71F4B90B2DA38CAF10B6B222AE&sc_lang=en#page=2",
+      "effective_config_sources": [
+        "research/industrial/p40-used.json",
+        "rebuild/r08_p40_strict.py",
+        "rebuild/r11_powered_scene.py",
+        "rebuild/r11_power.py"
+      ],
+      "gaps": [
+        "NOT VERIFIED: Real native grid seam and narrow-window timing/control",
+        "NOT VERIFIED: Installed calibration and physical duty endurance"
+      ],
+      "active": true
+    },
+    {
+      "model": "SICK S300",
+      "reference_article": "S30B-2011GB 1050193",
+      "quantity": 2,
+      "role": "base navigation and clearance measurements",
+      "fov_deg_horizontal_vertical": [
+        270,
+        0
+      ],
+      "reference_navigation_fov_deg": 240,
+      "angular_resolution_deg": 0.5,
+      "reference_full_directions": 541,
+      "range_m": [
+        0.05,
+        8
+      ],
+      "noise": "Engineering assumption: 30 mm independent Gaussian range sigma and 2% dropout; runtime clips to 0.05–8 m and 240-degree navigation window after casting 541 directions over 270 degrees.",
+      "datasheet_url": "https://www.sick.com/media/pdf/5/45/845/dataSheet_S30B-2011GB_1050193_en.pdf#page=2",
+      "effective_config_sources": [
+        "rebuild/r08_inventory.json",
+        "rebuild/r08_nav.py",
+        "rebuild/mobile_config.json",
+        "rebuild/mobile_physics.py",
+        "rebuild/r08_drive.py"
+      ],
+      "gaps": [
+        "NOT VERIFIED: Exact installed S300 submodel and actual calibrated noise",
+        "NOT VERIFIED: Physical protective-field validation"
+      ],
+      "active": true,
+      "runtime_navigation": {
+        "simulated_fov_deg": 270,
+        "navigation_fov_deg": 240,
+        "angular_resolution_deg": 0.5,
+        "range_m": [
+          0.05,
+          8.0
+        ],
+        "distance_measuring_range_m": 30,
+        "protective_range_m": 2,
+        "sigma_floor_m": 0.03,
+        "sigma_ratio": 0,
+        "dropout": 0.02,
+        "response_time_s": 0.08,
+        "mounting_mask": "All 541 directions acquired. Outer 15 degrees on each side excluded from navigation per Robotnik +/-2.1 rad mounting window."
+      },
+      "native_directions_per_scanner": 541
+    },
+    {
+      "model": "Intel RealSense D435 (Robotnik Plus Xacro reference)",
+      "quantity": 1,
+      "role": "Reference housing and POV only; no separate object-depth measurement stream",
+      "fov_deg_horizontal_vertical": [
+        87,
+        58
+      ],
+      "resolution_px": [
+        1280,
+        720
+      ],
+      "range_m": null,
+      "noise": null,
+      "datasheet_url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+      "effective_config_sources": [
+        "rebuild/r08_inventory.json"
+      ],
+      "gaps": [
+        "NOT VERIFIED: Delivered revision; applicable real range/noise parameters if sensing is active"
+      ],
+      "active": false
+    },
+    {
+      "model": "VectorNav VN-100 Rugged (Robotnik Plus Xacro reference)",
+      "quantity": 1,
+      "role": "Inertial housing reference; no optical measurement",
+      "fov_deg": null,
+      "range": null,
+      "resolution": null,
+      "noise": null,
+      "datasheet_url": "https://www.vectornav.com/docs/default-source/product-brief/vn-100-product-brief.pdf#page=2",
+      "effective_config_sources": [
+        "rebuild/r08_inventory.json"
+      ],
+      "gaps": [
+        "NOT VERIFIED: Exact delivered IMU revision and effective sensing duties/parameters if active"
+      ],
+      "active": false
+    },
+    {
+      "model": "Zivid 2+ MR130",
+      "article": "ZVD2P-MR130",
+      "quantity": 1,
+      "role": "stationary native wrist inspection capture",
+      "resolution_px": [
+        2448,
+        2048
+      ],
+      "range_m": [
+        0.8,
+        2.7
+      ],
+      "focus_m": 1.3,
+      "fov_deg_imager": [
+        33.91,
+        28.62
+      ],
+      "fov_deg_projector": [
+        39.12,
+        28.7
+      ],
+      "noise": {
+        "distance_m": [
+          0.8,
+          1,
+          1.3,
+          1.6,
+          2,
+          2.4,
+          2.7
+        ],
+        "point_sigma_mm": [
+          0.135,
+          0.175,
+          0.285,
+          0.48,
+          0.91,
+          1.62,
+          2.41
+        ],
+        "local_plane_mm": [
+          0.19,
+          0.235,
+          0.43,
+          0.75,
+          1.36,
+          2.18,
+          2.93
+        ],
+        "basis": "Approximate datasheet graph reading at 250 lux; full engineering assumptions and optical response in r08_mr130.json"
+      },
+      "datasheet_url": "https://www.zivid.com/hubfs/User%20guides%20and%20datasheets/Zivid%202%2B%20MR130%20Datasheet.pdf",
+      "effective_config_sources": [
+        "rebuild/r08_mr130.json",
+        "rebuild/r08_mr130_optics.json",
+        "rebuild/r08_wrist_mjwarp.py",
+        "research/industrial/release11/wrist-power-evidence.json"
+      ],
+      "gaps": [
+        "NOT VERIFIED: Actual installed optics/calibration and external power/harness qualification"
+      ],
+      "active": true,
+      "effective_profile": {
+        "model": "Zivid 2+ MR130",
+        "sku": "ZVD2P-MR130",
+        "profile": "mr130-r08-1",
+        "data_sheet": "https://www.zivid.com/hubfs/User%20guides%20and%20datasheets/Zivid%202%2B%20MR130%20Datasheet.pdf",
+        "coordinate_reference": "https://support.zivid.com/en/latest/camera/reference-articles/camera-coordinate-system.html",
+        "optics": "r08_mr130_optics.json",
+        "resolution": [
+          2448,
+          2048
+        ],
+        "resolution_mm_at_focus": 0.32,
+        "fov_deg": [
+          33.91,
+          28.62
+        ],
+        "range_m": [
+          0.8,
+          2.7
+        ],
+        "focus_m": 1.3,
+        "projector": {
+          "baseline_m": 0.11,
+          "inward_deg": 4,
+          "fov_deg": [
+            39.12,
+            28.7
+          ]
+        },
+        "settings_reference": "Settings/Zivid_Two_Plus_MR130_ManufacturingSmallFeatures_60Hz.yml",
+        "settings_sha256": "236626c7316feb6b47e51f35b96bf1ba1f318124b929b233b8905013d9e98001",
+        "engine_reference": "stripe",
+        "pixel": "all",
+        "exposure_us": [
+          8333,
+          16667
+        ],
+        "f_number": [
+          5.66,
+          4
+        ],
+        "brightness": [
+          1.25,
+          2.5
+        ],
+        "gain": [
+          1,
+          1
+        ],
+        "resampling": false,
+        "repair": false,
+        "warmup_s": 600,
+        "settle_allowance_s": 1,
+        "capture_allowance_s": 1.5,
+        "power": {
+          "supply_V": 24,
+          "supply_A": 5,
+          "idle_W": 15,
+          "tdp_W": 45,
+          "peak_bound_W": 120,
+          "source": "external DC"
+        },
+        "noise": {
+          "source": "Datasheet pp. 10–13. Approximate graph reading at 250 lux. Single-acquisition no-filter precision, no credit for HDR averaging.",
+          "z_m": [
+            0.8,
+            1.0,
+            1.3,
+            1.6,
+            2.0,
+            2.4,
+            2.7
+          ],
+          "point_sigma_mm": [
+            0.135,
+            0.175,
+            0.285,
+            0.48,
+            0.91,
+            1.62,
+            2.41
+          ],
+          "local_plane_mm": [
+            0.19,
+            0.235,
+            0.43,
+            0.75,
+            1.36,
+            2.18,
+            2.93
+          ],
+          "focus_0_lux_point_mm": 0.21,
+          "focus_0_lux_local_plane_mm": 0.3,
+          "focus_global_plane_mm": 0.24,
+          "focus_dimension_error_p70_pct": 0.35
+        },
+        "engineering_assumptions": {
+          "surface": "diffuse, 250 lux, 15–30 C, warmed-up, no active projector interference",
+          "scale_sigma": 0.0025,
+          "spatial_correlation_px": 8,
+          "axial_bow_m": 0.0002,
+          "mount_translation_sigma_m": 0.0008,
+          "mount_rotation_sigma_rad": 0.0008,
+          "minimum_cosine": 0.18,
+          "base_dropout": 0.02,
+          "grazing_dropout": 0.35,
+          "comment": "Stress parameters, not measured camera or mount tolerances. No actual photometric decoder. Invalid shadows and depth edges retained as holes. No generated repairs or interpolated depth."
+        }
+      }
+    }
+  ],
+  "power_evidence": [
+    "research/industrial/release09/p40-extended-power.json",
+    "rebuild/r11_power.py",
+    "rebuild/r11_mobile_energy.py",
+    "research/industrial/release11/wrist-power-evidence.json"
+  ],
+  "robot_evidence": [
+    "rebuild/r08_inventory.json",
+    "research/industrial/release08/robot.md"
+  ],
+  "unresolved": [
+    "NOT VERIFIED: Exact commissioned commercial variants and integration",
+    "NOT VERIFIED: P40 native phase, physical energy and narrow-window timing",
+    "NOT VERIFIED: Physical base and arm calibrated motion/acceleration",
+    "NOT VERIFIED: Loaded battery/charging and MR130 mobile electrical supply",
+    "NOT VERIFIED: Independent clean fresh end-to-end run; legacy FARO config not active"
+  ],
+  "active_perception_product_count": 18,
+  "inactive_factory_reference_count": 2,
+  "platform": {
+    "manufacturer": "Robotnik",
+    "model": "RB-KAIROS+",
+    "variant": "Standard 100 kg Mecanum, Safety Pack 360, UR12e OEM DC",
+    "factory_order_code": null,
+    "base_speed_max_m_s": 1.5,
+    "base_acceleration_rating_m_s2": null,
+    "base_link_T_arm_base_xyz_m": [
+      0,
+      0,
+      0.56162
+    ],
+    "product": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+    "order": "https://robotnik.eu/contact/",
+    "engineering_motion_limits": {
+      "speed_m_s": 0.24,
+      "acceleration_m_s2": 0.12,
+      "yaw_rate_rad_s": 0.24,
+      "yaw_acceleration_rad_s2": 0.2,
+      "control_tick_s": 0.1,
+      "source": "rebuild/r08_motion.py"
+    }
+  },
+  "arm": {
+    "model": "Universal Robots UR12e",
+    "joints": 6,
+    "reach_m": 1.3,
+    "payload_max_kg": 12.5,
+    "peak_rates_deg_s": [
+      120,
+      120,
+      180,
+      180,
+      180,
+      180
+    ],
+    "simulation_abs_limits_deg": [
+      360,
+      360,
+      160,
+      360,
+      360,
+      360
+    ],
+    "catalogue_repeatability_m": 5e-05,
+    "rated_acceleration_rad_s2": null,
+    "datasheet": "https://www.universal-robots.com/manuals/EN/HTML/SW10_15/Content/prod-usr-man/complianceUR12e/H_g5_sections/appendix_g5/tech_spec_UR12e.htm",
+    "engineering_motion_limits": {
+      "command_rad_s": 1.05,
+      "command_acceleration_rad_s2": 1.4,
+      "final_joint_limit_deg": 89,
+      "source": "rebuild/r08_robot.py"
+    },
+    "mount_calibrated": false
+  },
+  "power_engineering": {
+    "P40": {
+      "external_catalogue_wh": 248.64,
+      "usable_fraction": 0.8,
+      "reserve_fraction_of_usable": 0.05,
+      "available_above_reserve_wh": 188.9664,
+      "nominal_w": 60,
+      "max_w": 95,
+      "typical_offboard_charge_s": 12600,
+      "charge_cutoff_s": 21600,
+      "charge_credit_wh": 0,
+      "physical_dispatch": false,
+      "source": "rebuild/r11_power.py"
+    },
+    "rover": {
+      "catalogue_voltage_v": 48,
+      "catalogue_capacity_ah": 58,
+      "rated_loaded_endurance_s": null,
+      "verified_charge_time_s": null,
+      "source": "rebuild/r08_inventory.json"
+    },
+    "MR130": {
+      "supply_V": 24,
+      "supply_A": 5,
+      "idle_W": 15,
+      "tdp_W": 45,
+      "peak_bound_W": 120,
+      "source": "external DC",
+      "validated_mobile_supply": false
+    }
+  },
+  "verification_labels": {
+    "manufacturer_fields": "DOCUMENTED SPECIFICATION",
+    "engineering_parameters": "ESTIMATE",
+    "gaps_and_null_values": "NOT VERIFIED",
+    "active_inventory": "VERIFIED modeled devices; physical installation NOT VERIFIED"
+  }
+}

@@ -1,5 +1,8 @@
 # Hangar Scan Challenge submission workspace
 
+> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open verification gaps are explicitly labeled **NOT VERIFIED** in the current guide.
+
+
 **Status as of 2026-12-18. Final implementation freeze; local submission candidate prepared with known gaps and delivery approvals outstanding.**
 
 The organizer requires six deliverables within 48 hours of first sign-in. The frozen candidate uses the powered 15-head S04 arrangement (15 P40s, Robotnik RB-KAIROS+ with UR12e, four conservatively reserved base perception products, and one Zivid MR130). The R15 work is a rover-only continuation of that arrangement. The local final engineering candidate is frozen; no reviewer-accessible GitHub URL or reachable 120-hour simulation URL is recorded in this workspace.

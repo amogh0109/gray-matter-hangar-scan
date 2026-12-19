@@ -1,5 +1,8 @@
 # Price evidence and current submission scope — 18 December 2026 (Central)
 
+> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open verification gaps are explicitly labeled **NOT VERIFIED** in the current guide.
+
+
 The three-page [BOM PDF](Gray-Matter-BOM.pdf) uses sourced planning estimates for actual modeled products and separates missing costs. Exact vendor quotes were not available. All published price and product pages below were checked on 18 December 2026 local time.
 
 ## Additional price evidence
