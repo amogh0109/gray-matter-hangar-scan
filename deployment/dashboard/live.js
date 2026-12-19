@@ -216,23 +216,34 @@ function render(data) {
   select(selected);
   byId('scan-count').textContent = data.captures.length + ' / 30';
   byId('rows').textContent = number(data.native_rows);
-  byId('sample-count').textContent = number(sampleRows);
+  byId('sample-count').textContent = sampleRows ? number(sampleRows) : data.captures.length ? 'Loading…' : '0';
   byId('status-badge').textContent = data.status.charAt(0).toUpperCase() + data.status.slice(1);
   byId('status-badge').style.color = data.phase === 'stopped' ? 'var(--red)' : '';
-  const messages = {preparing:'Preparing the 3D scanning environment.',survey1:'The fixed scanners are capturing the object from different angles.',
+  const messages = {queued:'Your scan is waiting for the previous job to finish. Save your job link to check back later.',preparing:'Preparing the 3D scanning environment.',survey1:'The fixed scanners are capturing the object from different angles.',
     survey2:'The fixed scanners are repeating their scan.',adaptive:'The system is scanning areas that need more detail.',
     rover:'The rover is scanning areas that need a closer look.',complete:'The complete scan is ready to explore and download.'};
   byId('status-message').textContent = messages[data.phase] || data.message;
   const stageIndex = stages.indexOf(data.phase);
-  byId('phase-tag').textContent = stageIndex < 0 ? 'Stopped' : labels[stageIndex];
+  byId('phase-tag').textContent = data.phase === 'queued' ? 'Waiting' : stageIndex < 0 ? 'Stopped' : labels[stageIndex];
+  const progress = byId('phase-progress');
+  if (data.follow_up && data.phase==='adaptive') {
+    progress.textContent = 'Checking possible follow-up locations · '+number(data.follow_up.checked)+' of '+number(data.follow_up.total);
+    progress.hidden = false;
+  } else if (data.phase==='queued') {
+    progress.textContent = 'Scans run one at a time. Your job will start automatically.';
+    progress.hidden = false;
+  } else progress.hidden = true;
   document.querySelectorAll('#timeline li').forEach((item, i) => {
     item.classList.toggle('done', i < stageIndex || data.phase === 'complete');
     item.classList.toggle('active', i === stageIndex);
-    item.classList.toggle('stopped', stageIndex < 0);
+    item.classList.toggle('stopped', data.phase === 'stopped');
   });
   byId('log').textContent = data.recent.join('\n') || 'No progress messages yet.';
   if (data.status === 'complete' && data.summary) {
-    for (const id of ['replay', 'ply', 'report', 'motion']) byId(id).setAttribute('aria-disabled', 'false');
+    for (const id of ['replay', 'ply', 'report', 'motion']) {
+      byId(id).setAttribute('aria-disabled', 'false');
+      byId(id).removeAttribute('tabindex');
+    }
     byId('out-note').textContent = data.summary.points ? number(data.summary.points) + ' points in the complete scan' : 'Complete scan available';
   } else if (data.phase === 'stopped') {
     byId('out-note').textContent = 'The scan stopped before its final file was saved.';
@@ -276,3 +287,9 @@ for (const [id, getGroup] of [['points', () => pointsGroup], ['fixture', () => s
 }
 refresh();
 connectRover(graphics ? scene : null, controls, camera, pointsGroup);
+for (const id of ['replay','ply','report','motion']) {
+  const link=byId(id);
+  link.addEventListener('click',event=>{
+    if(link.getAttribute('aria-disabled')==='true') event.preventDefault();
+  });
+}

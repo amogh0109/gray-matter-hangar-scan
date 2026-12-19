@@ -82,7 +82,9 @@ class VisualState:
             pass
         mission = read(job / "motion/mission-result.json")
         summary = read(job / "summary.json")
-        if record["status"] == "complete" and summary:
+        if record["status"] == "queued":
+            phase = "queued"
+        elif record["status"] == "complete" and summary:
             phase = "complete"
         elif record["status"] in ("failed", "interrupted"):
             phase = "stopped"
@@ -96,9 +98,16 @@ class VisualState:
             phase = "survey1"
         else:
             phase = "preparing"
+        follow_up = None
+        if phase == "adaptive":
+            for line in reversed(progress_lines):
+                if match := re.search(r"R11 native confirmed anchors (\d+)/(\d+); candidates (\d+)",line):
+                    follow_up = {"checked": int(match[1]), "total": int(match[2])}
+                    break
         return {"status": record["status"], "message": record["message"], "phase": phase,
                 "stations": self.stations, "captures": captured, "native_rows": sum(c["points"] for c in captured),
-                "recent": progress_lines, "summary": {k: summary[k] for k in ("points", "merged_bytes", "merged_sha256") if k in summary} if summary else None,
+                "recent": progress_lines, "follow_up": follow_up,
+                "summary": {k: summary[k] for k in ("points", "merged_bytes", "merged_sha256") if k in summary} if summary else None,
                 "motion_events": mission.get("motion_events") if mission else None,
                 "sample_mode": "display-only native measurement subset"}
 

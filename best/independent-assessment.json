@@ -1,0 +1,105 @@
+{
+  "scope": "Independent staged whole-object union including all previous accepted measurements",
+  "fixed": {
+    "samples": 1000000,
+    "seed": 42,
+    "mesh_area_m2": 2128.4951004078666,
+    "coverage": {
+      "3mm": {
+        "hits": 970232,
+        "percent": 97.0232,
+        "wilson_95_percent": [
+          96.98971000451026,
+          97.05632872150474
+        ]
+      },
+      "100mm": {
+        "hits": 998939,
+        "percent": 99.8939,
+        "wilson_95_percent": [
+          99.8873246677053,
+          99.90009200304276
+        ]
+      }
+    },
+    "points": {
+      "total": 1596693679,
+      "accepted": 1596693419,
+      "dropped": 260,
+      "cutoff_mm": 100.0,
+      "rms_point_to_mesh_mm": 0.9648096249675662
+    }
+  },
+  "prior": {
+    "samples": 1000000,
+    "seed": 42,
+    "mesh_area_m2": 2128.4951004078666,
+    "coverage": {
+      "3mm": {
+        "hits": 972242,
+        "percent": 97.2242,
+        "wilson_95_percent": [
+          97.19182010684656,
+          97.25621707490794
+        ]
+      },
+      "100mm": {
+        "hits": 999094,
+        "percent": 99.9094,
+        "wilson_95_percent": [
+          99.90330838520383,
+          99.91510816645946
+        ]
+      }
+    },
+    "points": {
+      "total": 1796233454,
+      "accepted": 1796233194,
+      "dropped": 260,
+      "cutoff_mm": 100.0,
+      "rms_point_to_mesh_mm": 0.9313284141636561
+    }
+  },
+  "merged": {
+    "samples": 1000000,
+    "seed": 42,
+    "mesh_area_m2": 2128.4951004078666,
+    "coverage": {
+      "3mm": {
+        "hits": 972242,
+        "percent": 97.2242,
+        "wilson_95_percent": [
+          97.19182010684656,
+          97.25621707490794
+        ]
+      },
+      "100mm": {
+        "hits": 999094,
+        "percent": 99.9094,
+        "wilson_95_percent": [
+          99.90330838520383,
+          99.91510816645946
+        ]
+      }
+    },
+    "points": {
+      "total": 1796233454,
+      "accepted": 1796233194,
+      "dropped": 260,
+      "cutoff_mm": 100.0,
+      "rms_point_to_mesh_mm": 0.9313284141636561
+    }
+  },
+  "sample_sha256": "e3fb185c83a3c90452ee65d8caf7263c0eb44e131d1e7842c64f3ce8123131fe",
+  "reference_sha256": "cb5801c67d1f62e6613a1ff15d5ea2f5dca1973844ff40ac70bd8271c1eb5711",
+  "prior_receipt_sha256": "ed1a90fe662c2db130599de041d8f61058c17053c570f159c74e2b7cd5803d64",
+  "new_fusion_sha256": "86594e0baa5b6e0a50f0ed972f77bfc4a6c9d5946fbdeb65cf5fe2d84926fe36",
+  "new_mobile_sha256": "747d44b4682c94b3267fcff039b651d2daf855a92071291e109e4afb5180e830",
+  "marginal_percentage_points": {
+    "3mm": 0.0,
+    "100mm": 0.0
+  },
+  "continuation_manifest_sha256": "c9ee3e65e9bf61d3856a68a61104f58c3279db06819526fe46974d66dc61d623",
+  "run": "E:\\GrayMatter-runs\\r15-final-20261218-1758",
+  "time": "2026-12-18T18:04:20.794329-06:00"
+}
