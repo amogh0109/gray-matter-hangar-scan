@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Gray Matter | Best measured scan</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">GM</span>Gray Matter | Scan Lab</a>
+    <nav><a href="../">New scan</a><a href="https://github.com/amogh0109/gray-matter-hangar-scan">Source code</a></nav>
+  </header>
+  <main>
+    <header class="heading"><div><p class="eyebrow">Verified result · December 18, 2026</p><h1>Best measured scan</h1><p>R15 final staged aggregate · Independent whole-object assessment</p></div><span class="badge">✓ Output sealed</span></header>
+    <section class="metrics" aria-label="Verified scan metrics">
+      <div class="metric main-metric"><small>Surface coverage within 3 mm</small><strong id="primary">—</strong><div class="meter"><div id="bar"></div></div><span>Organizer coverage threshold</span></div>
+      <div class="metric"><small>Within 100 mm</small><strong id="secondary">—</strong><span>Diagnostic coverage</span></div>
+      <div class="metric"><small>Registered XYZ rows</small><strong id="rows">—</strong><span>Sealed aggregate PLY</span></div>
+      <div class="metric"><small>Filtered point-to-mesh RMS</small><strong id="rms">—</strong><span>Millimetres · 100 mm cutoff</span></div>
+    </section>
+    <div class="layout">
+      <section class="card visual">
+        <div class="card-head"><h2>Registered point cloud</h2><span id="sample-label">Loading measured preview…</span></div>
+        <div id="viewport" class="viewport"><div class="hud">Drag to orbit · Scroll to zoom · Right-drag to pan</div><div class="legend"><span class="key fixed">Fixed P40</span><span class="key wrist">MR130 wrist</span></div></div>
+        <div class="controls">
+          <div class="views"><button data-view="perspective" aria-pressed="true">Perspective</button><button data-view="top" aria-pressed="false">Top</button><button data-view="side" aria-pressed="false">Side</button></div>
+          <div class="layers"><button id="fixed" aria-pressed="true">Fixed scans</button><button id="wrist" aria-pressed="true">Wrist scans</button></div>
+          <label class="size">Point size <input id="point-size" type="range" min="1" max="4" step=".25" value="1.5"></label>
+        </div>
+        <p class="caption" id="preview-note">The interactive preview uses measured XYZ from the archived aggregate. Metrics refer to the full independent assessment.</p>
+      </section>
+      <aside>
+        <section class="card"><div class="card-head"><h2>Acquisition evidence</h2></div>
+          <dl class="facts">
+            <div><dt>Fixed native rows</dt><dd id="fixed-rows">—</dd></div>
+            <div><dt>Registered wrist rows</dt><dd id="wrist-rows">—</dd></div>
+            <div><dt>Surface test samples</dt><dd id="assessment-count">—</dd></div>
+            <div><dt>3 mm confidence interval (95%)</dt><dd id="interval">—</dd></div>
+            <div><dt>Full binary PLY</dt><dd id="file-size">—</dd></div>
+          </dl>
+        </section>
+        <section class="card"><div class="card-head"><h2>Evidence and downloads</h2></div><div class="links">
+          <a class="primary" href="preview.ply" download>Download measured preview PLY <span id="preview-count"></span></a>
+          <a href="result.json" download>Metrics and full PLY digest</a>
+          <a href="https://github.com/amogh0109/gray-matter-hangar-scan/blob/main/analysis/history/20261218-180420-794329-r15-next-continuation.json">Independent assessment receipt ↗</a>
+          <a href="https://github.com/amogh0109/gray-matter-hangar-scan/blob/main/submission/FINAL-RUN-RECEIPT.md">Run provenance ↗</a>
+        </div></section>
+        <section class="scope"><h2>Run scope</h2><p>The best scan is the completed R15 staged union of R11 fixed measurements and accepted wrist captures across separately calibrated R11–R15 launches. The final continuation added zero accepted rows. The fresh end-to-end autonomous condition remains unmet for this staged result.</p><p>The separate interrupted R11 fresh run measured 97.1299% within 3 mm. This showcase uses only the archived R15 aggregate and is available independently of current GPU jobs.</p></section>
+      </aside>
+    </div>
+    <p class="foot">Full aggregate SHA-256 <code id="digest">—</code></p>
+  </main>
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>

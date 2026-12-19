@@ -1,0 +1,44 @@
+{
+  "title": "R15 final staged aggregate",
+  "date": "2026-12-18T18:04:20.794329-06:00",
+  "assessment": {
+    "samples": 1000000,
+    "seed": 42,
+    "mesh_area_m2": 2128.4951004078666,
+    "coverage": {
+      "3mm": {
+        "hits": 972242,
+        "percent": 97.2242,
+        "wilson_95_percent": [
+          97.19182010684656,
+          97.25621707490794
+        ]
+      },
+      "100mm": {
+        "hits": 999094,
+        "percent": 99.9094,
+        "wilson_95_percent": [
+          99.90330838520383,
+          99.91510816645946
+        ]
+      }
+    },
+    "points": {
+      "total": 1796233454,
+      "accepted": 1796233194,
+      "dropped": 260,
+      "cutoff_mm": 100.0,
+      "rms_point_to_mesh_mm": 0.9313284141636561
+    }
+  },
+  "full_ply_bytes": 21554801592,
+  "full_ply_sha256": "3be4cb3c667ff59bb47a9e678c14e6521a571d73f852b34338fe91f78c22dbe0",
+  "assessment_sha256": "87982d5abd0c4e6abcdc40763142335781e5f91f3413a031b7a147e1eb6f2765",
+  "source_manifest_sha256": "c9ee3e65e9bf61d3856a68a61104f58c3279db06819526fe46974d66dc61d623",
+  "fixed_rows": 1596693679,
+  "wrist_rows": 199539775,
+  "preview_fixed": 409600,
+  "preview_wrist": 204800,
+  "preview_sha256": "e27b8f4379695ceda5a77158358faefabef00aaa41c2398067bc344200f76e24",
+  "preview_method": "Seed 1518; sampled native XYZ windows within disjoint row intervals of the sealed PLY separately for fixed and wrist streams. Display only."
+}
