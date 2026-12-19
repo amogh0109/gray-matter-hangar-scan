@@ -14,7 +14,7 @@ import sys
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 
 import numpy as np
 
@@ -43,6 +43,8 @@ class VisualState:
         self.lock = threading.Lock()
         from rover_display import RoverDisplay
         self.rover = RoverDisplay()
+        from best_detail import ArchiveDetail
+        self.best_detail = ArchiveDetail(data.parent / "best-detail-index")
         threading.Thread(target=self.sample_loop, daemon=True).start()
 
     def state(self, job_id):
@@ -202,6 +204,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         visual = self.server.visual
+        if urlsplit(self.path).path == "/best-detail":
+            return self.best_archive_detail(visual.best_detail)
         path = self.route()
         if path is None:
             return self.send(404, {"message": "Not found"})
@@ -244,6 +248,41 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send(200, data, "application/octet-stream")
                 return self.send(202 if exists else 404, {"status": "preparing display subset" if exists else "not sealed"})
         self.proxy("GET")
+
+    def best_archive_detail(self, detail):
+        try:
+            params = parse_qs(urlsplit(self.path).query)
+            values = [float(params[name][0]) for name in ("x","y","z","r")]
+            if (not np.isfinite(values).all() or max(map(abs,values[:3]))>100
+                    or not 0.125<=values[3]<=32):
+                raise ValueError("Region out of range")
+            native = params.get("native",["0"])[0]=="1" and values[3]<=1.5
+        except (ValueError,KeyError,IndexError):
+            return self.detail_response(400,b'{"message":"Invalid detail region"}',"application/json")
+        if not detail.gate.acquire(blocking=False):
+            return self.detail_response(429,b'{"message":"Detail service busy"}',"application/json")
+        try:
+            body = detail.query(*[round(v,4) for v in values],native)
+            return self.detail_response(200,body,"application/octet-stream")
+        except FileNotFoundError:
+            return self.detail_response(503,b'{"message":"Detailed archive index is preparing"}',"application/json")
+        except (OSError,ValueError):
+            return self.detail_response(503,b'{"message":"Detailed archive is unavailable"}',"application/json")
+        finally:
+            detail.gate.release()
+
+    def detail_response(self,status,body,kind):
+        self.send_response(status)
+        self.send_header("Content-Type",kind)
+        self.send_header("Content-Length",str(len(body)))
+        self.send_header("Access-Control-Allow-Origin","https://amogh0109.github.io")
+        self.send_header("Cache-Control","public, max-age=180" if status==200 else "no-store")
+        self.send_header("X-Content-Type-Options","nosniff")
+        self.end_headers()
+        try:
+            self.wfile.write(body)
+        except OSError:
+            self.close_connection = True
 
     def asset(self, name):
         project = self.server.visual.project

@@ -112,8 +112,8 @@ export function connectRover(scene, controls, camera, fixedPoints) {
       const data = await response.json();
       const frames = data.frames;
       const accepted = frames.filter(f=>f.accepted);
-      tally.textContent = accepted.length + ' accepted / ' + frames.length + ' exposures · ' +
-        format(accepted.reduce((n,f)=>n+f.points,0)) + ' registered wrist rows';
+      tally.textContent = accepted.length + ' successful scans out of ' + frames.length + ' attempts · ' +
+        format(accepted.reduce((n,f)=>n+f.points,0)) + ' points added';
       if (data.poses.length) {
         mode = data.source;
         if (scene) {
@@ -125,11 +125,12 @@ export function connectRover(scene, controls, camera, fixedPoints) {
           }
         }
         const latest = data.poses[data.poses.length-1];
-        status.textContent = (mode === 'sealed replay' ? 'Recorded final rover pose' : 'Rover · ' + latest.mode) + ' · simulation ' + latest.t.toFixed(1) + ' s';
+        const names={drive:'Driving',arm:'Moving its arm',hold:'Holding still',stow:'Preparing to move'};
+        status.textContent = (mode === 'sealed replay' ? 'Last recorded rover position' : 'Rover · ' + (names[latest.mode] || latest.mode)) + ' · ' + latest.t.toFixed(1) + ' s of simulated motion';
       } else if (frames.length) {
-        status.textContent = 'Latest sealed wrist exposure · rover body trace pending';
+        status.textContent = 'Latest rover camera scan · movement recording still in progress';
       } else {
-        status.textContent = 'Waiting for rover motion or first sealed wrist exposure';
+        status.textContent = 'Waiting for the rover to begin scanning';
       }
       if (frames.length) {
         const frame = frames[frames.length-1];
@@ -137,9 +138,9 @@ export function connectRover(scene, controls, camera, fixedPoints) {
           placeGuide(frame.optical);
           lastFrame = frame;
         }
-        status.textContent += ' · latest wrist frame ' + (frame.id+1) + (frame.accepted ? ' accepted' : ' rejected');
+        status.textContent += ' · scan ' + (frame.id+1) + (frame.accepted ? ' added points' : ' did not add points');
       }
-      if (data.capturing) status.textContent += ' · acquiring wrist frame';
+      if (data.capturing) status.textContent += ' · scanning now';
       if (scene) for (const frame of accepted.filter(f=>!seen.has(f.id)).slice(0,8)) await addWrist(frame);
     } catch (_) {
       status.textContent = 'Waiting for rover telemetry connection';

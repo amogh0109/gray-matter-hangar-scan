@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import {OrbitControls} from './OrbitControls.js';
+import {enableDetail} from './detail.js';
 
 const byId = id => document.getElementById(id);
 const n = value => Number(value).toLocaleString('en-US');
@@ -85,8 +86,10 @@ try {
   byId('point-size').oninput = event => {
     for (const source of sources) source.points.material.size = Number(event.target.value);
   };
-  byId('sample-label').textContent = n(data.preview_fixed+data.preview_wrist) + ' measured preview points';
-  byId('preview-note').textContent = 'Display subset of the sealed native XYZ aggregate, sampled separately from fixed and wrist streams. Metrics use all registered measurements.';
+  const baseline = data.preview_fixed+data.preview_wrist;
+  enableDetail({host,camera,orbit,cloud,sources,diameter,baseline,archiveHash:data.full_ply_sha256});
+  byId('sample-label').textContent = n(baseline) + ' overview points';
+  byId('preview-note').textContent = 'Zoom in or double-click a part of the aircraft to load more captured points. Scores use the complete scan.';
   renderer.setAnimationLoop(()=>{orbit.update();renderer.render(scene,camera);});
 } catch (error) {
   byId('sample-label').textContent = 'Interactive preview unavailable in this browser';

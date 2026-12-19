@@ -58,7 +58,7 @@ function initializeView() {
     const shell = new THREE.Mesh(geometry, material);
     const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geometry, 20), new THREE.LineBasicMaterial({color: 0x62809a, transparent: true, opacity: 0.42}));
     scene.add(shell, edges);
-    byId('hud').textContent = 'Known hangar | Z up | metres';
+    byId('hud').textContent = 'Hangar view · metres';
   }, undefined, () => { byId('hud').textContent = 'Hangar mesh unavailable · measured data remains live'; });
   fetch(new URL('./p40.bin', import.meta.url)).then(r => {
     if (!r.ok) throw Error('Station model unavailable');
@@ -176,7 +176,7 @@ function select(id) {
   info.append(title, document.createElement('br'), 'Installed XYZ ' + station.xyz.map(x => x.toFixed(2)).join(', ') + ' m');
   for (let pass = 0; pass < 2; pass++) {
     const capture = station.captures.find(c => c.pass === pass);
-    info.append(document.createElement('br'), 'Survey ' + (pass + 1) + ' · ' + (capture ? number(capture.points) + ' measured rows' + (capture.fit_accepted === false ? ' · fit rejected' : '') : 'Awaiting sealed capture'));
+    info.append(document.createElement('br'), 'Pass ' + (pass + 1) + ' · ' + (capture ? number(capture.points) + ' measured points' + (capture.fit_accepted === false ? ' · alignment rejected' : '') : 'Waiting for scan'));
   }
   updateFov(station);
 }
@@ -200,7 +200,7 @@ async function loadSample(capture) {
 }
 
 const stages = ['preparing', 'survey1', 'survey2', 'adaptive', 'rover', 'complete'];
-const labels = ['Preparing', 'Fixed survey 1', 'Fixed survey 2', 'Adaptive views', 'Rover inspection', 'Sealed'];
+const labels = ['Preparing', 'Fixed scan 1', 'Fixed scan 2', 'Follow-up scans', 'Rover scanning', 'Complete'];
 function render(data) {
   state = data;
   for (const source of data.stations) if (!stations.has(source.id)) addStation(source);
@@ -219,7 +219,10 @@ function render(data) {
   byId('sample-count').textContent = number(sampleRows);
   byId('status-badge').textContent = data.status.charAt(0).toUpperCase() + data.status.slice(1);
   byId('status-badge').style.color = data.phase === 'stopped' ? 'var(--red)' : '';
-  byId('status-message').textContent = data.message;
+  const messages = {preparing:'Preparing the 3D scanning environment.',survey1:'The fixed scanners are capturing the object from different angles.',
+    survey2:'The fixed scanners are repeating their scan.',adaptive:'The system is scanning areas that need more detail.',
+    rover:'The rover is scanning areas that need a closer look.',complete:'The complete scan is ready to explore and download.'};
+  byId('status-message').textContent = messages[data.phase] || data.message;
   const stageIndex = stages.indexOf(data.phase);
   byId('phase-tag').textContent = stageIndex < 0 ? 'Stopped' : labels[stageIndex];
   document.querySelectorAll('#timeline li').forEach((item, i) => {
@@ -230,9 +233,9 @@ function render(data) {
   byId('log').textContent = data.recent.join('\n') || 'No progress messages yet.';
   if (data.status === 'complete' && data.summary) {
     for (const id of ['replay', 'ply', 'report', 'motion']) byId(id).setAttribute('aria-disabled', 'false');
-    byId('out-note').textContent = data.summary.points ? number(data.summary.points) + ' sealed output points' : 'Sealed output available';
+    byId('out-note').textContent = data.summary.points ? number(data.summary.points) + ' points in the complete scan' : 'Complete scan available';
   } else if (data.phase === 'stopped') {
-    byId('out-note').textContent = 'Worker stopped before sealing the final output.';
+    byId('out-note').textContent = 'The scan stopped before its final file was saved.';
   }
   byId('connection').textContent = 'Live connection · Last updated ' + new Date().toLocaleTimeString();
 }
