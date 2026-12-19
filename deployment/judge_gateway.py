@@ -77,7 +77,7 @@ class Delivery:
             try:
                 env = runtime_environment(self.data, True)
                 env.update(GRAYMATTER_R11_MANUAL="1", GRAYMATTER_R11_UPLOAD="1")
-                command = [str(GPU), "-B", "-u", "-m", "rebuild.r11_runner", "--source", str(source),
+                command = [str(GPU), "-B", "-u", "-m", "submission.hosting.rover_telemetry", "--source", str(source),
                            "--job", str(job), "--output-volume", str(self.data), "--external-only",
                            "--layout", "s04", "--scenario", "nominal", "--surveys", "2", "--windows", "4",
                            "--logical-windows", "96", "--anchors", "4096"]

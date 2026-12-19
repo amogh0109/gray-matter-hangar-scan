@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {OrbitControls} from './OrbitControls.js';
 import {STLLoader} from './STLLoader.js';
+import {connectRover} from './rover.js';
 
 const byId = id => document.getElementById(id);
 const number = value => Number(value).toLocaleString();
@@ -271,3 +272,4 @@ for (const [id, getGroup] of [['points', () => pointsGroup], ['fixture', () => s
   };
 }
 refresh();
+connectRover(graphics ? scene : null, controls, camera, pointsGroup);

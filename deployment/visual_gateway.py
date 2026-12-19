@@ -41,6 +41,8 @@ class VisualState:
         self.requests = queue.Queue()
         self.pending = set()
         self.lock = threading.Lock()
+        from rover_display import RoverDisplay
+        self.rover = RoverDisplay()
         threading.Thread(target=self.sample_loop, daemon=True).start()
 
     def state(self, job_id):
@@ -186,7 +188,17 @@ class Handler(BaseHTTPRequestHandler):
         if not length.isdecimal() or len(length) > 10 or not 84 <= int(length) <= 96 * 1024 * 1024:
             self.close_connection = True
             return self.send(413, {"message": "STL must be between 84 bytes and 96 MiB."})
-        return self.proxy("POST", self.rfile)
+        data = self.server.visual.data
+        gate = data / "backend-upgrade.lock"
+        inflight = data / f"upload-{os.getpid()}-{threading.get_ident()}.active"
+        try:
+            inflight.touch(exist_ok=False)
+            if gate.exists():
+                self.close_connection = True
+                return self.send(503, {"message": "The dashboard is starting a service update. Please retry shortly."})
+            return self.proxy("POST", self.rfile)
+        finally:
+            inflight.unlink(missing_ok=True)
 
     def do_GET(self):
         visual = self.server.visual
@@ -204,6 +216,19 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200, (FRONTEND / "job.html").read_bytes(), "text/html; charset=utf-8")
             if tail == "live.json":
                 return self.send(200, visual.status(job_id))
+            if tail == "rover.json":
+                motion = visual.data / job_id / "motion"
+                source, poses = visual.rover.poses(motion)
+                return self.send(200, {"source": source, "poses": poses, "frames": visual.rover.frames(motion)})
+            if wrist := re.fullmatch(r"wrist/([0-9]{1,5})", tail):
+                motion = visual.data / job_id / "motion"
+                try:
+                    sample = visual.rover.sample(motion, int(wrist[1]))
+                except (OSError, ValueError, KeyError):
+                    sample = None
+                if sample is None:
+                    return self.send(404, {"message": "Exposure not sealed"})
+                return self.send(200, sample, "application/octet-stream")
             if sample := re.fullmatch(r"sample/([01])/([0-9]{1,2})", tail):
                 data, exists = visual.sample(job_id, int(sample[1]), int(sample[2]))
                 if data is not None:
@@ -214,6 +239,7 @@ class Handler(BaseHTTPRequestHandler):
     def asset(self, name):
         project = self.server.visual.project
         static = {"style.css": (FRONTEND / "style.css", "text/css"), "live.js": (FRONTEND / "live.js", "text/javascript"),
+                  "rover.js": (FRONTEND / "rover.js", "text/javascript"),
                   "home.js": (FRONTEND / "home.js", "text/javascript"),
                   "three.module.js": (project / "node_modules/three/build/three.module.js", "text/javascript"),
                   "three.core.js": (project / "node_modules/three/build/three.core.js", "text/javascript"),
@@ -223,6 +249,8 @@ class Handler(BaseHTTPRequestHandler):
         if name == "p40.bin":
             from rebuild.display import product
             return self.send(200, product("p40-gst"), "application/octet-stream")
+        if name == "rover.bin":
+            return self.send(200, self.server.visual.rover.geometry(), "application/octet-stream")
         if name in static:
             source, kind = static[name]
             if source.is_file():

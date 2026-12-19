@@ -58,6 +58,53 @@ def start_visual(project, root, port):
                                 creationflags=subprocess.CREATE_NO_WINDOW)
 
 
+def jobs_idle(root):
+    try:
+        for path in (root / "jobs").glob("*.state.json"):
+            if json.loads(path.read_bytes())["status"] in ("queued", "running"):
+                return False
+        return not any((root / "jobs").glob("upload-*.active"))
+    except (OSError, ValueError, KeyError):
+        return False
+
+
+def upgrade_backend(project, root, access):
+    """Reload only an idle judge gateway to activate the deployment observer."""
+    request = root / "enable-rover-telemetry.request"
+    if not request.exists() or not jobs_idle(root):
+        return
+    lock = root / "jobs/backend-upgrade.lock"
+    lock.touch()
+    try:
+        if not jobs_idle(root):
+            return
+        command = (
+            "$listener=Get-NetTCPConnection -LocalPort 8765 -State Listen -ErrorAction Stop; "
+            "$proc=Get-CimInstance Win32_Process -Filter ('ProcessId='+$listener.OwningProcess); "
+            "if($proc.CommandLine -like '*submission*hosting*judge_gateway.py*') "
+            "{Stop-Process -Id $proc.ProcessId} else {exit 1}"
+        )
+        subprocess.run(["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", command],
+                       check=True, capture_output=True, timeout=15)
+        for _ in range(15):
+            if not listening():
+                break
+            time.sleep(0.5)
+        if listening():
+            return
+        start_gateway(project, root)
+        for _ in range(12):
+            if healthy(f"http://127.0.0.1:{PORT}", access):
+                request.unlink(missing_ok=True)
+                log(root, "Idle gateway upgraded to deployment-only live rover observer.")
+                return
+            time.sleep(1)
+    except (OSError, subprocess.SubprocessError):
+        log(root, "Idle gateway upgrade deferred; retrying safely.")
+    finally:
+        lock.unlink(missing_ok=True)
+
+
 def start_tunnel(root, access, port=PORT):
     filename = root / f"tunnel-recovery-{int(time.time())}.log"
     with filename.open("wb") as stream:
@@ -122,6 +169,8 @@ def main():
                 log(root, "Started replacement gateway after loopback listener disappeared.")
             except OSError:
                 log(root, "Gateway restart failed; will retry.")
+        if backend:
+            upgrade_backend(project, root, access)
         if public_port != PORT and not listening(public_port):
             try:
                 start_visual(project, root, public_port)
