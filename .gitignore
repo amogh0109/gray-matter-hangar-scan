@@ -12,3 +12,4 @@ analysis/metrics.json
 analysis/.staging/
 public/models/*.stl
 public/docs/sample-bom.pdf
+.rebuild-runtime/

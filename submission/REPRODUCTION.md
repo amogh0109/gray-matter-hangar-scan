@@ -1,5 +1,7 @@
 # Evidence and release reproduction handoff
 
+> Post-submission local portability instructions, superseding the workstation-specific setup paragraphs: [Portable R11 installation](PORTABLE-INSTALL.md). The historical run identities and limitations below are preserved.
+
 > Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open hardware evidence gaps are explicitly labeled **NOT VERIFIED**; other open requirements are described directly.
 
 

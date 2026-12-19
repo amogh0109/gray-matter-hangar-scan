@@ -13,23 +13,11 @@ RETENTION=ROOT/'research/industrial/release11/retention-budget-evidence.json'
 def runtime_environment(primary,cuda):
     """Keep new external-volume job scratch and compiler caches on that volume."""
     from .r10_manual import environment
-    from .r10_native_capture import VOLUMES,FLOOR,PRIMARY_SPARE
-    env=environment(cuda)
+    from .r10_native_capture import FLOOR,PRIMARY_SPARE
     primary=Path(primary).resolve(strict=True)
-    if primary in VOLUMES:
-        return env
     require(primary.is_dir() and shutil.disk_usage(primary).free>FLOOR+PRIMARY_SPARE,
             'External runtime storage reserve unavailable')
-    scratch=primary/'r11-runtime'
-    scratch.mkdir(exist_ok=True)
-    require(scratch.is_dir() and scratch.resolve()==scratch,'Aliased R11 runtime directory')
-    for name in ('temp','cuda','warp'):
-        directory=scratch/name
-        directory.mkdir(exist_ok=True)
-        require(directory.is_dir() and directory.resolve()==directory,'Aliased R11 runtime subdirectory')
-    env.update(TEMP=str(scratch/'temp'),TMP=str(scratch/'temp'),TMPDIR=str(scratch/'temp'),
-               CUDA_CACHE_PATH=str(scratch/'cuda'),WARP_CACHE_PATH=str(scratch/'warp'))
-    return env
+    return environment(cuda,scratch=primary/'r11-runtime')
 
 
 def configuration(extra=(),primary=None,output=None,external_only=False):

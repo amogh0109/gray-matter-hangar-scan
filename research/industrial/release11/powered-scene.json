@@ -205,7 +205,7 @@
     "changed_first_hits": 7124,
     "own_power_hits": 90
   },
-  "receipt": "F:/GrayMatter-runs/mobile-energy/powered-r11/verified01/receipt.json",
+  "receipt": "research/industrial/release11/audit-receipts/powered-empty-hangar.json",
   "receipt_sha256": "c618a637862d957eb0500b6a766782a673c56aedbaa624f0bd2557eda9adfe1a",
   "model_preview": {
     "path": "F:\\GrayMatter-runs\\mobile-energy\\powered-r11\\verified01\\powered-p40-gst.glb",

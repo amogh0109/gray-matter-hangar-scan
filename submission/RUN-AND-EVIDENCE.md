@@ -12,25 +12,7 @@ Updated 18 December 2026, Central Time. **VERIFIED / MEASURED** means the record
 
 The active simulation core is `rebuild.r11_runner` (official MuJoCo / MuJoCo Warp, GPU acquisition). The current live host launches an R11 telemetry wrapper around that same core with preinstalled S04, two surveys and nominal external power. See `deployment/judge_gateway.py` and `deployment/rover_telemetry.py` in the public Pages branch. The wrapper adds display traces. It does not select measurement targets. [Runtime versions](runtime-gpu-installed.txt) and [desktop versions](runtime-desktop-installed.txt) record the installed environments; see [reproduction notes](REPRODUCTION.md). Obtain the organizer hangar model through its environment page and place it in `public/models/Hangar_model.stl`; the arbitrary uploaded STL is the object source. Use an existing absolute dedicated output directory with adequate space for large native data sets.
 
-On the configured Windows GPU host, from the repository root, the exact core command and environment are represented by the following Python launcher example. Set the two paths to the intended STL and existing authorized output directory. Keep `--check` for engineering preflight, remove it to request a fresh acquisition. The GPU interpreter and strict CUDA bridge paths are currently resolved by `rebuild/r10_manual.py` on the original host. A clean independent installation, dependency relocation, and successful fresh end-to-end result on another machine have yet to be demonstrated. The installed package lists are recorded evidence of existing versions and do not establish a portable lock.
-
-```python
-from pathlib import Path
-import subprocess
-from rebuild.r10_manual import GPU
-from rebuild.r11_storage import runtime_environment
-
-source = Path(r"D:\review-input\object.stl")
-output = Path(r"E:\review-output")
-job = output / "review-fresh"
-env = runtime_environment(output, True)
-env.update(GRAYMATTER_R11_MANUAL="1", GRAYMATTER_R11_UPLOAD="1")
-subprocess.run([str(GPU), "-B", "-u", "-m", "rebuild.r11_runner",
-    "--source", str(source), "--job", str(job), "--output-volume", str(output),
-    "--external-only", "--layout", "s04", "--scenario", "nominal",
-    "--surveys", "2", "--windows", "4", "--logical-windows", "96",
-    "--anchors", "4096", "--check"], env=env, check=True)
-```
+The [portable R11 install and preflight guide](PORTABLE-INSTALL.md) supersedes the original workstation path assumptions for local use. Install the pinned GPU and desktop Python 3.11 environments, point the interpreter variables at their Python executables, provision the official hangar file and a dedicated output directory, then use the documented fresh CLI or loopback upload server. Both validated empty-hangar fixture receipts are now repository-relative and hash-checked. Clean-clone import, hardware inventory and read-only S04 preflight passed with CUDA hidden. A completed independent fresh acquisition or external reviewer deployment was not exercised by this portability update. The submitted live service remains separate.
 
 ## Measurement, collision and power evidence
 

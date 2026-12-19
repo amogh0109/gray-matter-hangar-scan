@@ -11,24 +11,40 @@ from .r10_power import profile,begin,remaining
 from .r10_evidence import read
 
 ROOT=Path(__file__).resolve().parents[1]
-SCRATCH=Path('F:/GrayMatter-runs/solution-lab-r08')
-GPU=Path('F:/GrayMatter-runs/offline-audit/mjwarp/env/Scripts/python.exe')
-DESKTOP=ROOT/'.venv-rebuild/Scripts/python.exe'
-AUDIT=ROOT/'.venv-analysis/Scripts/python.exe'
+SCRATCH=Path(os.environ.get('GRAYMATTER_RUNTIME_DIR',ROOT/'.rebuild-runtime')).expanduser().absolute()
 
 
-def environment(cuda):
+def interpreter(name):
+    path=Path(os.environ.get(name,sys.executable)).expanduser().resolve()
+    if not path.is_file():
+        raise ValueError(f'{name} must name an installed Python interpreter: {path}')
+    return path
+
+
+GPU=interpreter('GRAYMATTER_GPU_PYTHON')
+DESKTOP=interpreter('GRAYMATTER_DESKTOP_PYTHON')
+AUDIT=interpreter('GRAYMATTER_AUDIT_PYTHON')
+
+
+def environment(cuda,scratch=None):
+    scratch=Path(scratch or SCRATCH).absolute()
+    scratch.mkdir(parents=True,exist_ok=True)
+    if scratch.resolve()!=scratch:
+        raise ValueError('Aliased runtime directory')
+    for name in ('temp','cuda','warp'):
+        folder=scratch/name
+        folder.mkdir(exist_ok=True)
+        if not folder.is_dir() or folder.resolve()!=folder:
+            raise ValueError('Aliased runtime subdirectory')
     env=os.environ.copy()
-    env.update(TEMP=str(SCRATCH),TMP=str(SCRATCH),PYTHONDONTWRITEBYTECODE='1',
-               PYGAME_HIDE_SUPPORT_PROMPT='1',PYTHONIOENCODING='utf8',OPENBLAS_NUM_THREADS='1',
-               OMP_NUM_THREADS='1',MKL_NUM_THREADS='1',CUDA_CACHE_PATH=str(SCRATCH/'cuda'),
-               WARP_CACHE_PATH=str(SCRATCH/'strict-warp'),GRAYMATTER_R10_MANUAL='1')
+    env.update(TEMP=str(scratch/'temp'),TMP=str(scratch/'temp'),TMPDIR=str(scratch/'temp'),
+               PYTHONDONTWRITEBYTECODE='1',PYGAME_HIDE_SUPPORT_PROMPT='1',PYTHONIOENCODING='utf8',
+               OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1',
+               CUDA_CACHE_PATH=str(scratch/'cuda'),WARP_CACHE_PATH=str(scratch/'warp'),
+               GRAYMATTER_GPU_PYTHON=str(GPU),GRAYMATTER_DESKTOP_PYTHON=str(DESKTOP),
+               GRAYMATTER_AUDIT_PYTHON=str(AUDIT),GRAYMATTER_R10_MANUAL='1')
     env.pop('PYTHONPATH',None)
-    if cuda:
-        env['CUDA_VISIBLE_DEVICES']='0'
-        env['PYTHONPATH']=os.pathsep.join(map(str,[SCRATCH.parent/'solution-lab-portable/shared-ipc',SCRATCH/'strict-libs']))
-    else:
-        env['CUDA_VISIBLE_DEVICES']='-1'
+    env['CUDA_VISIBLE_DEVICES']='0' if cuda else '-1'
     return env
 
 

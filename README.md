@@ -1,5 +1,7 @@
 # Frozen release handoff
 
+> **Post-submission portability update (2026-12-19):** The [portable R11 install and preflight guide](submission/PORTABLE-INSTALL.md) supersedes the original workstation path and dependency setup in the historical handoff below. The separately preserved submitted commit and every earlier run score are unchanged. A full independent fresh acquisition remains unverified.
+
 ## Review status
 
 Amogh selected the existing 15-head powered S04 hardware arrangement and stopped additional design/implementation fixes. This final source snapshot is intended for review of the existing system. Solution Lab's final sealed R15 continuation independently assesses 97.2242% whole-object surface coverage within 3 mm and 99.9094% within 100 mm, unchanged from the preceding bounded continuation. The final stage rejected all five new exposures and added no rows, with zero recorded motion events and a guarded relocalization stop. This is a staged engineering union with earlier R11 fixed measurements, distinct calibrated rover restarts and accepted native wrist measurements. See the final run receipt in `submission/FINAL-RUN-RECEIPT.md`.

@@ -1,0 +1,3666 @@
+{
+  "variant": "R09-preinstall-option-1",
+  "station": [
+    -4.0,
+    27.200000000000003,
+    1.65
+  ],
+  "audit": {
+    "raw_events": [
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S01_GST4_pad0"
+        ],
+        "xyz": [
+          39.69154716543453,
+          0.0031566779684957264,
+          2.3841858478085172e-08
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080002219458009
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S03_GST4_pad0"
+        ],
+        "xyz": [
+          -38.74002354300335,
+          0.005907341283344841,
+          5.850464116895909e-08
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.507999965912334
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S03_GST4_pad1"
+        ],
+        "xyz": [
+          -39.46602355429329,
+          0.4250636287892031,
+          5.7290796400336075e-08
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5079999647700597
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S03_GST4_pad2"
+        ],
+        "xyz": [
+          -39.46602355463301,
+          -0.4132489549462907,
+          5.115533866905525e-08
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5079999623125809
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S04_GST4_pad0"
+        ],
+        "xyz": [
+          -3.5391084922470926,
+          27.205008651328072,
+          2.9813242577881455e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080001606066246
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S04_GST4_pad1"
+        ],
+        "xyz": [
+          -4.265108503446829,
+          27.624164939519176,
+          2.985475175453292e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080001594643503
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S04_GST4_pad2"
+        ],
+        "xyz": [
+          -4.265108503463763,
+          26.785852358235058,
+          2.982417060416048e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080001570068717
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S05_GST4_pad0"
+        ],
+        "xyz": [
+          39.70608572851669,
+          -21.996009382270337,
+          12.000000027881597
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.7943578971401086
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S09_GST4_pad0"
+        ],
+        "xyz": [
+          0.46003939230107194,
+          -35.25397499765409,
+          12.000000023841858
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.2775844456656655
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S09_GST4_pad1"
+        ],
+        "xyz": [
+          -0.26605345796830326,
+          -34.834848954303745,
+          12.000000023841858
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.6967407432260433
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S09_GST4_pad2"
+        ],
+        "xyz": [
+          -0.26843204379814745,
+          -35.66420785473667,
+          12.000000025858945
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.858428147196434
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S11_GST4_pad2"
+        ],
+        "xyz": [
+          -0.2624978525964846,
+          34.81708996544403,
+          12.000000023841858
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.6961298504665232
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S13_GST4_pad0"
+        ],
+        "xyz": [
+          19.95776419295168,
+          -35.19529557197094,
+          1.4704269883820953e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.508000054420178
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S13_GST4_pad1"
+        ],
+        "xyz": [
+          19.231764181661745,
+          -34.776139284465025,
+          1.458288540695865e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080000532779038
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S13_GST4_pad2"
+        ],
+        "xyz": [
+          19.23176418132202,
+          -35.61445186820068,
+          1.3969339633917305e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080000508204253
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S14_GST4_pad0"
+        ],
+        "xyz": [
+          -19.0373595467912,
+          35.19026439141458,
+          2.4289988479868276e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080001334355585
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S14_GST4_pad1"
+        ],
+        "xyz": [
+          -19.765757360506985,
+          35.62423413523927,
+          1.7799217155983066e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080001322932843
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S14_GST4_pad2"
+        ],
+        "xyz": [
+          -19.749931300373703,
+          34.75868610329342,
+          1.070990005161473e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5080001298358054
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S15_GST4_pad2"
+        ],
+        "xyz": [
+          19.239651811136916,
+          34.76516650083444,
+          2.384185847360137e-08
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.508000257199153
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S17_GST4_pad1"
+        ],
+        "xyz": [
+          19.237567298768155,
+          -34.83220743133003,
+          12.000000023841858
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.696141365154067
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S17_GST4_pad2"
+        ],
+        "xyz": [
+          19.230073161779664,
+          -35.66480694338135,
+          12.000000027812085
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.857828769124467
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S03_GKL271_766784"
+        ],
+        "xyz": [
+          -39.62806657332729,
+          -0.05495605046896841,
+          5.282197329827728e-08
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5819999258008322
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S04_GKL271_766784"
+        ],
+        "xyz": [
+          -4.427151781465862,
+          27.144151043202605,
+          2.9843093124315335e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5820001204951226
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S05_GKL271_766784"
+        ],
+        "xyz": [
+          38.81804273288521,
+          -22.05687355210545,
+          12.000000019809427
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.6843579017790435
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S06_GKL271_766784"
+        ],
+        "xyz": [
+          -39.42203775811501,
+          -22.035124699035674,
+          11.99999999975638
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.0813988848871718
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S08_GKL271_766784"
+        ],
+        "xyz": [
+          38.9351050764783,
+          21.970592436323017,
+          11.99999999975638
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.6847970930178156
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S09_GKL271_766784"
+        ],
+        "xyz": [
+          -0.4304750192461954,
+          -35.21233751527434,
+          12.000000010953817
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.3150844413243816
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S11_GKL271_766784"
+        ],
+        "xyz": [
+          -0.42771894528767707,
+          35.24366147599238,
+          12.000000007748298
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.3144735477347653
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S13_GKL271_766784"
+        ],
+        "xyz": [
+          19.06972106913478,
+          -35.256156879754116,
+          1.413600456690062e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5820000143086762
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S14_GKL271_766784"
+        ],
+        "xyz": [
+          -19.927800532340797,
+          35.14421789993784,
+          1.9873571056790152e-07
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.5820000933240567
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S16_GKL271_766784"
+        ],
+        "xyz": [
+          -19.927796415957694,
+          35.237557294593486,
+          12.000000000752305
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.3153416163319396
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "PWR_S17_GKL271_766784"
+        ],
+        "xyz": [
+          19.068030186652038,
+          -35.293486629667,
+          12.000000010542589
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -1.3144850749331354
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S01_chassis",
+          "PWR_S01_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.16255669126707,
+          -0.05413237589700745,
+          1.41891179891029
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0076347147917977705
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S01_rubber",
+          "PWR_S01_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.15344671056894,
+          -0.05435668846390242,
+          1.4195451377071469
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.01696581158210429
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S01_metal",
+          "PWR_S01_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.1523963691302,
+          -0.05443923299818326,
+          1.4126367505176152
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.00810296035386499
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S03_chassis",
+          "PWR_S03_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.23549722977782,
+          -0.05324441505928865,
+          1.4185887421285894
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007633773820984702
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S03_rubber",
+          "PWR_S03_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.24463477465793,
+          -0.053452758960469804,
+          1.419216566622526
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016963150092386473
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S03_metal",
+          "PWR_S03_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.24561134576506,
+          -0.05352606029640683,
+          1.4119521144309584
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008106153526142338
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S04_chassis",
+          "PWR_S04_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -4.034430566305691,
+          27.1459025629377,
+          1.417421102555816
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007634011257294233
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S04_rubber",
+          "PWR_S04_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -4.043562230598479,
+          27.145690576190418,
+          1.418048344301294
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.01696382049021115
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S04_metal",
+          "PWR_S04_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -4.044541574549728,
+          27.14561887861824,
+          1.4107811982970833
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008105175597007226
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S05_chassis",
+          "PWR_S05_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.210552270731895,
+          -22.05539034042137,
+          13.41702715067456
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007633621421800487
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S05_rubber",
+          "PWR_S05_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.20140598785207,
+          -22.055600058834038,
+          13.417651254550231
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016962779331166467
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S05_metal",
+          "PWR_S05_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.20043642620671,
+          -22.0556805109248,
+          13.410392608085402
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008106808766925707
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S06_chassis",
+          "PWR_S06_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.287156161275675,
+          -22.056748224845464,
+          13.417170891779215
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007634604044375534
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S06_rubber",
+          "PWR_S06_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.296268289245745,
+          -22.05696075494575,
+          13.41780575992895
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016965507199658808
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S06_metal",
+          "PWR_S06_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.29731891970121,
+          -22.05703112962067,
+          13.410897673752885
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008102944166443518
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S07_chassis",
+          "PWR_S07_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.288510466179346,
+          21.942805852086266,
+          13.419103589819247
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007633662162541112
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S07_rubber",
+          "PWR_S07_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.29763564052436,
+          21.942583705669662,
+          13.419750420817529
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.01696283395787112
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S07_metal",
+          "PWR_S07_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.298684967916905,
+          21.94251216494146,
+          13.412847111479497
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008106400953289893
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S08_chassis",
+          "PWR_S08_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.21073132946543,
+          21.943307648349737,
+          13.416937792076858
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007634671579752089
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S08_rubber",
+          "PWR_S08_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.20162104044013,
+          21.943086023852263,
+          13.417572156342878
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.01696565279116417
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S08_metal",
+          "PWR_S08_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.200569543935465,
+          21.9430130946769,
+          13.410663686764071
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008102696498126196
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S09_chassis",
+          "PWR_S09_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.037828040919305896,
+          -35.30409966596689,
+          13.416717272700367
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007633884992059565
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S09_rubber",
+          "PWR_S09_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.04696338608549579,
+          -35.30430651488271,
+          13.417343681976892
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016963557522103666
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S09_metal",
+          "PWR_S09_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.04794043850002396,
+          -35.30437645957968,
+          13.410078560990605
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008105397567012401
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S11_chassis",
+          "PWR_S11_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.03499324265626856,
+          35.193407430018325,
+          13.417213971874657
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007633961416553656
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S11_rubber",
+          "PWR_S11_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.044114888726602935,
+          35.193189750428395,
+          13.417857480131989
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016963632811442725
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S11_metal",
+          "PWR_S11_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.04516473405094201,
+          35.19312262727868,
+          13.410952692238524
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008105152163936324
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S12_chassis",
+          "PWR_S12_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.539020993831684,
+          -35.258022005795155,
+          1.4204386894169123
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0076336746415682395
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S12_rubber",
+          "PWR_S12_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.548144652014372,
+          -35.258245197537235,
+          1.421085062516942
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016962910286550146
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S12_metal",
+          "PWR_S12_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.54919471770112,
+          -35.25831875361558,
+          1.4141815155490929
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008106401264348327
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S13_chassis",
+          "PWR_S13_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.4628582053563,
+          -35.25452012562003,
+          1.4164176089797964
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007634599821339565
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S13_rubber",
+          "PWR_S13_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.453747364684574,
+          -35.25474529811462,
+          1.4170523450135248
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016965535076864383
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S13_metal",
+          "PWR_S13_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.45269614982829,
+          -35.25481951102161,
+          1.4101440423162106
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008102805293328413
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S14_chassis",
+          "PWR_S14_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.53503166971334,
+          35.14571107242031,
+          1.4188994210774761
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007634097550775181
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S14_rubber",
+          "PWR_S14_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.544154213667255,
+          35.145495824171064,
+          1.4195408528055622
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.01696400369474611
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S14_metal",
+          "PWR_S14_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.545201076147542,
+          35.14541702845835,
+          1.4126362004857915
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008105272822486275
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S15_chassis",
+          "PWR_S15_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.463300529148203,
+          35.14591398520803,
+          1.4216193287944128
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007634526175443785
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S15_rubber",
+          "PWR_S15_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.454177391513046,
+          35.145711434107525,
+          1.422240721228483
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016965319918994505
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S15_metal",
+          "PWR_S15_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.453197280298596,
+          35.14562883586624,
+          1.4149720071128358
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008103968536738065
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S16_chassis",
+          "PWR_S16_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.534927904547914,
+          35.1920920656449,
+          13.419105155073325
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007634368580121664
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S16_rubber",
+          "PWR_S16_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.544057186117428,
+          35.19188660221192,
+          13.419725796794275
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.016964871982795792
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S16_metal",
+          "PWR_S16_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.54503364773837,
+          35.191804487856274,
+          13.412460279747208
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008104358911666231
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S17_chassis",
+          "PWR_S17_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.460569426375066,
+          -35.304577371639844,
+          13.416214145045457
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.007633653698193839
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S17_rubber",
+          "PWR_S17_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.451430921392532,
+          -35.30478477132391,
+          13.416842944895988
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.01696293447750431
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S17_metal",
+          "PWR_S17_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.450454002161486,
+          -35.30485086936569,
+          13.409578356463859
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.008106000315144236
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S01_GKL271_766784",
+          "PWR_S01_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.03098434408467,
+          -0.03563942360064974,
+          0.04561997140873865
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281721567911292
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S01_GKL271_jack0",
+          "PWR_S01_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.03061740481541,
+          -0.037755024182950264,
+          0.048048717007001876
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003697286331189334
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S03_GKL271_766784",
+          "PWR_S03_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.36646651761533,
+          -0.035096794909096146,
+          0.045619976389649236
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281416867219946
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S03_GKL271_jack0",
+          "PWR_S03_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.36683343580079,
+          -0.03721241922531464,
+          0.04804871422013553
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.00036971049682338575
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S04_GKL271_766784",
+          "PWR_S04_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -4.165551480145326,
+          27.16400441453542,
+          0.04561997588469547
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281270423527217
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S04_GKL271_jack0",
+          "PWR_S04_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -4.165918388870557,
+          27.161888784256092,
+          0.04804871306483653
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.00036970320049699464
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S05_GKL271_766784",
+          "PWR_S05_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.07964275558467,
+          -22.037013504120928,
+          12.045619978169281
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281117846465123
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S05_GKL271_jack0",
+          "PWR_S05_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.07927585986778,
+          -22.03912914598145,
+          12.048048711028464
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.00036968870550554435
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S06_GKL271_766784",
+          "PWR_S06_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.418600200715325,
+          -22.038658986750292,
+          12.04561997620218
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281275756132687
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S06_GKL271_jack0",
+          "PWR_S06_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.41896710995589,
+          -22.040774614898126,
+          12.048048712815358
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003697030455388778
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S07_GKL271_766784",
+          "PWR_S07_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.419519025015326,
+          21.96092854136961,
+          12.045619973569963
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281567586408187
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S07_GKL271_jack0",
+          "PWR_S07_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.41988595359402,
+          21.958812928867836,
+          12.048048715593362
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003697181300971596
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S08_GKL271_766784",
+          "PWR_S08_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.07920370848467,
+          21.96148428129544,
+          12.045619975762172
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281272677635229
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S08_GKL271_jack0",
+          "PWR_S08_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.078836799684694,
+          21.959368652592296,
+          12.04804871275378
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.00036970242602665673
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S09_GKL271_766784",
+          "PWR_S09_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.1688750054023266,
+          -35.28605568212066,
+          12.045619979050764
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281112549840595
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S09_GKL271_jack0",
+          "PWR_S09_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.16924190292777327,
+          -35.28817132326517,
+          12.048048711270397
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003696880542084061
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S11_GKL271_766784",
+          "PWR_S11_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.16611893464932662,
+          35.21138650239523,
+          12.045619977903854
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281272017085837
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S11_GKL271_jack0",
+          "PWR_S11_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.16648584284327916,
+          35.209270866315975,
+          12.048048712579465
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003696959613988635
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S12_GKL271_766784",
+          "PWR_S12_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.670053145215327,
+          -35.23983368592958,
+          0.045619971822604785
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281860557921902
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S12_GKL271_jack0",
+          "PWR_S12_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.670420093631215,
+          -35.24194928038211,
+          0.048048718069833796
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.00036973719143772096
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S13_GKL271_766784",
+          "PWR_S13_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.331321213384673,
+          -35.23629974374582,
+          0.045619978109437714
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281262312024637
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S13_GKL271_jack0",
+          "PWR_S13_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.33095430604099,
+          -35.23841537852764,
+          0.04804871247133567
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003696961735951912
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S14_GKL271_766784",
+          "PWR_S14_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.666200330715327,
+          35.16407365493816,
+          0.04561997396384724
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281569114217177
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S14_GKL271_jack0",
+          "PWR_S14_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.666567259363525,
+          35.161958042209505,
+          0.048048715601651526
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003697181576748625
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S15_GKL271_766784",
+          "PWR_S15_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.331968126184673,
+          35.16435000994701,
+          0.04561996688462409
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005282022019059696
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S15_GKL271_jack0",
+          "PWR_S15_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.331601167971115,
+          35.1622344323977,
+          0.04804871945820574
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003697553554442723
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S16_GKL271_766784",
+          "PWR_S16_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.666196412315326,
+          35.210518117516735,
+          12.045619973868476
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0005281570148802928
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S16_GKL271_jack0",
+          "PWR_S16_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.66656334105084,
+          35.20840250497109,
+          12.0480487156139
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.0003697183708300392
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S17_GKL271_766784",
+          "PWR_S17_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.329630200084672,
+          -35.28665476658092,
+          12.045619981187363
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.000528096846377224
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S17_GKL271_jack0",
+          "PWR_S17_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.32926331472168,
+          -35.28877042078622,
+          12.048048709655017
+        ],
+        "kind": "triangle intersection",
+        "hullDistanceM": -0.00036968205843789
+      }
+    ],
+    "planned_seating": [
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S01_GST4_pad0"
+        ],
+        "xyz": [
+          39.68298434268965,
+          0.0020000602423698084,
+          2.3841858472727073e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S01_GST4_pad1"
+        ],
+        "xyz": [
+          38.95698434587726,
+          0.4211563564722205,
+          2.3841858694771678e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S01_GST4_pad2"
+        ],
+        "xyz": [
+          38.95698434587726,
+          -0.4171562359874808,
+          2.3841858694771678e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S03_GST4_pad0"
+        ],
+        "xyz": [
+          -38.71446651905886,
+          0.0025426792105190986,
+          2.3841857810062705e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S03_GST4_pad1"
+        ],
+        "xyz": [
+          -39.44046651587134,
+          0.4216989754403702,
+          2.384185803210731e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S03_GST4_pad2"
+        ],
+        "xyz": [
+          -39.44046651587134,
+          -0.41661361701933186,
+          2.3841858254151915e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S04_GST4_pad0"
+        ],
+        "xyz": [
+          -3.5135514815724336,
+          27.201643888461586,
+          2.384185803210731e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S04_GST4_pad1"
+        ],
+        "xyz": [
+          -4.239551478384876,
+          27.620800184691397,
+          2.3841858254151915e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S04_GST4_pad2"
+        ],
+        "xyz": [
+          -4.239551478384876,
+          26.782487592231732,
+          2.3841858698241125e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S05_GST4_pad0"
+        ],
+        "xyz": [
+          39.7316427541554,
+          -21.999374031474407,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S05_GST4_pad1"
+        ],
+        "xyz": [
+          39.00564275734292,
+          -21.58021773524453,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S05_GST4_pad2"
+        ],
+        "xyz": [
+          39.00564275734292,
+          -22.418530327704225,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S06_GST4_pad0"
+        ],
+        "xyz": [
+          -38.76660020210605,
+          -22.001019509357803,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S06_GST4_pad1"
+        ],
+        "xyz": [
+          -39.492600198918446,
+          -21.58186321312798,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S06_GST4_pad2"
+        ],
+        "xyz": [
+          -39.492600198918446,
+          -22.420175805587682,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S07_GST4_pad0"
+        ],
+        "xyz": [
+          -38.767519026482915,
+          21.998568020412534,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S07_GST4_pad1"
+        ],
+        "xyz": [
+          -39.493519023295306,
+          22.41772431664237,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S07_GST4_pad2"
+        ],
+        "xyz": [
+          -39.493519023295306,
+          21.57941172418267,
+          12.00000002384186
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S08_GST4_pad0"
+        ],
+        "xyz": [
+          39.731203707035995,
+          21.999123758424506,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S08_GST4_pad1"
+        ],
+        "xyz": [
+          39.00520371022361,
+          22.41828005465437,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S08_GST4_pad2"
+        ],
+        "xyz": [
+          39.00520371022361,
+          21.579967462194688,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S09_GST4_pad0"
+        ],
+        "xyz": [
+          0.4831249931754322,
+          -35.24841620995014,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S09_GST4_pad1"
+        ],
+        "xyz": [
+          -0.24287500363701217,
+          -34.829259913720314,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S09_GST4_pad2"
+        ],
+        "xyz": [
+          -0.2428750036370122,
+          -35.66757250617996,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S11_GST4_pad0"
+        ],
+        "xyz": [
+          0.4858810639284928,
+          35.2490259730393,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S11_GST4_pad1"
+        ],
+        "xyz": [
+          -0.24011893288395206,
+          35.66818226926913,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S11_GST4_pad2"
+        ],
+        "xyz": [
+          -0.24011893288395214,
+          34.8298696768094,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S12_GST4_pad0"
+        ],
+        "xyz": [
+          -19.018053146602615,
+          -35.20219420130751,
+          2.3841858248947745e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S12_GST4_pad1"
+        ],
+        "xyz": [
+          -19.744053143415055,
+          -34.78303790507767,
+          2.3841858248947745e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S12_GST4_pad2"
+        ],
+        "xyz": [
+          -19.744053143415055,
+          -35.62135049753732,
+          2.384185847099235e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S13_GST4_pad0"
+        ],
+        "xyz": [
+          19.983321211993754,
+          -35.19866027128113,
+          2.3841857804858535e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S13_GST4_pad1"
+        ],
+        "xyz": [
+          19.25732121518131,
+          -34.77950397505129,
+          2.384185802690314e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S13_GST4_pad2"
+        ],
+        "xyz": [
+          19.25732121518131,
+          -35.617816567510935,
+          2.384185847099235e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S14_GST4_pad0"
+        ],
+        "xyz": [
+          -19.014200332109173,
+          35.201713133731594,
+          2.3841857810930067e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S14_GST4_pad1"
+        ],
+        "xyz": [
+          -19.740200328921606,
+          35.62086942996152,
+          2.3841858255019277e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S14_GST4_pad2"
+        ],
+        "xyz": [
+          -19.740200328921606,
+          34.78255683750178,
+          2.3841858255019277e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S15_GST4_pad0"
+        ],
+        "xyz": [
+          19.983968124790252,
+          35.20198950447547,
+          2.384185780659326e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S15_GST4_pad1"
+        ],
+        "xyz": [
+          19.25796812797781,
+          35.621145800705285,
+          2.3841858028637863e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S15_GST4_pad2"
+        ],
+        "xyz": [
+          19.25796812797781,
+          34.78283320824564,
+          2.3841858472727073e-08
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 0.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S16_GST4_pad0"
+        ],
+        "xyz": [
+          -19.014196413737338,
+          35.24815759637938,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S16_GST4_pad1"
+        ],
+        "xyz": [
+          -19.74019641054978,
+          35.66731389260928,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S16_GST4_pad2"
+        ],
+        "xyz": [
+          -19.74019641054978,
+          34.829001300149535,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S17_GST4_pad0"
+        ],
+        "xyz": [
+          19.981630198645078,
+          -35.24901529941623,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S17_GST4_pad1"
+        ],
+        "xyz": [
+          19.255630201832638,
+          -34.82985900318642,
+          12.000000023841858
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "hangar",
+          "S17_GST4_pad2"
+        ],
+        "xyz": [
+          19.255630201832638,
+          -35.66817159564606,
+          12.00000002384186
+        ],
+        "kind": "verified GST4 seating",
+        "deck_z_m": 12.0
+      }
+    ],
+    "power_seating": [
+      {
+        "parts": [
+          "hangar",
+          "PWR_S01_GKL271_766784"
+        ],
+        "deck_z_m": 0.0,
+        "xyz": [
+          38.89898434482745,
+          0.002000060242369806,
+          0.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S03_GKL271_766784"
+        ],
+        "deck_z_m": 0.0,
+        "xyz": [
+          -39.49846651692111,
+          0.0025426792105190943,
+          0.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S04_GKL271_766784"
+        ],
+        "deck_z_m": 0.0,
+        "xyz": [
+          -4.297551479434667,
+          27.201643888461565,
+          0.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S05_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          38.94764275629315,
+          -21.99937403147439,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S06_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          -39.550600199968265,
+          -22.00101950935783,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S07_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          -39.551519024345126,
+          21.998568020412524,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S08_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          38.947203709173785,
+          21.999123758424517,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S09_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          -0.30087500468680384,
+          -35.24841620995012,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S11_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          -0.2981189339337439,
+          35.24902597303928,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S12_GKL271_766784"
+        ],
+        "deck_z_m": 0.0,
+        "xyz": [
+          -19.80205314446483,
+          -35.20219420130749,
+          0.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S13_GKL271_766784"
+        ],
+        "deck_z_m": 0.0,
+        "xyz": [
+          19.1993212141315,
+          -35.198660271281106,
+          0.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S14_GKL271_766784"
+        ],
+        "deck_z_m": 0.0,
+        "xyz": [
+          -19.79820032997142,
+          35.20171313373162,
+          0.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S15_GKL271_766784"
+        ],
+        "deck_z_m": 0.0,
+        "xyz": [
+          19.199968126928027,
+          35.20198950447547,
+          0.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S16_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          -19.79819641159956,
+          35.24815759637941,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      },
+      {
+        "parts": [
+          "hangar",
+          "PWR_S17_GKL271_766784"
+        ],
+        "deck_z_m": 12.0,
+        "xyz": [
+          19.197630200782857,
+          -35.24901529941625,
+          12.0
+        ],
+        "kind": "verified engineering dock seat"
+      }
+    ],
+    "connector_interfaces": [
+      {
+        "time": 0.0,
+        "parts": [
+          "S01_chassis",
+          "PWR_S01_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.16255669126707,
+          -0.05413237589700745,
+          1.41891179891029
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0076347147917977705,
+        "connector": "blue",
+        "station": 1,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S01_rubber",
+          "PWR_S01_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.15344671056894,
+          -0.05435668846390242,
+          1.4195451377071469
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.01696581158210429,
+        "connector": "blue",
+        "station": 1,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S01_metal",
+          "PWR_S01_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.1523963691302,
+          -0.05443923299818326,
+          1.4126367505176152
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.00810296035386499,
+        "connector": "blue",
+        "station": 1,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S03_chassis",
+          "PWR_S03_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.23549722977782,
+          -0.05324441505928865,
+          1.4185887421285894
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007633773820984702,
+        "connector": "blue",
+        "station": 3,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S03_rubber",
+          "PWR_S03_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.24463477465793,
+          -0.053452758960469804,
+          1.419216566622526
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016963150092386473,
+        "connector": "blue",
+        "station": 3,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S03_metal",
+          "PWR_S03_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.24561134576506,
+          -0.05352606029640683,
+          1.4119521144309584
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008106153526142338,
+        "connector": "blue",
+        "station": 3,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S04_chassis",
+          "PWR_S04_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -4.034430566305691,
+          27.1459025629377,
+          1.417421102555816
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007634011257294233,
+        "connector": "blue",
+        "station": 4,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S04_rubber",
+          "PWR_S04_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -4.043562230598479,
+          27.145690576190418,
+          1.418048344301294
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.01696382049021115,
+        "connector": "blue",
+        "station": 4,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S04_metal",
+          "PWR_S04_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -4.044541574549728,
+          27.14561887861824,
+          1.4107811982970833
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008105175597007226,
+        "connector": "blue",
+        "station": 4,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S05_chassis",
+          "PWR_S05_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.210552270731895,
+          -22.05539034042137,
+          13.41702715067456
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007633621421800487,
+        "connector": "blue",
+        "station": 5,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S05_rubber",
+          "PWR_S05_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.20140598785207,
+          -22.055600058834038,
+          13.417651254550231
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016962779331166467,
+        "connector": "blue",
+        "station": 5,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S05_metal",
+          "PWR_S05_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.20043642620671,
+          -22.0556805109248,
+          13.410392608085402
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008106808766925707,
+        "connector": "blue",
+        "station": 5,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S06_chassis",
+          "PWR_S06_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.287156161275675,
+          -22.056748224845464,
+          13.417170891779215
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007634604044375534,
+        "connector": "blue",
+        "station": 6,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S06_rubber",
+          "PWR_S06_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.296268289245745,
+          -22.05696075494575,
+          13.41780575992895
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016965507199658808,
+        "connector": "blue",
+        "station": 6,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S06_metal",
+          "PWR_S06_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.29731891970121,
+          -22.05703112962067,
+          13.410897673752885
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008102944166443518,
+        "connector": "blue",
+        "station": 6,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S07_chassis",
+          "PWR_S07_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.288510466179346,
+          21.942805852086266,
+          13.419103589819247
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007633662162541112,
+        "connector": "blue",
+        "station": 7,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S07_rubber",
+          "PWR_S07_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.29763564052436,
+          21.942583705669662,
+          13.419750420817529
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.01696283395787112,
+        "connector": "blue",
+        "station": 7,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S07_metal",
+          "PWR_S07_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -39.298684967916905,
+          21.94251216494146,
+          13.412847111479497
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008106400953289893,
+        "connector": "blue",
+        "station": 7,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S08_chassis",
+          "PWR_S08_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.21073132946543,
+          21.943307648349737,
+          13.416937792076858
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007634671579752089,
+        "connector": "blue",
+        "station": 8,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S08_rubber",
+          "PWR_S08_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.20162104044013,
+          21.943086023852263,
+          13.417572156342878
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.01696565279116417,
+        "connector": "blue",
+        "station": 8,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S08_metal",
+          "PWR_S08_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          39.200569543935465,
+          21.9430130946769,
+          13.410663686764071
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008102696498126196,
+        "connector": "blue",
+        "station": 8,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S09_chassis",
+          "PWR_S09_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.037828040919305896,
+          -35.30409966596689,
+          13.416717272700367
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007633884992059565,
+        "connector": "blue",
+        "station": 9,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S09_rubber",
+          "PWR_S09_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.04696338608549579,
+          -35.30430651488271,
+          13.417343681976892
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016963557522103666,
+        "connector": "blue",
+        "station": 9,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S09_metal",
+          "PWR_S09_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.04794043850002396,
+          -35.30437645957968,
+          13.410078560990605
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008105397567012401,
+        "connector": "blue",
+        "station": 9,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S11_chassis",
+          "PWR_S11_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.03499324265626856,
+          35.193407430018325,
+          13.417213971874657
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007633961416553656,
+        "connector": "blue",
+        "station": 11,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S11_rubber",
+          "PWR_S11_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.044114888726602935,
+          35.193189750428395,
+          13.417857480131989
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016963632811442725,
+        "connector": "blue",
+        "station": 11,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S11_metal",
+          "PWR_S11_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -0.04516473405094201,
+          35.19312262727868,
+          13.410952692238524
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008105152163936324,
+        "connector": "blue",
+        "station": 11,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S12_chassis",
+          "PWR_S12_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.539020993831684,
+          -35.258022005795155,
+          1.4204386894169123
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0076336746415682395,
+        "connector": "blue",
+        "station": 12,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S12_rubber",
+          "PWR_S12_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.548144652014372,
+          -35.258245197537235,
+          1.421085062516942
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016962910286550146,
+        "connector": "blue",
+        "station": 12,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S12_metal",
+          "PWR_S12_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.54919471770112,
+          -35.25831875361558,
+          1.4141815155490929
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008106401264348327,
+        "connector": "blue",
+        "station": 12,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S13_chassis",
+          "PWR_S13_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.4628582053563,
+          -35.25452012562003,
+          1.4164176089797964
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007634599821339565,
+        "connector": "blue",
+        "station": 13,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S13_rubber",
+          "PWR_S13_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.453747364684574,
+          -35.25474529811462,
+          1.4170523450135248
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016965535076864383,
+        "connector": "blue",
+        "station": 13,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S13_metal",
+          "PWR_S13_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.45269614982829,
+          -35.25481951102161,
+          1.4101440423162106
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008102805293328413,
+        "connector": "blue",
+        "station": 13,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S14_chassis",
+          "PWR_S14_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.53503166971334,
+          35.14571107242031,
+          1.4188994210774761
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007634097550775181,
+        "connector": "blue",
+        "station": 14,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S14_rubber",
+          "PWR_S14_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.544154213667255,
+          35.145495824171064,
+          1.4195408528055622
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.01696400369474611,
+        "connector": "blue",
+        "station": 14,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S14_metal",
+          "PWR_S14_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.545201076147542,
+          35.14541702845835,
+          1.4126362004857915
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008105272822486275,
+        "connector": "blue",
+        "station": 14,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S15_chassis",
+          "PWR_S15_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.463300529148203,
+          35.14591398520803,
+          1.4216193287944128
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007634526175443785,
+        "connector": "blue",
+        "station": 15,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S15_rubber",
+          "PWR_S15_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.454177391513046,
+          35.145711434107525,
+          1.422240721228483
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016965319918994505,
+        "connector": "blue",
+        "station": 15,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S15_metal",
+          "PWR_S15_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.453197280298596,
+          35.14562883586624,
+          1.4149720071128358
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008103968536738065,
+        "connector": "blue",
+        "station": 15,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S16_chassis",
+          "PWR_S16_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.534927904547914,
+          35.1920920656449,
+          13.419105155073325
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007634368580121664,
+        "connector": "blue",
+        "station": 16,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S16_rubber",
+          "PWR_S16_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.544057186117428,
+          35.19188660221192,
+          13.419725796794275
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.016964871982795792,
+        "connector": "blue",
+        "station": 16,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S16_metal",
+          "PWR_S16_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          -19.54503364773837,
+          35.191804487856274,
+          13.412460279747208
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008104358911666231,
+        "connector": "blue",
+        "station": 16,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S17_chassis",
+          "PWR_S17_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.460569426375066,
+          -35.304577371639844,
+          13.416214145045457
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.007633653698193839,
+        "connector": "blue",
+        "station": 17,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S17_rubber",
+          "PWR_S17_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.451430921392532,
+          -35.30478477132391,
+          13.416842944895988
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.01696293447750431,
+        "connector": "blue",
+        "station": 17,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "S17_metal",
+          "PWR_S17_GEV259_blue_5pin_envelope"
+        ],
+        "xyz": [
+          19.450454002161486,
+          -35.30485086936569,
+          13.409578356463859
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.008106000315144236,
+        "connector": "blue",
+        "station": 17,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S01_GKL271_766784",
+          "PWR_S01_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.03098434408467,
+          -0.03563942360064974,
+          0.04561997140873865
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281721567911292,
+        "connector": "red",
+        "station": 1,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S01_GKL271_jack0",
+          "PWR_S01_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.03061740481541,
+          -0.037755024182950264,
+          0.048048717007001876
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003697286331189334,
+        "connector": "red",
+        "station": 1,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S03_GKL271_766784",
+          "PWR_S03_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.36646651761533,
+          -0.035096794909096146,
+          0.045619976389649236
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281416867219946,
+        "connector": "red",
+        "station": 3,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S03_GKL271_jack0",
+          "PWR_S03_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.36683343580079,
+          -0.03721241922531464,
+          0.04804871422013553
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.00036971049682338575,
+        "connector": "red",
+        "station": 3,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S04_GKL271_766784",
+          "PWR_S04_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -4.165551480145326,
+          27.16400441453542,
+          0.04561997588469547
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281270423527217,
+        "connector": "red",
+        "station": 4,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S04_GKL271_jack0",
+          "PWR_S04_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -4.165918388870557,
+          27.161888784256092,
+          0.04804871306483653
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.00036970320049699464,
+        "connector": "red",
+        "station": 4,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S05_GKL271_766784",
+          "PWR_S05_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.07964275558467,
+          -22.037013504120928,
+          12.045619978169281
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281117846465123,
+        "connector": "red",
+        "station": 5,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S05_GKL271_jack0",
+          "PWR_S05_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.07927585986778,
+          -22.03912914598145,
+          12.048048711028464
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.00036968870550554435,
+        "connector": "red",
+        "station": 5,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S06_GKL271_766784",
+          "PWR_S06_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.418600200715325,
+          -22.038658986750292,
+          12.04561997620218
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281275756132687,
+        "connector": "red",
+        "station": 6,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S06_GKL271_jack0",
+          "PWR_S06_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.41896710995589,
+          -22.040774614898126,
+          12.048048712815358
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003697030455388778,
+        "connector": "red",
+        "station": 6,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S07_GKL271_766784",
+          "PWR_S07_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.419519025015326,
+          21.96092854136961,
+          12.045619973569963
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281567586408187,
+        "connector": "red",
+        "station": 7,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S07_GKL271_jack0",
+          "PWR_S07_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -39.41988595359402,
+          21.958812928867836,
+          12.048048715593362
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003697181300971596,
+        "connector": "red",
+        "station": 7,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S08_GKL271_766784",
+          "PWR_S08_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.07920370848467,
+          21.96148428129544,
+          12.045619975762172
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281272677635229,
+        "connector": "red",
+        "station": 8,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S08_GKL271_jack0",
+          "PWR_S08_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          39.078836799684694,
+          21.959368652592296,
+          12.04804871275378
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.00036970242602665673,
+        "connector": "red",
+        "station": 8,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S09_GKL271_766784",
+          "PWR_S09_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.1688750054023266,
+          -35.28605568212066,
+          12.045619979050764
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281112549840595,
+        "connector": "red",
+        "station": 9,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S09_GKL271_jack0",
+          "PWR_S09_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.16924190292777327,
+          -35.28817132326517,
+          12.048048711270397
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003696880542084061,
+        "connector": "red",
+        "station": 9,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S11_GKL271_766784",
+          "PWR_S11_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.16611893464932662,
+          35.21138650239523,
+          12.045619977903854
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281272017085837,
+        "connector": "red",
+        "station": 11,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S11_GKL271_jack0",
+          "PWR_S11_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -0.16648584284327916,
+          35.209270866315975,
+          12.048048712579465
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003696959613988635,
+        "connector": "red",
+        "station": 11,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S12_GKL271_766784",
+          "PWR_S12_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.670053145215327,
+          -35.23983368592958,
+          0.045619971822604785
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281860557921902,
+        "connector": "red",
+        "station": 12,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S12_GKL271_jack0",
+          "PWR_S12_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.670420093631215,
+          -35.24194928038211,
+          0.048048718069833796
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.00036973719143772096,
+        "connector": "red",
+        "station": 12,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S13_GKL271_766784",
+          "PWR_S13_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.331321213384673,
+          -35.23629974374582,
+          0.045619978109437714
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281262312024637,
+        "connector": "red",
+        "station": 13,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S13_GKL271_jack0",
+          "PWR_S13_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.33095430604099,
+          -35.23841537852764,
+          0.04804871247133567
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003696961735951912,
+        "connector": "red",
+        "station": 13,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S14_GKL271_766784",
+          "PWR_S14_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.666200330715327,
+          35.16407365493816,
+          0.04561997396384724
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281569114217177,
+        "connector": "red",
+        "station": 14,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S14_GKL271_jack0",
+          "PWR_S14_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.666567259363525,
+          35.161958042209505,
+          0.048048715601651526
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003697181576748625,
+        "connector": "red",
+        "station": 14,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S15_GKL271_766784",
+          "PWR_S15_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.331968126184673,
+          35.16435000994701,
+          0.04561996688462409
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005282022019059696,
+        "connector": "red",
+        "station": 15,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S15_GKL271_jack0",
+          "PWR_S15_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.331601167971115,
+          35.1622344323977,
+          0.04804871945820574
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003697553554442723,
+        "connector": "red",
+        "station": 15,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S16_GKL271_766784",
+          "PWR_S16_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.666196412315326,
+          35.210518117516735,
+          12.045619973868476
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0005281570148802928,
+        "connector": "red",
+        "station": 16,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S16_GKL271_jack0",
+          "PWR_S16_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          -19.66656334105084,
+          35.20840250497109,
+          12.0480487156139
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.0003697183708300392,
+        "connector": "red",
+        "station": 16,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S17_GKL271_766784",
+          "PWR_S17_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.329630200084672,
+          -35.28665476658092,
+          12.045619981187363
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.000528096846377224,
+        "connector": "red",
+        "station": 17,
+        "physical_fit_verified": false
+      },
+      {
+        "time": 0.0,
+        "parts": [
+          "PWR_S17_GKL271_jack0",
+          "PWR_S17_GEV259_red_4pin_envelope"
+        ],
+        "xyz": [
+          19.32926331472168,
+          -35.28877042078622,
+          12.048048709655017
+        ],
+        "kind": "assumed stock plug mating envelope",
+        "hullDistanceM": -0.00036968205843789,
+        "connector": "red",
+        "station": 17,
+        "physical_fit_verified": false
+      }
+    ],
+    "verified": true,
+    "collisions": [],
+    "physical_fit_verified": false,
+    "scope": "engineering model only",
+    "inventory": {
+      "stations": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "counts": {
+        "P40_827494": 15,
+        "GDF323_777970": 15,
+        "GST120_9_667301": 15,
+        "GST4_332200": 15,
+        "GEB271_766783": 15,
+        "GKL271_766784": 15,
+        "GEV259_789617": 15,
+        "GEV225_767652_off_mission": 15,
+        "GEB242_793975": 30
+      },
+      "fixed_perception": 15,
+      "reserved_rover_perception": 5,
+      "source": "research/industrial/release09/p40-extended-power.md",
+      "model_kind": "manufacturer-dimensioned engineering equivalent",
+      "nominal_length_m": 1.8,
+      "cable_envelope_radius_m": 0.007,
+      "connector_envelope_radius_m": 0.01,
+      "clip_attachment_used": false,
+      "physical_dispatch": false,
+      "physical_gaps": [
+        "Cable OD/allowed bend and strain relief",
+        "P40/P2 connector datum",
+        "Dock engagement/actual casing details",
+        "Secured slack and delivered clip dimensions",
+        "Deck access and physical commissioning"
+      ]
+    }
+  }
+}

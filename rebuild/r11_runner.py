@@ -23,15 +23,18 @@ class PoweredScene:
     def __init__(self,provider,variant='original'):
         self.provider=provider
         self.power=None
-        from .r11_storage import profile as storage_profile
-        self.storage=storage_profile()
+        # Scene qualification is independent of a workstation's storage roots.
+        # The fresh runner supplies its explicitly admitted storage profile.
+        self.storage=None
         self.logical_windows=96
         self.anchor_count=4096
         required=('mjcf_parts','inspect_seating','keep_measured','station_power_meshes')
         require(all(callable(getattr(provider,name,None)) for name in required),'Incomplete powered scene API')
         path=ROOT/'research/industrial/release11/powered-scene.json'
         configuration=json.loads(path.read_bytes())
-        receipt_path=Path(configuration['receipt'])
+        receipt_path=(ROOT/configuration['receipt']).resolve(strict=True)
+        require(receipt_path.is_relative_to(ROOT),'Powered audit receipt must stay within the repository')
+        self.audit_receipts={receipt_path:configuration['receipt_sha256']}
         require(digest(receipt_path)==configuration['receipt_sha256'] and
                 digest(ROOT/configuration['layout_source'])==configuration['layout_sha256'],
                 'Changed powered engineering audit receipt or layout')
@@ -45,9 +48,10 @@ class PoweredScene:
             self.variant_source=ROOT/'research/industrial/release09/fixed-view-candidates.json'
             variants=json.loads(self.variant_source.read_bytes())
             candidate=next(v for v in variants['variants'] if v['name']=='R09-preinstall-option-1')
-            alternate=Path('F:/GrayMatter-runs/mobile-energy/powered-r11/s04-powered-seating.json')
+            alternate=ROOT/'research/industrial/release11/audit-receipts/s04-powered-seating.json'
             qualification_digest='77547181be2a14453fb5e5289a91a45e4459f53edd111b06bb141082dd62b446'
             require(digest(alternate)==qualification_digest,'Changed powered S04 seating audit')
+            self.audit_receipts[alternate]=qualification_digest
             checked=json.loads(alternate.read_bytes());self.audit(checked['audit'])
             self.placements=candidate['stations']
             require(checked['variant']==candidate['name'] and checked['station']==candidate['candidate_xyz'] and
@@ -80,6 +84,10 @@ class PoweredScene:
                      ROOT/'research/industrial/release11/compression-allocation-audit.json',
                      ROOT/'research/industrial/release11/retention-budget-evidence.json'):
             hashes[path.relative_to(ROOT).as_posix()]=digest(path)
+        for path,expected in self.audit_receipts.items():
+            actual=digest(path)
+            require(actual==expected,'Changed portable powered audit receipt')
+            hashes[path.relative_to(ROOT).as_posix()]=actual
         if self.variant_source:
             hashes[self.variant_source.relative_to(ROOT).as_posix()]=digest(self.variant_source)
         for name in ('r11_runner','r11_power','r11_smoke','r11_adaptive','r11_mobile_energy','r11_storage','r10_dense_detail_plan','r09_detail_campaign_refine',
@@ -219,7 +227,7 @@ class PoweredScene:
 
 def main(argv=None,*,preflight_only=False):
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source',type=Path,default=ROOT/'public/models/b787_10.stl')
+    parser.add_argument('--source',type=Path,help='Arbitrary input STL (default local example if supplied)')
     parser.add_argument('--job',type=Path,default=None)
     parser.add_argument('--storage-root',type=Path,action='append',default=[],help='Existing dedicated directory on a newly authorized external volume; repeatable')
     parser.add_argument('--primary-root',type=Path,help='Primary job/metadata/rover volume; must be a verified authorized root')
@@ -243,6 +251,12 @@ def main(argv=None,*,preflight_only=False):
     require(1<=a.logical_windows<=384 and 128<=a.anchors<=8192 and a.windows>0 and a.budget_windows>0 and a.budget_rover_views>0,
             'Invalid adaptive logical or storage allocation settings')
     a.check=a.check or preflight_only
+    explicit_source=a.source is not None
+    a.source=a.source or ROOT/'public/models/b787_10.stl'
+    if explicit_source or not a.check:
+        require(a.source.is_file(),'Input STL does not exist: '+str(a.source))
+    from .engine_scene import HANGAR
+    require(HANGAR.is_file(),'Supply the organizer Hangar_model.stl at public/models/Hangar_model.stl')
     from .r11_storage import configuration,budget
     primary_hint=a.primary_root
     if a.job and primary_hint is None and a.output_volume is None:primary_hint=a.job.resolve().parent
@@ -276,7 +290,7 @@ def main(argv=None,*,preflight_only=False):
         adapter.storage=storage
         print('Powered model qualification:',json.dumps(adapter.qualification))
         if not a.check:adapter.identity()
-    except (ModuleNotFoundError,ValueError) as exc:
+    except (ModuleNotFoundError,ValueError,OSError) as exc:
         holds.append('Powered scene: '+str(exc))
     if window_allowance(ledger,1,COARSE_SECONDS,DETAIL_SECONDS)<1:
         holds.append('Powered adaptive stage cannot be admitted')

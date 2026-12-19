@@ -32,7 +32,10 @@ def main():
     if '--job' not in args and not any(arg.startswith('--job=') for arg in args):
         def value(flag):
             return args[args.index(flag)+1] if flag in args else next((x.split('=',1)[1] for x in args if x.startswith(flag+'=')),None)
-        primary=Path(value('--output-volume') or value('--primary-root') or 'C:/GrayMatter-runs')
+        from .r11_storage import configuration
+        roots=[Path(args[i+1]) for i,x in enumerate(args) if x=='--storage-root']
+        roots.extend(Path(x.split('=',1)[1]) for x in args if x.startswith('--storage-root='))
+        primary,_,_=configuration(roots,value('--primary-root'),value('--output-volume'),'--external-only' in args)
         args=[*args,'--job',str(primary/('r11-'+time.strftime('%Y%m%d-%H%M%S')))]
     job=Path(args[args.index('--job')+1]) if '--job' in args else Path(next(a.split('=',1)[1] for a in args if a.startswith('--job=')))
     from .r11_runner import main as check

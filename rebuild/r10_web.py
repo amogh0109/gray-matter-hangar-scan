@@ -98,7 +98,6 @@ class Service(Local):
         s=self.server
         from .r10_manual import GPU,environment
         powered=getattr(s,'powered_config',None)
-        env=environment(True)
         if powered is not None:
             from .r11_storage import runtime_environment
             env=runtime_environment(job.parent,True)
@@ -109,6 +108,7 @@ class Service(Local):
             if getattr(s,'external_only',False):command.append('--external-only')
             env['GRAYMATTER_R11_MANUAL']='1';env['GRAYMATTER_R11_UPLOAD']='1'
         else:
+            env=environment(True)
             command=[str(GPU),'-B','-u','-m','rebuild.r10_runner',str(source),str(job),
                      '--surveys',str(s.surveys),'--detail-windows',str(s.windows)]
             if s.power_profile:command.extend(['--power-profile',str(s.power_profile)])
@@ -134,10 +134,11 @@ class Service(Local):
                 if getattr(s,'evaluate',False):
                     from .r10_manual import DESKTOP,environment
                     s.note='Sealed R11 cloud; independent offline assessment in progress'
-                    audit_env=environment(False)
                     if getattr(s,'powered_config',None) is not None:
                         from .r11_storage import runtime_environment
                         audit_env=runtime_environment(job.parent,False)
+                    else:
+                        audit_env=environment(False)
                     with subprocess.Popen([str(DESKTOP),'-B','-u','-m','analysis.r10_audit',str(job),str(source)],
                         cwd=HERE.parent,env=audit_env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,
                         encoding='utf8',errors='replace') as audit:
