@@ -1,0 +1,288 @@
+"""Interactive presentation proxy for the already-running judge acquisition service.
+
+The existing judge_gateway owns uploads, workers, and result artifacts. This
+process reads completed measurement records for display only and can be
+restarted without stopping a simulation.
+"""
+import argparse
+import http.client
+import json
+import os
+import queue
+import re
+import sys
+import threading
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import numpy as np
+
+ID = re.compile(r"[a-f0-9]{32}")
+STATIONS = (1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17)
+FRONTEND = Path(__file__).parent / "dashboard"
+
+
+def read(path):
+    try:
+        return json.loads(path.read_bytes())
+    except (OSError, ValueError):
+        return None
+
+
+class VisualState:
+    def __init__(self, project, data, token):
+        self.project, self.data = project, data
+        self.prefix = f"/judge/{token}/"
+        config = read(project / "research/industrial/release09/fixed-view-candidates.json")
+        variant = next(v for v in config["variants"] if v["name"] == "R09-preinstall-option-1")
+        self.stations = variant["stations"]
+        self.samples = {}
+        self.requests = queue.Queue()
+        self.pending = set()
+        self.lock = threading.Lock()
+        threading.Thread(target=self.sample_loop, daemon=True).start()
+
+    def state(self, job_id):
+        if not ID.fullmatch(job_id):
+            return None
+        return read(self.data / f"{job_id}.state.json")
+
+    def stations_for(self, job_id):
+        job = self.data / job_id
+        records = []
+        for pass_no in (0, 1):
+            for sid in STATIONS:
+                record = read(job / f"pass{pass_no}" / f"S{sid:02}.json")
+                if record and record.get("id") == sid and record.get("points", 0) >= 0 and record.get("raw_sha256"):
+                    records.append((pass_no, sid, record))
+        return records
+
+    def status(self, job_id):
+        record = self.state(job_id)
+        if record is None:
+            return None
+        job = self.data / job_id
+        records = self.stations_for(job_id)
+        captured = [{"pass": p, "id": sid, "points": rec["points"], "xyz": rec["xyz"],
+                     "fit_accepted": rec.get("fit", {}).get("accepted"), "key": f"{p}-{sid}-{rec['raw_sha256'][:12]}"}
+                    for p, sid, rec in records]
+        progress_lines = []
+        progress = job / "progress.log"
+        try:
+            with progress.open("rb") as stream:
+                stream.seek(max(0, progress.stat().st_size - 9000))
+                progress_lines = stream.read().decode("utf-8", "replace").splitlines()[-16:]
+        except OSError:
+            pass
+        mission = read(job / "motion/mission-result.json")
+        summary = read(job / "summary.json")
+        if record["status"] == "complete" and summary:
+            phase = "complete"
+        elif record["status"] in ("failed", "interrupted"):
+            phase = "stopped"
+        elif (job / "motion").is_dir():
+            phase = "rover"
+        elif any(job.glob("detail-*")) or any(job.glob("survey-*")):
+            phase = "adaptive"
+        elif (job / "pass1").is_dir():
+            phase = "survey2"
+        elif (job / "pass0").is_dir():
+            phase = "survey1"
+        else:
+            phase = "preparing"
+        return {"status": record["status"], "message": record["message"], "phase": phase,
+                "stations": self.stations, "captures": captured, "native_rows": sum(c["points"] for c in captured),
+                "recent": progress_lines, "summary": {k: summary[k] for k in ("points", "merged_bytes", "merged_sha256") if k in summary} if summary else None,
+                "motion_events": mission.get("motion_events") if mission else None,
+                "sample_mode": "display-only native measurement subset"}
+
+    def sample(self, job_id, pass_no, sid):
+        if self.state(job_id) is None or pass_no not in (0, 1) or sid not in STATIONS:
+            return None, False
+        path = self.data / job_id / f"pass{pass_no}" / f"S{sid:02}.json"
+        record = read(path)
+        if not record or not record.get("raw_sha256"):
+            return None, False
+        key = (job_id, pass_no, sid, record["raw_sha256"])
+        with self.lock:
+            if key in self.samples:
+                return self.samples[key], True
+            if key not in self.pending:
+                self.pending.add(key)
+                self.requests.put((key, path.parent, record))
+        return None, True
+
+    def sample_loop(self):
+        from rebuild.r08_compact import _projection
+        from rebuild.r10_native_store import Records
+
+        while True:
+            key, stage, record = self.requests.get()
+            try:
+                if not record["points"]:
+                    data = b""
+                else:
+                    data = self.project_sample(stage, record, Records, _projection)
+                with self.lock:
+                    self.samples[key] = data
+            except (OSError, ValueError, KeyError, RuntimeError):
+                # A file can be in the process of closing. Future requests retry.
+                pass
+            finally:
+                with self.lock:
+                    self.pending.discard(key)
+                self.requests.task_done()
+
+    @staticmethod
+    def project_sample(stage, record, Records, projection):
+        """A bounded subset of sealed, hash-checked native rows, never STL points."""
+        emit = projection(stage, record)
+        with Records(record) as native:
+            if native.compact:
+                blocks = np.unique(np.linspace(0, len(native.blocks) - 1, min(len(native.blocks), 12), dtype=int))
+                parts = []
+                for index in blocks:
+                    block = native.block(int(index))
+                    pick = np.linspace(0, len(block) - 1, min(256, len(block)), dtype=int)
+                    parts.append(emit(block[pick]))
+                points = np.concatenate(parts, axis=0)
+            else:
+                picks = np.linspace(0, native.n - 1, min(3072, native.n), dtype=np.int64)
+                points = emit(native.take(picks))
+        return np.ascontiguousarray(points, dtype="<f4").tobytes()
+
+
+class Handler(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
+
+    def log_message(self, *_):
+        pass
+
+    def send(self, status, body, content_type="application/json"):
+        if isinstance(body, dict):
+            body = json.dumps(body).encode()
+        elif isinstance(body, str):
+            body = body.encode()
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Referrer-Policy", "no-referrer")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def route(self):
+        path = urlsplit(self.path).path
+        prefix = self.server.visual.prefix
+        return path[len(prefix):] if path.startswith(prefix) else None
+
+    def do_POST(self):
+        if self.route() != "new":
+            self.close_connection = True
+            return self.send(404, {"message": "Not found"})
+        length = self.headers.get("Content-Length", "")
+        if not length.isdecimal() or len(length) > 10 or not 84 <= int(length) <= 96 * 1024 * 1024:
+            self.close_connection = True
+            return self.send(413, {"message": "STL must be between 84 bytes and 96 MiB."})
+        return self.proxy("POST", self.rfile)
+
+    def do_GET(self):
+        visual = self.server.visual
+        path = self.route()
+        if path is None:
+            return self.send(404, {"message": "Not found"})
+        if path == "":
+            return self.send(200, (FRONTEND / "home.html").read_bytes(), "text/html; charset=utf-8")
+        if path.startswith("assets/"):
+            return self.asset(path[7:])
+        job = re.fullmatch(r"job/([a-f0-9]{32})/(.*)", path)
+        if job and visual.state(job[1]):
+            job_id, tail = job.groups()
+            if tail == "":
+                return self.send(200, (FRONTEND / "job.html").read_bytes(), "text/html; charset=utf-8")
+            if tail == "live.json":
+                return self.send(200, visual.status(job_id))
+            if sample := re.fullmatch(r"sample/([01])/([0-9]{1,2})", tail):
+                data, exists = visual.sample(job_id, int(sample[1]), int(sample[2]))
+                if data is not None:
+                    return self.send(200, data, "application/octet-stream")
+                return self.send(202 if exists else 404, {"status": "preparing display subset" if exists else "not sealed"})
+        self.proxy("GET")
+
+    def asset(self, name):
+        project = self.server.visual.project
+        static = {"style.css": (FRONTEND / "style.css", "text/css"), "live.js": (FRONTEND / "live.js", "text/javascript"),
+                  "home.js": (FRONTEND / "home.js", "text/javascript"),
+                  "three.module.js": (project / "node_modules/three/build/three.module.js", "text/javascript"),
+                  "three.core.js": (project / "node_modules/three/build/three.core.js", "text/javascript"),
+                  "OrbitControls.js": (project / "node_modules/three/examples/jsm/controls/OrbitControls.js", "text/javascript"),
+                  "STLLoader.js": (project / "node_modules/three/examples/jsm/loaders/STLLoader.js", "text/javascript"),
+                  "hangar.stl": (project / "public/models/Hangar_model.stl", "application/octet-stream")}
+        if name == "p40.bin":
+            from rebuild.display import product
+            return self.send(200, product("p40-gst"), "application/octet-stream")
+        if name in static:
+            source, kind = static[name]
+            if source.is_file():
+                return self.send(200, source.read_bytes(), kind)
+        return self.send(404, {"message": "Not found"})
+
+    def proxy(self, method, body=None):
+        connection = http.client.HTTPConnection("127.0.0.1", self.server.backend_port, timeout=180)
+        headers = {"Host": f"127.0.0.1:{self.server.backend_port}"}
+        for key in ("Range", "If-Range", "Content-Type", "Content-Length"):
+            if self.headers.get(key):
+                headers[key] = self.headers[key]
+        try:
+            if method == "POST":
+                connection.putrequest(method, self.path, skip_host=True)
+                for key, value in headers.items():
+                    connection.putheader(key, value)
+                connection.endheaders()
+                remaining = int(headers["Content-Length"])
+                while remaining:
+                    chunk = body.read(min(remaining, 1024 * 1024))
+                    if not chunk:
+                        raise OSError("Incomplete upload")
+                    connection.send(chunk)
+                    remaining -= len(chunk)
+            else:
+                connection.request(method, self.path, headers=headers)
+            response = connection.getresponse()
+            self.send_response(response.status)
+            for key in ("Content-Type", "Content-Length", "Content-Disposition", "Content-Range", "Accept-Ranges", "ETag"):
+                if value := response.getheader(key):
+                    self.send_header(key, value)
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Referrer-Policy", "no-referrer")
+            self.end_headers()
+            while chunk := response.read(1024 * 1024):
+                self.wfile.write(chunk)
+        except (OSError, http.client.HTTPException):
+            self.close_connection = True
+        finally:
+            connection.close()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--project", required=True, type=Path)
+    parser.add_argument("--data", required=True, type=Path)
+    parser.add_argument("--port", type=int, default=8766)
+    parser.add_argument("--backend-port", type=int, default=8765)
+    args = parser.parse_args()
+    project, data = args.project.resolve(strict=True), args.data.resolve(strict=True)
+    sys.path.insert(0, str(project))
+    os.chdir(project)
+    token = read(data / "access.json")["token"]
+    with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
+        server.visual = VisualState(project, data, token)
+        server.backend_port = args.backend_port
+        print(f"Interactive judge dashboard ready on {args.port}", flush=True)
+        server.serve_forever()
+
+
+if __name__ == "__main__":
+    main()

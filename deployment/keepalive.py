@@ -33,9 +33,9 @@ def healthy(origin, access):
         return False
 
 
-def listening():
+def listening(port=PORT):
     try:
-        with socket.create_connection(("127.0.0.1", PORT), timeout=2):
+        with socket.create_connection(("127.0.0.1", port), timeout=2):
             return True
     except OSError:
         return False
@@ -49,11 +49,20 @@ def start_gateway(project, root):
                                 creationflags=subprocess.CREATE_NO_WINDOW)
 
 
-def start_tunnel(root, access):
+def start_visual(project, root, port):
+    with (root / "visual-gateway-recovery.log").open("ab") as stream:
+        return subprocess.Popen([sys.executable, "-B", "-u", str(project / "submission/hosting/visual_gateway.py"),
+                                 "--project", str(project), "--data", str(root / "jobs"),
+                                 "--port", str(port), "--backend-port", str(PORT)],
+                                cwd=project, stdout=stream, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                                creationflags=subprocess.CREATE_NO_WINDOW)
+
+
+def start_tunnel(root, access, port=PORT):
     filename = root / f"tunnel-recovery-{int(time.time())}.log"
     with filename.open("wb") as stream:
         process = subprocess.Popen([str(root / "cloudflared.exe"), "tunnel", "--no-autoupdate", "--url",
-                                    f"http://127.0.0.1:{PORT}"], stdin=subprocess.DEVNULL,
+                                    f"http://127.0.0.1:{port}"], stdin=subprocess.DEVNULL,
                                    stdout=stream, stderr=subprocess.STDOUT, creationflags=subprocess.CREATE_NO_WINDOW)
     for _ in range(30):
         if process.poll() is not None:
@@ -91,6 +100,8 @@ def main():
     project = args.project.resolve(strict=True)
     access = json.loads((root / "jobs/access.json").read_text(encoding="utf-8"))["token"]
     origin = json.loads((root / "pages/backend.json").read_text(encoding="utf-8-sig"))["origin"]
+    visual_config = root / "visual-ui-config.json"
+    public_port = json.loads(visual_config.read_text(encoding="utf-8-sig"))["port"] if visual_config.exists() else PORT
     # Process-scoped sleep prevention; releasing this monitor restores the previous OS policy.
     ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
     log(root, "Monitor started; local system sleep prevention requested. Source branch unchanged.")
@@ -101,15 +112,22 @@ def main():
         if (root / "stop-monitor.request").exists():
             log(root, "Operator requested monitor stop.")
             break
-        local = healthy(f"http://127.0.0.1:{PORT}", access)
+        backend = healthy(f"http://127.0.0.1:{PORT}", access)
+        local = backend and (public_port == PORT or healthy(f"http://127.0.0.1:{public_port}", access))
         remote = healthy(origin, access) if local else False
-        log(root, f"local={local} external={remote} origin={origin}")
-        if not local and not listening():
+        log(root, f"backend={backend} local={local} external={remote} origin={origin}")
+        if not backend and not listening():
             try:
                 start_gateway(project, root)
                 log(root, "Started replacement gateway after loopback listener disappeared.")
             except OSError:
                 log(root, "Gateway restart failed; will retry.")
+        if public_port != PORT and not listening(public_port):
+            try:
+                start_visual(project, root, public_port)
+                log(root, "Started replacement visualization gateway.")
+            except OSError:
+                log(root, "Visualization gateway restart failed; will retry.")
         if local and not remote:
             failures += 1
         else:
@@ -118,7 +136,7 @@ def main():
             try:
                 if tunnel and tunnel.poll() is None:
                     tunnel.terminate()
-                tunnel, replacement = start_tunnel(root, access)
+                tunnel, replacement = start_tunnel(root, access, public_port)
                 if replacement:
                     origin = replacement
                     pending_origin = replacement
