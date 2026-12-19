@@ -20,6 +20,7 @@
 </main>
 <script>
   const input=document.getElementById('code'), message=document.getElementById('message');
+  let jobPath='';
   async function connect(){
     const code=input.value.trim();
     if(!/^[A-Za-z0-9_-]{43}$/.test(code)){message.textContent='Enter the access code supplied with the submission.';return;}
@@ -30,10 +31,13 @@
       const {origin}=await response.json();
       const target=new URL(origin);
       if(target.protocol!=='https:'||!target.hostname.endsWith('.trycloudflare.com')||target.pathname!=='/')throw Error('Invalid gateway');
-      location.replace(target.origin+'/judge/'+encodeURIComponent(code)+'/');
+      location.replace(target.origin+'/judge/'+encodeURIComponent(code)+'/'+jobPath);
     }catch{message.textContent='The gateway is temporarily unavailable. Please try again shortly.';}
   }
   document.getElementById('access').addEventListener('submit',event=>{event.preventDefault();connect()});
-  if(location.hash.length>1){input.value=location.hash.slice(1);connect()}
+  if(location.hash.length>1){
+    const match=location.hash.slice(1).match(/^([A-Za-z0-9_-]{43})(?:\/job\/([a-f0-9]{32})\/?)?$/);
+    if(match){input.value=match[1];jobPath=match[2]?'job/'+match[2]+'/':'';connect()}
+  }
 </script>
 </body></html>
