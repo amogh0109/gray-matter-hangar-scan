@@ -45,6 +45,7 @@ class VisualState:
         self.rover = RoverDisplay()
         from best_detail import ArchiveDetail
         self.best_detail = ArchiveDetail(data.parent / "best-detail-index")
+        self.full_downloads = threading.BoundedSemaphore(2)
         threading.Thread(target=self.sample_loop, daemon=True).start()
 
     def state(self, job_id):
@@ -204,6 +205,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         visual = self.server.visual
+        if urlsplit(self.path).path == "/best-full.ply":
+            return self.best_full_download()
         if urlsplit(self.path).path == "/best-detail":
             return self.best_archive_detail(visual.best_detail)
         path = self.route()
@@ -248,6 +251,80 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send(200, data, "application/octet-stream")
                 return self.send(202 if exists else 404, {"status": "preparing display subset" if exists else "not sealed"})
         self.proxy("GET")
+
+    def do_HEAD(self):
+        if urlsplit(self.path).path == "/best-full.ply":
+            return self.best_full_download(head=True)
+        self.send_response(404)
+        self.send_header("Content-Length","0")
+        self.end_headers()
+
+    def best_full_download(self,head=False):
+        from best_detail import FINAL
+        try:
+            receipt = json.loads((FINAL/"aggregate-export.json").read_bytes())
+            source = FINAL/"aggregate.ply"
+            size = source.stat().st_size
+            if size!=receipt["bytes"] or receipt["file"]!="aggregate.ply":
+                raise ValueError("Archive mismatch")
+        except (OSError,ValueError,KeyError):
+            self.send_response(503)
+            self.send_header("Content-Length","0")
+            self.end_headers()
+            return
+        etag = '"' + receipt["sha256"] + '"'
+        start,stop = 0,size-1
+        partial = False
+        request_range = self.headers.get("Range")
+        if request_range and (not self.headers.get("If-Range") or self.headers["If-Range"]==etag):
+            match = re.fullmatch(r"bytes=([0-9]{0,20})-([0-9]{0,20})",request_range)
+            if match and (match[1] or match[2]):
+                if match[1]:
+                    start = int(match[1])
+                    stop = min(size-1,int(match[2])) if match[2] else size-1
+                else:
+                    start = max(0,size-int(match[2]))
+                partial = 0<=start<=stop<size
+            if not partial:
+                self.send_response(416)
+                self.send_header("Content-Range",f"bytes */{size}")
+                self.send_header("Content-Length","0")
+                self.end_headers()
+                return
+        gate = self.server.visual.full_downloads
+        if not head and not gate.acquire(blocking=False):
+            self.send_response(503)
+            self.send_header("Retry-After","30")
+            self.send_header("Content-Length","0")
+            self.end_headers()
+            return
+        try:
+            length = stop-start+1
+            self.send_response(206 if partial else 200)
+            self.send_header("Content-Type","application/octet-stream")
+            self.send_header("Content-Disposition",'attachment; filename="gray-matter-best-full-scan.ply"')
+            self.send_header("Content-Length",str(length))
+            self.send_header("Accept-Ranges","bytes")
+            self.send_header("ETag",etag)
+            self.send_header("Cache-Control","no-store")
+            self.send_header("X-Content-Type-Options","nosniff")
+            if partial:
+                self.send_header("Content-Range",f"bytes {start}-{stop}/{size}")
+            self.end_headers()
+            if not head:
+                with source.open("rb") as stream:
+                    stream.seek(start)
+                    while length:
+                        chunk = stream.read(min(length,1024*1024))
+                        if not chunk:
+                            raise OSError("Incomplete archive")
+                        self.wfile.write(chunk)
+                        length -= len(chunk)
+        except OSError:
+            self.close_connection = True
+        finally:
+            if not head:
+                gate.release()
 
     def best_archive_detail(self, detail):
         try:

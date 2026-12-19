@@ -173,7 +173,7 @@ function select(id) {
   info.replaceChildren();
   const title = document.createElement('strong');
   title.textContent = stationName(id) + ' · Leica P40';
-  info.append(title, document.createElement('br'), 'Installed XYZ ' + station.xyz.map(x => x.toFixed(2)).join(', ') + ' m');
+  info.append(title, document.createElement('br'), 'Scanner location ' + station.xyz.map(x => x.toFixed(2)).join(', ') + ' m');
   for (let pass = 0; pass < 2; pass++) {
     const capture = station.captures.find(c => c.pass === pass);
     info.append(document.createElement('br'), 'Pass ' + (pass + 1) + ' · ' + (capture ? number(capture.points) + ' measured points' + (capture.fit_accepted === false ? ' · alignment rejected' : '') : 'Waiting for scan'));

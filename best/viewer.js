@@ -18,7 +18,22 @@ byId('assessment-count').textContent = n(data.assessment.samples);
 byId('interval').textContent = coverage['3mm'].wilson_95_percent.map(percent).join(' – ');
 byId('file-size').textContent = (data.full_ply_bytes / 1e9).toFixed(2) + ' GB';
 byId('digest').textContent = data.full_ply_sha256;
-byId('preview-count').textContent = '· ' + n(data.preview_fixed + data.preview_wrist) + ' rows';
+byId('preview-count').textContent = '· ' + n(data.preview_fixed + data.preview_wrist) + ' points';
+byId('full-download').addEventListener('click',async event=>{
+  event.preventDefault();
+  const note = byId('download-note');
+  note.textContent = 'Connecting to the complete scan file…';
+  try {
+    const response = await fetch('../backend.json?t='+Date.now(),{cache:'no-store'});
+    const config = await response.json();
+    const url = new URL(config.origin);
+    if (!response.ok || url.protocol!=='https:' || !url.hostname.endsWith('.trycloudflare.com') || url.pathname!=='/') throw Error('Unavailable');
+    note.textContent = 'The full scan is 21.55 GB. Your browser will start the download.';
+    location.href = url.origin+'/best-full.ply';
+  } catch (_) {
+    note.textContent = 'The full scan download is temporarily unavailable. The preview is still ready to download.';
+  }
+});
 
 try {
   const host = byId('viewport');

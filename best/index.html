@@ -19,7 +19,7 @@
       <div class="metric main-metric"><small>Surface captured within 3 mm</small><strong id="primary">—</strong><div class="meter"><div id="bar"></div></div><span>Challenge accuracy target</span></div>
       <div class="metric"><small>Surface captured within 100 mm</small><strong id="secondary">—</strong><span>Broader coverage check</span></div>
       <div class="metric"><small>Total points captured</small><strong id="rows">—</strong><span>All stored measurements</span></div>
-      <div class="metric"><small>Typical measurement error</small><strong id="rms">—</strong><span>Root mean square, after removing distant outliers</span></div>
+      <div class="metric"><small>Typical measurement error</small><strong id="rms">—</strong><span>Calculated after removing distant points</span></div>
     </section>
     <div class="layout">
       <section class="card visual">
@@ -27,7 +27,7 @@
         <div id="viewport" class="viewport"><div class="hud">Drag to rotate · Scroll to zoom · Double-click a part for more detail</div><div class="legend"><span class="key fixed">Fixed scanners</span><span class="key wrist">Rover scanner</span></div></div>
         <div class="controls">
           <div class="views"><button data-view="perspective" aria-pressed="true">Perspective</button><button data-view="top" aria-pressed="false">Top</button><button data-view="side" aria-pressed="false">Side</button></div>
-          <div class="layers"><button id="fixed" aria-pressed="true">Fixed scans</button><button id="wrist" aria-pressed="true">Wrist scans</button></div>
+          <div class="layers"><button id="fixed" aria-pressed="true">Fixed scanners</button><button id="wrist" aria-pressed="true">Rover scanner</button></div>
           <label class="size">Point size <input id="point-size" type="range" min="1" max="4" step=".25" value="1.5"></label>
         </div>
         <p class="caption" id="preview-note">Zoom in or double-click a part of the aircraft to load more captured points. The scores are calculated from the complete scan.</p>
@@ -44,6 +44,8 @@
         </section>
         <section class="card"><div class="card-head"><h2>Downloads and reports</h2></div><div class="links">
           <a class="primary" href="preview.ply" download>Download preview point cloud <span id="preview-count"></span></a>
+          <a id="full-download" href="#">Download complete scan (21.55 GB)</a>
+          <small id="download-note" style="color:var(--muted)">Large PLY file. A download manager can resume an interrupted transfer.</small>
           <a href="result.json" download>Download scan results (JSON)</a>
           <a href="https://github.com/amogh0109/gray-matter-hangar-scan/blob/main/analysis/history/20261218-180420-794329-r15-next-continuation.json">Independent accuracy report ↗</a>
           <a href="https://github.com/amogh0109/gray-matter-hangar-scan/blob/main/submission/FINAL-RUN-RECEIPT.md">How we captured the scan ↗</a>
@@ -51,7 +53,7 @@
         <section class="scope"><h2>How we achieved this result</h2><p>We combined measurements collected by fixed scanners and the rover across several simulation runs. The combined scan file is complete and its accuracy has been independently checked.</p><p>Our best single continuous run reached 97.1299% within 3 mm before it was stopped. A fully completed single-run result is still pending.</p></section>
       </aside>
     </div>
-    <details class="foot"><summary>Technical verification information</summary><p>Final R15 staged aggregate. Full scan file SHA-256 <code id="digest">—</code></p></details>
+    <details class="foot"><summary>Technical verification information</summary><p>Final R15 staged aggregate. Error metric: point-to-mesh RMS after a 100 mm cutoff. Full scan file SHA-256 <code id="digest">—</code></p></details>
   </main>
   <script type="module" src="viewer.js"></script>
 </body>
