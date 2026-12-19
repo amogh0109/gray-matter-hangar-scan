@@ -1,6 +1,6 @@
 # Current checklist update — 18 December 2026
 
-> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open verification gaps are explicitly labeled **NOT VERIFIED** in the current guide.
+> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open hardware evidence gaps are explicitly labeled **NOT VERIFIED**; other open requirements are described directly.
 
 
 See [price evidence and remaining technical gaps](PRICE-AND-RELEASE-NOTE.md), [revised three-page BOM](Gray-Matter-BOM.pdf) and [current delivery status](DELIVERY-STATUS.md). The public source and judge website have been delivered, but the new uploaded job has not completed its stitched PLY. The independently assessed best staged aggregate does not establish the fresh autonomous condition. Full installed pricing remains unknown despite a $621,987 sourced planning subtotal.

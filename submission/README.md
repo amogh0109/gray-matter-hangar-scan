@@ -1,6 +1,6 @@
 # Hangar Scan Challenge submission workspace
 
-> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open verification gaps are explicitly labeled **NOT VERIFIED** in the current guide.
+> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open hardware evidence gaps are explicitly labeled **NOT VERIFIED**; other open requirements are described directly.
 
 
 **Status as of 2026-12-18. Final implementation freeze; local submission candidate prepared with known gaps and delivery approvals outstanding.**

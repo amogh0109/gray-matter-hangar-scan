@@ -1,6 +1,6 @@
 # Evidence and release reproduction handoff
 
-> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open verification gaps are explicitly labeled **NOT VERIFIED** in the current guide.
+> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open hardware evidence gaps are explicitly labeled **NOT VERIFIED**; other open requirements are described directly.
 
 
 Snapshot on 2026-12-18. This is an internal packaging handoff. The software integration owner must supply the final executable and run evidence before the release can be described as submission-ready.

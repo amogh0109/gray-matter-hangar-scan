@@ -2468,12 +2468,12 @@
     "sha256": "13fb93c88560f63f269e9161fe3656853c0c79afb66391085d639c916c5a1c0b"
   },
   "submission/CHECKLIST.md": {
-    "bytes": 10608,
-    "sha256": "7af986d35e715671036e2c9a1cdd7533ad5d2965afd1a4fb40e97bd3eed5eeb7"
+    "bytes": 10640,
+    "sha256": "20d2658629d402fb0f5644a70e127b2dc0b5d81840d1634bd558c0570b4915de"
   },
   "submission/DELIVERY-STATUS.md": {
-    "bytes": 8519,
-    "sha256": "9d767bcc45ef5a8b3bc4945c03cb1c3a22bff8ad8a3ef6cf277129a209e1fc98"
+    "bytes": 8551,
+    "sha256": "615656493e5204bf3fa392bf14837d68dd541069bc096fad530e4becada3cf8a"
   },
   "submission/FINAL-RUN-RECEIPT.md": {
     "bytes": 4032,
@@ -2488,20 +2488,20 @@
     "sha256": "828bbf36e6e6f3fb48e7799e45765dba64da3d2d672e13236c622a086b9ddf81"
   },
   "submission/PRICE-AND-RELEASE-NOTE.md": {
-    "bytes": 7282,
-    "sha256": "aba52ba26ccc6802c79827ef9186e31679f3b47182d17f298ad2d8e414e58b3c"
+    "bytes": 7314,
+    "sha256": "156ab1a734398dfe86366f575a2ab2215498bed657e24fa9ecb068cb3cecb871"
   },
   "submission/README.md": {
-    "bytes": 3769,
-    "sha256": "3dfe82444a6645ae1b0e0132f65c23e46ec1cf0faab636a5f8193a071cbc8533"
+    "bytes": 3801,
+    "sha256": "90ab43adf6d66afce3f07b6e14599ed4741979b18d323324b00f2d4a01584ce6"
   },
   "submission/REPRODUCTION.md": {
-    "bytes": 12723,
-    "sha256": "e034c033aabf0c55507be72875afcf4439637c00b2f35e0863527cd1fdd0dc4b"
+    "bytes": 12755,
+    "sha256": "dc797137a91f62770759723b09a586cabb0e88b79c2dadc19fd81271c2efa988"
   },
   "submission/RUN-AND-EVIDENCE.md": {
-    "bytes": 6989,
-    "sha256": "2db9e36818b80cd42f7bbaf10cc4c03ffc197ca2d5c50686433aa0f556b0155c"
+    "bytes": 7069,
+    "sha256": "4218cd1e96bda2eb1a6ca77c4446e06559292319aeba79e19fcd1b2c40707365"
   },
   "submission/bom.csv": {
     "bytes": 7623,
@@ -2528,8 +2528,8 @@
     "sha256": "ccac7790f4835c6866cc478b0aa267446841444ef1a08bbfd8ab5a9c19b4e34d"
   },
   "submission/sensor-config.json": {
-    "bytes": 13877,
-    "sha256": "66178aa93ccc99abaec9a18d658db4cb9588466083791b41c3c9e8978918bb08"
+    "bytes": 13863,
+    "sha256": "9d01edb4bfa8d3c0e0bee671890d435a269ba000f326ecc582b10f885a12db85"
   },
   "submission/system-writeup.md": {
     "bytes": 3813,

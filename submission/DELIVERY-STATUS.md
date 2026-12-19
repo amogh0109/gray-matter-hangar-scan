@@ -1,6 +1,6 @@
 # Current delivery update — 18 December 2026
 
-> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open verification gaps are explicitly labeled **NOT VERIFIED** in the current guide.
+> Current reviewer update: [Final reviewer guide and verification status](RUN-AND-EVIDENCE.md) and [effective sensor evidence index](sensor-config.json). The earlier planning checklist below is retained for chronology. Open hardware evidence gaps are explicitly labeled **NOT VERIFIED**; other open requirements are described directly.
 
 
 The public GitHub repository contains the frozen simulator code and the revised three-page BOM documentation. The priced and benchmark estimate subtotal is $621,987 USD; exact integrated rover and MR130 camera quotes and essential installation costs are still open. See [price evidence and remaining technical gaps](PRICE-AND-RELEASE-NOTE.md) and the [revised BOM](Gray-Matter-BOM.pdf).

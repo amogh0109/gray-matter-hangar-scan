@@ -342,7 +342,7 @@
     "NOT VERIFIED: P40 native phase, physical energy and narrow-window timing",
     "NOT VERIFIED: Physical base and arm calibrated motion/acceleration",
     "NOT VERIFIED: Loaded battery/charging and MR130 mobile electrical supply",
-    "NOT VERIFIED: Independent clean fresh end-to-end run; legacy FARO config not active"
+    "Independent clean fresh end-to-end run; legacy FARO config not active"
   ],
   "active_perception_product_count": 18,
   "inactive_factory_reference_count": 2,
