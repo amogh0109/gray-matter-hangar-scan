@@ -219,7 +219,16 @@ class Handler(BaseHTTPRequestHandler):
             if tail == "rover.json":
                 motion = visual.data / job_id / "motion"
                 source, poses = visual.rover.poses(motion)
-                return self.send(200, {"source": source, "poses": poses, "frames": visual.rover.frames(motion)})
+                frames = visual.rover.frames(motion)
+                current = visual.status(job_id)
+                settled = None
+                for line in reversed(current["recent"]):
+                    if match := re.search(r"Strip \d+, measured row \d+, settled at ([\d.]+) s", line):
+                        settled = float(match[1])
+                        break
+                capturing = (current["phase"] == "rover" and settled is not None and
+                             (not frames or frames[-1]["t"] < settled - 0.02))
+                return self.send(200, {"source": source, "poses": poses, "frames": frames, "capturing": capturing})
             if wrist := re.fullmatch(r"wrist/([0-9]{1,5})", tail):
                 motion = visual.data / job_id / "motion"
                 try:

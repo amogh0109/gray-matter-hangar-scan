@@ -5,6 +5,7 @@ export function connectRover(scene, controls, camera, fixedPoints) {
   const tally = document.getElementById('rover-count');
   const follow = document.getElementById('rover-follow');
   const toggle = document.getElementById('rover-toggle');
+  follow.disabled = true;
   const group = new THREE.Group();
   const wristPoints = new THREE.Group();
   const robot = new THREE.Group();
@@ -71,6 +72,7 @@ export function connectRover(scene, controls, camera, fixedPoints) {
     }
     robot.visible = true;
     current = pose;
+    follow.disabled = false;
     placeGuide(pose.optical);
     if (follow.getAttribute('aria-pressed') === 'true') {
       const old = controls.target.clone();
@@ -137,6 +139,7 @@ export function connectRover(scene, controls, camera, fixedPoints) {
         }
         status.textContent += ' · latest wrist frame ' + (frame.id+1) + (frame.accepted ? ' accepted' : ' rejected');
       }
+      if (data.capturing) status.textContent += ' · acquiring wrist frame';
       if (scene) for (const frame of accepted.filter(f=>!seen.has(f.id)).slice(0,8)) await addWrist(frame);
     } catch (_) {
       status.textContent = 'Waiting for rover telemetry connection';
