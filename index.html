@@ -30,7 +30,7 @@
       if(!response.ok)throw Error('Unavailable');
       const {origin}=await response.json();
       const target=new URL(origin);
-      if(target.protocol!=='https:'||!target.hostname.endsWith('.trycloudflare.com')||target.pathname!=='/')throw Error('Invalid gateway');
+      if(target.protocol!=='https:'||!(target.hostname.endsWith('.trycloudflare.com')||/^[a-f0-9]{14}\.app\.lhr\.life$/.test(target.hostname))||target.pathname!=='/')throw Error('Invalid gateway');
       location.replace(target.origin+'/judge/'+encodeURIComponent(code)+'/'+jobPath);
     }catch{message.textContent='The gateway is temporarily unavailable. Please try again shortly.';}
   }

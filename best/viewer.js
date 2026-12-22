@@ -27,7 +27,7 @@ byId('full-download').addEventListener('click',async event=>{
     const response = await fetch('../backend.json?t='+Date.now(),{cache:'no-store'});
     const config = await response.json();
     const url = new URL(config.origin);
-    if (!response.ok || url.protocol!=='https:' || !url.hostname.endsWith('.trycloudflare.com') || url.pathname!=='/') throw Error('Unavailable');
+    if (!response.ok || url.protocol!=='https:' || !(url.hostname.endsWith('.trycloudflare.com')||/^[a-f0-9]{14}\.app\.lhr\.life$/.test(url.hostname)) || url.pathname!=='/') throw Error('Unavailable');
     note.textContent = 'The full scan is 21.55 GB. Your browser will start the download.';
     location.href = url.origin+'/best-full.ply';
   } catch (_) {
