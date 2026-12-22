@@ -1,5 +1,7 @@
 # FARO fixed scanner experiment
 
+> **Historical archive.** This document records an earlier experiment. Its original runnable source and installation files are in the [pre-cleanup revision](https://github.com/amogh0109/gray-matter-hangar-scan/tree/b73748007d35f6df84e5678fe4b104267524f99c). For the current fresh R11 workflow, see the repository README and portable setup.
+
 The [active 787 baseline](http://127.0.0.1:5173/?fixed&dense&raised&roof) uses raised S01 through S09 at targeted full resolution. The [motion preview](http://127.0.0.1:5173/?fixed&dense&raised&roof&mobile) adds no observations. See the [setup and gaps](README.md).
 
 ## Archived floor center scanner

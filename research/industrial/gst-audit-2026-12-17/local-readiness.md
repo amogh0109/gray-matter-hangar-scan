@@ -1,5 +1,7 @@
 # GST local reproduction check · 2026-12-17
 
+> **Historical archive.** This document records an earlier experiment. Its original runnable source and installation files are in the [pre-cleanup revision](https://github.com/amogh0109/gray-matter-hangar-scan/tree/b73748007d35f6df84e5678fe4b104267524f99c). For the current fresh R11 workflow, see the repository README and portable setup.
+
 **Whole-object coverage within 3 mm and 100 mm was not measured here.** This is a read-only installation check for the two P40 GST layouts in the [runner instructions](../../../rebuild/README.md). No acquisition, replay, scoring, clean install, GPU initialization or service launch was performed. Existing runs and hardware settings were untouched.
 
 ## What passed here

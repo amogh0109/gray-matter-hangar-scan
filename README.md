@@ -1,32 +1,97 @@
-# Frozen release handoff
+# Hangar Scan
 
-> **Post-submission portability update (2026-12-19):** The [portable R11 install and preflight guide](submission/PORTABLE-INSTALL.md) supersedes the original workstation path and dependency setup in the historical handoff below. The separately preserved submitted commit and every earlier run score are unchanged. A full independent fresh acquisition remains unverified.
+A robotics simulation for autonomous 3D scanning of objects in a mapped industrial hangar. Fixed terrestrial LiDAR surveys build a measured map; a mobile manipulator uses that map to select additional inspection views. Calibrated native sensor returns are registered into one world-frame point cloud.
 
-## Review status
+[Explore a recorded scan](https://amogh0109.github.io/gray-matter-hangar-scan/best/) · [Hardware configuration](submission/sensor-config.json) · [Bill of materials](submission/Gray-Matter-BOM.pdf) · [Reproduction notes](submission/PORTABLE-INSTALL.md)
 
-Amogh selected the existing 15-head powered S04 hardware arrangement and stopped additional design/implementation fixes. This final source snapshot is intended for review of the existing system. Solution Lab's final sealed R15 continuation independently assesses 97.2242% whole-object surface coverage within 3 mm and 99.9094% within 100 mm, unchanged from the preceding bounded continuation. The final stage rejected all five new exposures and added no rows, with zero recorded motion events and a guarded relocalization stop. This is a staged engineering union with earlier R11 fixed measurements, distinct calibrated rover restarts and accepted native wrist measurements. See the final run receipt in `submission/FINAL-RUN-RECEIPT.md`.
+## Architecture
 
-## Files and entry points
+```mermaid
+flowchart LR
+    A[Hangar and uploaded STL] --> B[MuJoCo scene]
+    B --> C[Native LiDAR measurements]
+    C --> D[Calibration and measured map]
+    D --> E[Autonomous rover and arm planning]
+    E --> F[Guarded motion and wrist measurements]
+    B --> F
+    D --> G[Registered cloud]
+    F --> G
+    G --> H[Streamed PLY and run logs]
+    H --> I[Browser / Pygame replay]
+    H --> J[Offline assessment]
+    A -. reference for assessment .-> J
+```
 
-- `rebuild/`: complete existing MuJoCo/Pygame implementation, product models, web client, launch and replay scripts. Historical modules are included for source review. The actual active release is the S04/R15 continuation pipeline.
-- `research/industrial/`: manufacturer sources, industrial hardware profiles and engineering inputs required by the pipeline. Only source and small evidence files are included.
-- `analysis/`: offline review and scoring source. Keep it entirely outside operational planner/registration/cloud generation; the reference object STL is permitted only in simulator physics and separate offline assessment.
-- `submission/`: current BOM PDF and editable source, rule/requirement matrix, sensor evidence index and reproduction/delivery notes.
-- `vendor/three/`: browser display assets with their license. Browser rendering is display only.
-- `public/challenges/die/die.stl`: synthetic collision regression fixture. No prior cloud or object-specific output included.
+The fresh acquisition entry point is `rebuild.r11_runner` with the powered S04 layout. It uses official MuJoCo and MuJoCo Warp for simulation and GPU sensing. The planner receives measured returns and estimated poses. Object geometry is confined to simulation and independent post-run assessment. The browser uses vendored Three.js for display, and Pygame provides desktop playback.
 
-The organizer assets are separately provided by its [Environment page](https://gmr-hack-26.vercel.app/environment). Place the unchanged `Hangar_model.stl` at `public/models/Hangar_model.stl`. Optional local reference example `b787_10.stl` belongs in the same directory only for development or offline assessment. The provided hangar and sample are omitted from the reviewer repository pending organizer redistribution permission. Do not fetch or seed old object measurements for an arbitrary judge job.
+## Quick start (Windows)
 
-## Reproduction conditions
+Requirements: Windows x64, Python 3.11, an NVIDIA CUDA-capable GPU compatible with the pinned runtime, OpenGL for desktop playback, and a dedicated output volume with ample space. Native evidence can occupy many gigabytes, so allow tens of GB of free space. The storage preflight calculates the actual forecast and reserve.
 
-The captured environment uses Windows x64, Python 3.11, official MuJoCo 4.2.0, MuJoCo Warp 4.2.0, CUDA-enabled Warp 1.20.1+cu12, and a separate Pygame environment. The frozen source package contains the actual installed version reports and existing release lock. Full runtime currently expects specific drive paths and an isolated GPU environment from earlier engineering. The command examples below reproduce entry-point intent on the existing workstation, subject to its files, storage and GPU. They do not establish a clean independent installation.
+From a clean clone, install the separate GPU and desktop environments:
 
-`rebuild.r15_runner` is a continuation command and requires the previous native fixed acquisition, reference index, sealed previous wrist runs and a measured support packet. [R15 manual launcher](Run%20R15%20Rover.cmd) documents exact local inputs. A clean arbitrary object must begin with fresh fixed acquisition. `rebuild.r14_manual` provides the existing fresh R14 local path and `rebuild.r10_web --r11` provides the existing powered R11 browser path. They are separate versions, and the frozen R15 continuation has no verified matching fresh-upload path. Do not imply otherwise. The old portable bootstrap documents a prior configuration and is retained for reference only.
+```powershell
+py -3.11 -m venv .venv-gpu
+py -3.11 -m venv .venv-desktop
+.\.venv-gpu\Scripts\python.exe -m pip install -r submission/runtime-gpu-installed.txt
+.\.venv-desktop\Scripts\python.exe -m pip install -r submission/runtime-desktop-installed.txt
+$env:GRAYMATTER_GPU_PYTHON = (Resolve-Path .\.venv-gpu\Scripts\python.exe).Path
+$env:GRAYMATTER_DESKTOP_PYTHON = (Resolve-Path .\.venv-desktop\Scripts\python.exe).Path
+$env:GRAYMATTER_AUDIT_PYTHON = $env:GRAYMATTER_DESKTOP_PYTHON
+```
 
-For an authorized local run under the existing historical environment, `Run R15 Rover.cmd` launches the sealed continuation. `--check` is a read-only admission mode. The project uses a separate score command after completion. For completed R15 replay, `python -B -m rebuild.r15_replay JOB --port 5212` (from the existing rebuild environment) reads signed receipt bindings and exposes the new wrist PLY; it does not expose an all-stage merged PLY. R11 replay `python -B -m rebuild.r11_stopped_web JOB --port 5207` exposes its earlier sealed merged virtual PLY. Both bind to loopback. See the [evidence index](submission/REPRODUCTION.md) and [submission checklist](submission/CHECKLIST.md).
+Create `public/models/` and provide the unchanged `Hangar_model.stl` from the [original environment download](https://gmr-hack-26.vercel.app/environment). The organizer models are intentionally omitted from Git. The uploaded object's STL must be placed in world metres, Z up. The small synthetic die is bundled for preflight.
 
-## Repository and website delivery
+Choose an existing dedicated absolute data directory on a suitable volume, then check admission without acquiring scans:
 
-The archive is a byte-hashed source snapshot for local staging. It includes exact source and model files without generated point clouds, archives, environments, credentials, or organizer reference objects. The local source inventory checks all listed bytes. No repository has been published, and no hosted service is established. Product CAD distribution rights (including Zivid model files) and the reviewer's source and service access remain to be confirmed. The live link must accept arbitrary uploaded STL, autonomously produce a stitched PLY, show real models/movement/FOV/paths/collisions, retain completion report/log, and remain available 120 hours after submission.
+```powershell
+$output = 'E:\gray-matter-output' # Replace with your dedicated directory.
+New-Item -ItemType Directory -Force $output | Out-Null
+$source = (Resolve-Path public/challenges/die/die.stl).Path
+& $env:GRAYMATTER_GPU_PYTHON -B -m rebuild.r11_runner --source $source --output-volume $output --external-only --layout s04 --scenario nominal --surveys 2 --windows 4 --logical-windows 96 --anchors 4096 --check
+```
 
-Rule 10 remains open for R15: independent validation of a continuation and replay of a known sample are supporting evidence, but they do not demonstrate arbitrary fresh upload to end-to-end output without user intervention. R11 was interrupted by the operator. R6 and D4/D5 remain open. The hardware documentation contains unresolved exact variants, cost, physical fit and endurance gaps. The release documentation and BOM disclose these gaps; the submission pack cannot establish compliance solely from file presence.
+### Launch a scan
+
+For a fresh CLI acquisition, set `$source` to your object STL, run the command below in a terminal and wait for the autonomous worker to finish. It opens desktop and browser replay following successful completion.
+
+```powershell
+& $env:GRAYMATTER_DESKTOP_PYTHON -B -m rebuild.r11_manual --source $source --output-volume $output --external-only --layout s04 --scenario nominal --surveys 2 --windows 4 --logical-windows 96 --anchors 4096
+```
+
+For browser upload, start the same R11 acquisition pipeline in a loopback service. Use an available port; this command uses `5207`.
+
+```powershell
+& $env:GRAYMATTER_DESKTOP_PYTHON -B -m rebuild.r11_manual --web --output-volume $output --external-only --layout s04 --scenario nominal --surveys 2 --windows 4 --logical-windows 96 --anchors 4096
+```
+
+Open [localhost:5207](http://127.0.0.1:5207/), upload an STL and start the job. The web client needs no Node installation. See the [portable guide](submission/PORTABLE-INSTALL.md) for environment pins, input hashes and preflight details.
+
+## Results and replay
+
+Each job retains native fixed and wrist measurements, registration evidence, `summary.json`, `progress.log`, `fixed/run.json`, `motion/motion.json` and `motion/fusion.json`. The browser reconstructs and downloads the binary XYZ `merged.ply` in world metres without requiring a second on-disk copy of every point. Keep the native job files accessible for replay and export.
+
+```powershell
+$job = '<absolute path to completed job>'
+& $env:GRAYMATTER_DESKTOP_PYTHON -B -m rebuild.r10_app $job
+& $env:GRAYMATTER_DESKTOP_PYTHON -B -m rebuild.r10_web $job --port 5207
+# Optional independent evaluation after acquisition closes:
+& $env:GRAYMATTER_AUDIT_PYTHON -B -m analysis.r10_audit $job $source
+```
+
+The independent audit reconstructs measured points, verifies recorded hashes and estimates whole-object surface coverage on a deterministic area sample. Use the original input STL as the reference only after the run. The public recorded staged result reaches 97.2242% within 3 mm and 99.9094% within 100 mm. It combines separately initialized runs and has a different execution scope from a fresh upload.
+
+## Repository guide
+
+| Path | Purpose |
+| --- | --- |
+| `rebuild/` | Native acquisition, scene, calibration, planning, registration, exports and interactive clients |
+| `analysis/` | Independent assessment and historical audit utilities |
+| `research/industrial/` | Product specifications, model provenance and hardware/installation constraints |
+| `submission/` | Portable installation, hardware inventory, measured evidence and supporting requirements |
+| `vendor/three/` | Licensed browser display assets |
+| `public/` | Synthetic test fixture and model input location |
+
+The modeled installation uses fifteen Leica ScanStation P40 units and a Robotnik RB-KAIROS+ with a UR12e arm and Zivid 2+ MR130. The [sensor configuration](submission/sensor-config.json) and [hardware research](research/industrial/README.md) distinguish documented specifications from engineering assumptions. Physical installation, charging and full fresh independent reproduction have open validation items.
+
+Historical experiments and earlier launchers remain available in the [recorded handoff](submission/FROZEN-RELEASE.md), [experiment log](EXPERIMENTS.md) and [project history](README-project-history.md). The archived R15 continuation launcher [requires sealed prior measurements](Run%20R15%20Rover.cmd). See the [evidence index](submission/RUN-AND-EVIDENCE.md) and [repository cleanup record](submission/REPOSITORY-CLEANUP.md) for release scope and source history.

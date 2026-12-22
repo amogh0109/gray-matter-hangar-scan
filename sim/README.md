@@ -1,5 +1,7 @@
 # GrayMatter development scan
 
+> **Historical archive.** This document records an earlier experiment. Its original runnable source and installation files are in the [pre-cleanup revision](https://github.com/amogh0109/gray-matter-hangar-scan/tree/b73748007d35f6df84e5678fe4b104267524f99c). For the current fresh R11 workflow, see the repository README and portable setup.
+
 This is a repeatable scan of the supplied hangar and 787-10, using a fixed drive
 program and a simulated vertical lidar. It is a development replay. It does not
 search for unknown objects or establish challenge compliance.

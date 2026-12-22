@@ -1,5 +1,7 @@
 # Telescoping scan rover film
 
+> **Historical archive.** This document records an earlier experiment. Its original runnable source and installation files are in the [pre-cleanup revision](https://github.com/amogh0109/gray-matter-hangar-scan/tree/b73748007d35f6df84e5678fe4b104267524f99c). For the current fresh R11 workflow, see the repository README and portable setup.
+
 Play [the local page](http://127.0.0.1:5173/concept/index.html) with the existing Vite server or open [the MP4](../../public/concept/mast.mp4) directly. The scene is a choreographed mechanism study. Its coordinates and illustrative dots stay outside the simulation and evaluation.
 
 To render again on Windows with Python 3.11, OpenGL 3.3, Segoe UI and Consolas, run from the project root. The two supplied STLs must be in public/models. The existing .venv-film already includes these packages.

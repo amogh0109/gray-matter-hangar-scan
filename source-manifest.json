@@ -20,12 +20,12 @@
     "sha256": "3418669e5d0dda25c6e12c1ecf6a58ac813d56a148addd4b7bf6b367e650413b"
   },
   "EXPERIMENTS.md": {
-    "bytes": 443406,
-    "sha256": "b5ae45b64e8053290070c519941364ce804ee9a91a8a5811247fda72bc0b3763"
+    "bytes": 444466,
+    "sha256": "e728cacb352529da751b544b865ae8f2076d76a7d1d80ffb5eec31f9673a3146"
   },
   "FIXED.md": {
-    "bytes": 11467,
-    "sha256": "62d3131bea3e6301ffcee6b9e3a4e201b20db24d0881ff76c694f03f6cf2bf80"
+    "bytes": 11808,
+    "sha256": "da7fe47698b6961ed5124bfdbf39735df49c38f6012b531aa28e5b790b60c040"
   },
   "GOAL.md": {
     "bytes": 9772,
@@ -60,16 +60,12 @@
     "sha256": "d9d6a2a1125ec40f1712c398919da2c177bb8327318f03c66fd021dc86dbdc84"
   },
   "README-project-history.md": {
-    "bytes": 14377,
-    "sha256": "c8b9aae189aaaae19a26ca2a343ff27ed96b2be3beba63268ba5fcfec6df1ba5"
+    "bytes": 15510,
+    "sha256": "4fff4db390b5d0d1bc1c4149dbe0e4ff5540f0e9b1c6676a263dce22676a2c21"
   },
   "README.md": {
-    "bytes": 5891,
-    "sha256": "6c4d687445ad7cf3270e75dc44c30e25041af1fa7f8c14e04e13a0e9140a1ceb"
-  },
-  "RESEARCH.html": {
-    "bytes": 34801,
-    "sha256": "6f408dd579d2871d3eec9ba043f1192b0117e9b69fbf8818e45bc8d55889fead"
+    "bytes": 6836,
+    "sha256": "d979fa4b2c66d844f645e1750120e61ed556669c46185d393bd5796c9917579a"
   },
   "RESEARCH.md": {
     "bytes": 26494,
@@ -150,6 +146,10 @@
   "analysis/fixed_eval.py": {
     "bytes": 5101,
     "sha256": "d9e2ba5314080334181492f43895c559c85f0bd150bb363754224c57bf4a464f"
+  },
+  "analysis/history/.gitkeep": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "analysis/mobile_pair.py": {
     "bytes": 5582,
@@ -415,18 +415,6 @@
     "bytes": 3517,
     "sha256": "d5c919f01895b302346bc6cd1d940beb0e024d59f6783016f84c7c0e4254cd2d"
   },
-  "index.html": {
-    "bytes": 3590,
-    "sha256": "2be0d94077846ed37b28401588f560854bc273ccb78171c4672cdd741724cb9c"
-  },
-  "package-lock.json": {
-    "bytes": 27164,
-    "sha256": "be1e67ed47283e123e7216fe49b5772174486ada490d3031d06d4fef2c2559c5"
-  },
-  "package.json": {
-    "bytes": 428,
-    "sha256": "79b2ef523a60418b81a30b6f4193dd28da26e78556a689056bc31276a27c1c37"
-  },
   "public/challenges/die/die.stl": {
     "bytes": 44284,
     "sha256": "84dabed3b88382a5a2a628dbe83d863af53c08618a0e40e3470d6f3f5ce225e1"
@@ -452,8 +440,8 @@
     "sha256": "cd619c1baba3dba1acadcf7248ff250a0e7c49f8819ef35269953397d4562e5f"
   },
   "rebuild/README.md": {
-    "bytes": 42011,
-    "sha256": "44a7000baa2be754bb3daab99bc31fedf929b2965c046bf0f886099f96d86bc2"
+    "bytes": 42352,
+    "sha256": "556e1cbcf4033805d676a987627535bca3eb20e07ebb502abc01f99f3faf91dc"
   },
   "rebuild/__init__.py": {
     "bytes": 37,
@@ -1824,8 +1812,8 @@
     "sha256": "3dadea7541787ccbe30da4fee285a9694b5a3017cd2438dda43dfce142d814c4"
   },
   "research/industrial/gst-audit-2026-12-17/local-readiness.md": {
-    "bytes": 9008,
-    "sha256": "83380498f7229ffe2663d35795f25f58216051f1edd9344ece9f7aab6d8b02d0"
+    "bytes": 9349,
+    "sha256": "a30d33f7dae7a6831293a1f50b591ce440d1b3b26a1f8b1ee83ad233427eabdd"
   },
   "research/industrial/gst-audit-2026-12-17/review-hashes.json": {
     "bytes": 3724,
@@ -2320,8 +2308,8 @@
     "sha256": "6edb1f4716efab872ac9b40a70922805ce2b73604bdd40396ca9c406b4ca2f41"
   },
   "research/industrial/resolution-audit.md": {
-    "bytes": 15288,
-    "sha256": "9f1555cc995c12de092f34d472c2889498c9bf0fce2b1db7690958a7ef68e15e"
+    "bytes": 15567,
+    "sha256": "bed96699cbfd9c89e5b238f54f617fee4016ed87ce697f20d9ac04cf588c0bf5"
   },
   "research/industrial/robotnik-safety-query.md": {
     "bytes": 2526,
@@ -2356,8 +2344,8 @@
     "sha256": "4fc3c45b2514583697718c1519cd5d078fe697f506faee2e4b82e442d83c8754"
   },
   "research/industrial/sensing.md": {
-    "bytes": 26601,
-    "sha256": "81b0fd84bb8e4d5a0c7e7d35553f23bae863074911fc7ae7d7917a4879052198"
+    "bytes": 26880,
+    "sha256": "124a5624aaafbe45a154ab1bfdd747b3bd36689fcae6d930d54489bf3e2b02b2"
   },
   "research/industrial/trial-dense16.json": {
     "bytes": 4246,
@@ -2392,92 +2380,8 @@
     "sha256": "129621b259d807c505e57d4f52a7153c798f31eed73b51af8f4ee203681b68f4"
   },
   "sim/README.md": {
-    "bytes": 6079,
-    "sha256": "efc2bca9638b20d48861b0482f922e3d7fe331e2ee9e6aae849808b778185e1b"
-  },
-  "sim/fixed.py": {
-    "bytes": 4265,
-    "sha256": "4e5c2a1d2a8680350b08f934793cf533152d24786826acef15eb1e9193b245db"
-  },
-  "sim/mobile_plan.py": {
-    "bytes": 12199,
-    "sha256": "beee390121141080026862e1c2cadfc4cac35496f81c6f7d832d9f406acc66f4"
-  },
-  "sim/pipeline.py": {
-    "bytes": 3063,
-    "sha256": "1b0645052e9bc98faf1a5cef5ec2bbee9b53f876b667cad15b99fd79878a47d9"
-  },
-  "sim/refine.py": {
-    "bytes": 3325,
-    "sha256": "6fbaa72599b82f519640ed6b814c1ed3a380f9bb44a135856acc85ad66835b8b"
-  },
-  "sim/requirements.txt": {
-    "bytes": 34,
-    "sha256": "c9ad0c8c27926c5100453055e459cbc978ababc2aa37f0d65c82b0c52489d3a5"
-  },
-  "sim/roof.py": {
-    "bytes": 2320,
-    "sha256": "aa7c300c2cab5afc0791d23b3a8abb7f959773017a91feaf26e3da653580c2a7"
-  },
-  "sim/run.py": {
-    "bytes": 5347,
-    "sha256": "b1e725c07c9ca8d2d0bb5068a4c759c8c125552e89be7a4cf19fdc8d5f2b601f"
-  },
-  "sim/simulator.py": {
-    "bytes": 4733,
-    "sha256": "b4fe05c01c1fd4bb13576e74e66910292e9135a6cdb8a06d29a2896a7d84b6ba"
-  },
-  "sim/test_mobile_plan.py": {
-    "bytes": 4094,
-    "sha256": "bfd7fd0caf1c0d3504044b33256292952cd52e796b47d5c6da1f6c16d5560b20"
-  },
-  "sim/test_objects.py": {
-    "bytes": 5419,
-    "sha256": "fde75d0585c5666b8984b56c3909b72d02aa0f1bc7a898994908de5060a1ff82"
-  },
-  "sim/verify.py": {
-    "bytes": 3109,
-    "sha256": "a3f0d4501f4a56b5d2b3a5f925faa621beac245f4c826b404056b093acd8882c"
-  },
-  "src/challenges.css": {
-    "bytes": 1475,
-    "sha256": "b5f4aea86dd549ea505eb6cdce57d6b6bb623b4ca07e6ec680364a85dd658b2f"
-  },
-  "src/challenges.js": {
-    "bytes": 9424,
-    "sha256": "863bd1d0d88cc26c2f09250bfdbe1f6f68e0997ebe3f5878299e471920d83e16"
-  },
-  "src/fixed.css": {
-    "bytes": 2861,
-    "sha256": "296c1bc873ca152d86180d61f03a2785017b93d583c5931aadc80c7ff1e9c9d9"
-  },
-  "src/fixed.js": {
-    "bytes": 17329,
-    "sha256": "bcb9f5b1686235b1ecfc3bdc7ea142ba63a1fbf74f033d9b08d1ad6fe81ef4ec"
-  },
-  "src/main.js": {
-    "bytes": 5933,
-    "sha256": "c2a16f5b7b789e4fa8440115b51e9add4369539522366f991731ac460dae35a3"
-  },
-  "src/mobile-motion.js": {
-    "bytes": 4178,
-    "sha256": "6964c2a6746bd2050c966851ba3a2ba41911a8250468b6b4981ec2d31c2340e3"
-  },
-  "src/mobile.css": {
-    "bytes": 2224,
-    "sha256": "9ba1753739580dd58d2b72c8976a4bea521ae8d216a08f0e46268dae9278cba9"
-  },
-  "src/mobile.js": {
-    "bytes": 7698,
-    "sha256": "91154d715ed9a2b592ba1a85beca106e4f16fbd6b66916ab88e561c309b76b2b"
-  },
-  "src/scene.js": {
-    "bytes": 8799,
-    "sha256": "08d0e32b47d5a14b77376fea7fc887cec18c6fa4252666f78ff7038da1eaf2d1"
-  },
-  "src/style.css": {
-    "bytes": 4750,
-    "sha256": "13fb93c88560f63f269e9161fe3656853c0c79afb66391085d639c916c5a1c0b"
+    "bytes": 6420,
+    "sha256": "d7f8cd8de31c966f1d00abb8fa3fb61a62c1d4e63beb5c389e3e33a15c0b4d80"
   },
   "submission/CHECKLIST.md": {
     "bytes": 10640,
@@ -2514,6 +2418,10 @@
   "submission/README.md": {
     "bytes": 3801,
     "sha256": "90ab43adf6d66afce3f07b6e14599ed4741979b18d323324b00f2d4a01584ce6"
+  },
+  "submission/REPOSITORY-CLEANUP.md": {
+    "bytes": 6470,
+    "sha256": "7451feaed9076c25f1b2ffa4d1749b9daeb28942d9b18ef51589fe91d251f4f3"
   },
   "submission/REPRODUCTION.md": {
     "bytes": 12978,
@@ -2555,29 +2463,9 @@
     "bytes": 3813,
     "sha256": "b047edd34697c2f87e3335e763da88bb96b7e5062ceecd6d8504c200ebb76302"
   },
-  "tools/bottom-ply.mjs": {
-    "bytes": 2098,
-    "sha256": "8eb446030f5eb9e1f11630d4b26238d7711f4c443b12ac0a664109b50d53cbf9"
-  },
   "tools/film/README.md": {
-    "bytes": 1134,
-    "sha256": "d414c44feb024538e6bb556ae1120f40a18f472a58d6e8675d09b97346647edf"
-  },
-  "tools/film/geometry.py": {
-    "bytes": 8260,
-    "sha256": "30ec436cad9758c729da5173b1505088503aa5b1421acf1a4b485bf31a20e75d"
-  },
-  "tools/film/render.py": {
-    "bytes": 10152,
-    "sha256": "5892c8621f7266423bff42d460250326d6d7e2654fdfb749d439201fe525006a"
-  },
-  "tools/film/verify.py": {
-    "bytes": 1443,
-    "sha256": "563e83027cf2e18619f7f67334325b6d24b5d5436bcef02a51f55b0237472029"
-  },
-  "tools/mobile-preview.test.mjs": {
-    "bytes": 2242,
-    "sha256": "e77bf23af53cf654d26d77dab6d996458253ecf37950ae3b7f9f17c1114f3a01"
+    "bytes": 1475,
+    "sha256": "1f3e23a88c12176ce441ee0ed1746c8a6bfa691e3685afd80d90dc3b2725f6c0"
   },
   "tools/mobile_assets.py": {
     "bytes": 1615,
@@ -2590,14 +2478,6 @@
   "tools/mobile_verify.py": {
     "bytes": 6028,
     "sha256": "4319a31380b94a2ccc4b2e4695a30fdcaecc32c3c3127f1799e30146bfdf8dd5"
-  },
-  "tools/package_challenges.py": {
-    "bytes": 1944,
-    "sha256": "c7a8e8f84aa01d8deaf66c19c699b2aa17c515d45fa591bda741d5512c94533f"
-  },
-  "tools/replay.mjs": {
-    "bytes": 1423,
-    "sha256": "f67a5f6217382182616574b48281dd01bce0528ae35b2b6115f9a5804424bf92"
   },
   "tools/robot/.gitattributes": {
     "bytes": 18,
@@ -2662,9 +2542,5 @@
   "vendor/three/package.json": {
     "bytes": 3818,
     "sha256": "87f2c99a8718e5fdd6f5e51427fde52c6075f2f698ddf8f7b4e162882df93940"
-  },
-  "vite.config.js": {
-    "bytes": 2146,
-    "sha256": "061a77669530cc0b21a9b110da8005d2f4f6dcfea2c232350b1d8b40d9926e58"
   }
 }

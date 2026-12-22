@@ -1,5 +1,7 @@
 # Hangar Scan Lab · MuJoCo rebuild
 
+> **Historical archive.** This document records an earlier experiment. Its original runnable source and installation files are in the [pre-cleanup revision](https://github.com/amogh0109/gray-matter-hangar-scan/tree/b73748007d35f6df84e5678fe4b104267524f99c). For the current fresh R11 workflow, see the repository README and portable setup.
+
 This local development runner uses **official MuJoCo 4.2.0** for scene compilation, reference rays, motion and contact queries. NVIDIA Warp 1.6.2 accelerates the full fixed raster using compiled MuJoCo geometries. See [native measurement notes](native_notes.md). Pygame CE hosts the interactive desktop with PyOpenGL rendering. Three.js renders the local web client. Both use [one runner](runner.py) and the same physical input, measurement and motion interfaces. No legacy engine, prerecorded acquisition or online service is used for a new scan.
 
 ## Private background service · December 17

@@ -1,5 +1,7 @@
 # Hangar Scan Lab
 
+> **Historical archive.** This document records an earlier experiment. Its original runnable source and installation files are in the [pre-cleanup revision](https://github.com/amogh0109/gray-matter-hangar-scan/tree/b73748007d35f6df84e5678fe4b104267524f99c). For the current fresh R11 workflow, see the repository README and portable setup.
+
 **Current development** uses the [MuJoCo and Pygame rebuild](rebuild/README.md). Follow the [17 rules](RULES.md), [FAQ](CHALLENGE.md) and [project requirements](AGENTS.md). The mandatory library simulator supersedes previous custom simulation requests.
 
 Double-click [Launch Scan Lab.cmd](Launch%20Scan%20Lab.cmd) for the recorded MuJoCo run. Press Enter to simulate the 787 again, or drop another STL. The [web runner](http://127.0.0.1:5186/) accepts new uploads and serves measured PLYs and logs. Run these commands from the project root after [installation](rebuild/README.md).
@@ -55,7 +57,7 @@ Run `npm.cmd run dev` from the project folder and open [Scan Lab](http://127.0.0
 
 From the raised nine-station view, open **Robot preview**. **Top** and **Overview** show the proposed floor path in purple through the aircraft, with orange stop markers. **Robot close** follows the base. Use **Play**, scrub or choose a stop to inspect the six joint angles and the stations that observed the target. The orange target is a registered fixed return. The robot has no wrist returns. **Fixed baseline** returns to the measured coverage and PLY.
 
-The [planner](sim/mobile_plan.py) uses quarter-resolution registered XYZ streams from S01–S09. It proposes views near low, sparsely measured surfaces. It cannot discover a completely unseen surface from those endpoints alone. The [preview](src/mobile.js) uses the [route](public/mobile/route.json) and [mount and poses](public/mobile/poses.json) at load time. It displays the aircraft for context and does not load the offline coverage map. The [arm animation](src/mobile-motion.js) uses the converted [robot assets](public/mobile/assets.json), each stop's yaw and joint solution, and a shared stow pose. The display interpolates turns and arm movements. Wheel articulation, wrist hardware and physical timing remain open.
+The [planner](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/sim/mobile_plan.py) uses quarter-resolution registered XYZ streams from S01–S09. It proposes views near low, sparsely measured surfaces. It cannot discover a completely unseen surface from those endpoints alone. The [preview](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/src/mobile.js) uses the [route](public/mobile/route.json) and [mount and poses](public/mobile/poses.json) at load time. It displays the aircraft for context and does not load the offline coverage map. The [arm animation](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/src/mobile-motion.js) uses the converted [robot assets](public/mobile/assets.json), each stop's yaw and joint solution, and a shared stow pose. The display interpolates turns and arm movements. Wheel articulation, wrist hardware and physical timing remain open.
 
 **Execution is blocked.** Validate the launch and swept volume with local sensing, including deployment to the side. Empty filtered cells may hide obstacles. Check the tool, cables, joints and moving base for collisions. Verify stereo visibility, calibrate and localize the wrist, register each scan with uncertainty checks, then replan from measured returns. The short wrist cannot reach the central underside at close range. A separate longer-range view needs testing. The comparison keeps the entire object in the denominator.
 
@@ -83,11 +85,11 @@ Run the default simulation, checks and measurement together with `npm.cmd run sc
 
 | Component | Entry point |
 | --- | --- |
-| Motion, estimated poses, registration, background rejection | [sim/pipeline.py](sim/pipeline.py) |
-| Scene, first-hit ray measurements, noise and independent audit | [sim/simulator.py](sim/simulator.py) |
-| Export and replay format | [sim/run.py](sim/run.py) and [simulation notes](sim/README.md) |
+| Motion, estimated poses, registration, background rejection | [sim/pipeline.py](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/sim/pipeline.py) |
+| Scene, first-hit ray measurements, noise and independent audit | [sim/simulator.py](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/sim/simulator.py) |
+| Export and replay format | [sim/run.py](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/sim/run.py) and [simulation notes](sim/README.md) |
 | Standalone surface metrics and tests | [analysis/evaluate.py](analysis/evaluate.py) and [method](analysis/README.md) |
-| Visualization, camera, layers, timeline | [src/scene.js](src/scene.js) and [src/main.js](src/main.js) |
+| Visualization, camera, layers, timeline | [src/scene.js](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/src/scene.js) and [src/main.js](https://github.com/amogh0109/gray-matter-hangar-scan/blob/b73748007d35f6df84e5678fe4b104267524f99c/src/main.js) |
 | Robot source files, conversion and license | [TurtleBot3](tools/robot/README.md) |
 | Added vertical lidar and proposed bracket | [Hokuyo model](public/scanner/README.md) |
 
